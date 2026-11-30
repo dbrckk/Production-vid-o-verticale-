@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T16:59:04.007201+00:00",
+  "generated_at": "2026-11-30T08:40:22.729706+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -9,15 +9,15 @@
       "source": "The Guardian",
       "published": "2026-11-28T16:00:44+00:00",
       "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-      "importance": 3.303
+      "importance": 3.085
     },
     {
-      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-      "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
-      "source": "BBC Science",
-      "published": "2026-11-29T15:53:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "importance": 3.085
+      "title": "Warm hub expecting more users after energy bill rise",
+      "summary": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+      "source": "BBC Business",
+      "published": "2026-11-30T05:57:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+      "importance": 3.062
     },
     {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -25,23 +25,87 @@
       "source": "BBC Business",
       "published": "2026-11-29T08:54:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.988
+      "importance": 2.77
     },
     {
-      "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
-      "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy As is the election day tradition, there is lots of attention on party leaders casting their votes earlier today. Socialist prime minister Pedro Sánchez urged Spaniards to vote in",
+      "title": "Chancellor to write to households advising them to fix energy bills",
+      "summary": "Millions of people face jump in costs when price cap Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Stick or switch? UK billpayers weigh up how to beat January energy jump The chancellor is to write to millions of UK households for the first time to",
       "source": "The Guardian",
-      "published": "2026-11-29T16:30:16+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "importance": 2.543
+      "published": "2026-11-30T08:22:22+00:00",
+      "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "importance": 2.546
     },
     {
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet",
+      "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+      "summary": "Disruption expected in parts of England and Scotland, with up to 150mm of rain possible on higher ground Travellers will face train delays and cancellations on Monday as weather warnings for “persistent and heavy rain” come into force across parts of the UK. The Met Office has issued yellow weather warnings",
       "source": "The Guardian",
-      "published": "2026-11-29T15:47:03+00:00",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "importance": 2.533
+      "published": "2026-11-30T08:06:24+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "importance": 2.542
+    },
+    {
+      "title": "Spanish general election 2026: full results",
+      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a",
+      "source": "The Guardian",
+      "published": "2026-11-30T07:44:45+00:00",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "importance": 2.537
+    },
+    {
+      "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+      "summary": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our daily political email , free app or daily news podcast The New South Wales Labor premier, Chris Minns, says the federal government and the states",
+      "source": "The Guardian",
+      "published": "2026-11-30T07:31:31+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
+      "importance": 2.534
+    },
+    {
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "source": "BBC Business",
+      "published": "2026-11-30T07:22:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.532
+    },
+    {
+      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+      "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s",
+      "source": "The Guardian",
+      "published": "2026-11-30T06:40:57+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "importance": 2.522
+    },
+    {
+      "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
+      "summary": "Pauline Hanson’s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to depart Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Socialists may",
+      "source": "The Guardian",
+      "published": "2026-11-30T05:41:31+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
+      "importance": 2.509
+    },
+    {
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "source": "BBC World",
+      "published": "2026-11-30T05:19:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.504
+    },
+    {
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in",
+      "source": "The Guardian",
+      "published": "2026-11-30T03:17:40+00:00",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "importance": 2.475
+    },
+    {
+      "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+      "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but greater than",
+      "source": "The Guardian",
+      "published": "2026-11-29T18:33:17+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+      "importance": 2.354
     },
     {
       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
@@ -49,47 +113,15 @@
       "source": "The Guardian",
       "published": "2026-11-29T14:58:55+00:00",
       "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "importance": 2.522
-    },
-    {
-      "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-      "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation chief of",
-      "source": "The Guardian",
-      "published": "2026-11-29T12:00:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-      "importance": 2.481
-    },
-    {
-      "title": "Spain voting in election that could put far right in power for first time since Franco",
-      "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco",
-      "source": "The Guardian",
-      "published": "2026-11-29T10:34:59+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-      "importance": 2.461
+      "importance": 2.304
     },
     {
       "title": "Why Spain's election is so important",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "source": "BBC World",
       "published": "2026-11-29T08:41:47+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "importance": 2.435
-    },
-    {
-      "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-      "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green",
-      "source": "The Guardian",
-      "published": "2026-11-29T07:00:03+00:00",
-      "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-      "importance": 2.411
-    },
-    {
-      "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-      "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian One Nation candidates and campaigners have",
-      "source": "The Guardian",
-      "published": "2026-11-29T06:15:54+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-      "importance": 2.401
+      "importance": 2.217
     },
     {
       "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
@@ -97,7 +129,7 @@
       "source": "BBC World",
       "published": "2026-11-29T05:44:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.394
+      "importance": 2.176
     },
     {
       "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
@@ -105,7 +137,7 @@
       "source": "BBC World",
       "published": "2026-11-29T02:00:28+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.342
+      "importance": 2.124
     },
     {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
@@ -113,295 +145,263 @@
       "source": "BBC World",
       "published": "2026-11-29T00:15:37+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.318
+      "importance": 2.1
     },
     {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
       "source": "BBC World",
-      "published": "2026-11-28T23:14:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.304
+      "published": "2026-11-30T08:07:46+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.992
     },
     {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of",
+      "source": "The Guardian",
+      "published": "2026-11-30T08:00:33+00:00",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+      "importance": 1.991
+    },
+    {
+      "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
+      "summary": "Queensland boy suffered broken jaw, fractured skull and bleeding on the brain in alleged attack, police say The plight of a 15-year-old boy lying in critical condition in a Gold Coast hospital after he was allegedly attacked by more than a dozen teenagers during Schoolies has become a political flashpoint.",
+      "source": "The Guardian",
+      "published": "2026-11-30T07:58:14+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+      "importance": 1.99
+    },
+    {
+      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
       "source": "BBC World",
-      "published": "2026-11-28T20:57:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "importance": 2.272
+      "published": "2026-11-30T07:52:13+00:00",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.989
     },
     {
-      "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-      "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed",
-      "source": "The Guardian",
-      "published": "2026-11-29T16:39:45+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-      "importance": 1.996
+      "title": "Rail and ferries disrupted as heavy rain sweeps across country",
+      "summary": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
+      "source": "BBC Science",
+      "published": "2026-11-30T07:42:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.987
     },
     {
-      "title": "Police called to Manchester United’s training ground after fan protest",
-      "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made. It is understood there were very few people at the Carrington complex, with",
+      "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+      "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, under what health bosses said was the world’s first",
       "source": "The Guardian",
-      "published": "2026-11-29T15:20:07+00:00",
-      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+      "published": "2026-11-30T07:00:32+00:00",
+      "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
       "importance": 1.977
     },
     {
-      "title": "Labour must go further in tackling child poverty, UK voters say",
-      "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan. Polling of more than 2,000 people",
+      "title": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+      "summary": "Exclusive: Iata confirms it asked law firm to conduct investigation into concerns relating to workplace conduct and potential conflicts of interest The global aviation body has launched an investigation after concerns were raised about its former boss being in a relationship with a subordinate, and with whom",
       "source": "The Guardian",
-      "published": "2026-11-29T15:16:13+00:00",
-      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-      "importance": 1.976
+      "published": "2026-11-30T07:00:31+00:00",
+      "url": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+      "importance": 1.977
     },
     {
-      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-      "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island",
-      "source": "The Guardian",
-      "published": "2026-11-29T15:00:12+00:00",
-      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "source": "BBC World",
+      "published": "2026-11-30T06:37:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "importance": 1.972
     },
     {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
       "source": "BBC World",
-      "published": "2026-11-29T14:47:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T06:29:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.97
+    },
+    {
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "source": "BBC World",
+      "published": "2026-11-30T06:28:29+00:00",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
       "importance": 1.969
     },
     {
-      "title": "Why solo dining is a rising self-care trend",
-      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "source": "BBC Business",
-      "published": "2026-11-29T14:37:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.967
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "source": "BBC World",
-      "published": "2026-11-29T14:09:46+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.961
-    },
-    {
-      "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
-      "summary": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast For a moment, it seemed the political landscape of Victoria had flipped on its",
-      "source": "The Guardian",
-      "published": "2026-11-29T14:00:14+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
-      "importance": 1.959
-    },
-    {
-      "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
-      "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’",
-      "source": "The Guardian",
-      "published": "2026-11-29T14:00:14+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-      "importance": 1.959
-    },
-    {
-      "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
-      "summary": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news podcast New alliances are being formed between cattle farmers, traditional owners and other residents in the",
-      "source": "The Guardian",
-      "published": "2026-11-29T14:00:13+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
-      "importance": 1.959
-    },
-    {
-      "title": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
-      "summary": "Compass report argues Andy Burnham can unite a highly volatile electorate with ‘shared progressive vision’ More than a fifth of Conservative voters are willing to switch to Labour to block Reform UK, according to a study that shows how important tactical voting is expected to be at the next election. The",
-      "source": "The Guardian",
-      "published": "2026-11-29T14:03:55+00:00",
-      "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
-      "importance": 1.959
-    },
-    {
-      "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
-      "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan Britain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for",
-      "source": "The Guardian",
-      "published": "2026-11-29T14:00:12+00:00",
-      "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
-      "importance": 1.959
-    },
-    {
-      "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-      "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as",
-      "source": "The Guardian",
-      "published": "2026-11-29T13:00:11+00:00",
-      "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
-      "importance": 1.945
-    },
-    {
-      "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
-      "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unit When New York City’s mayor, Zohran Mamdani, unveiled a plan to close the city’s infamous Rikers Island jail last week, he spent much time thanking scores of officials, administrators and advocates",
-      "source": "The Guardian",
-      "published": "2026-11-29T13:00:10+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
-      "importance": 1.945
-    },
-    {
-      "title": "Blue Planet III shows thriving bluefin tuna",
-      "summary": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
+      "title": "'Artificial light threatens bat populations'",
+      "summary": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers.",
       "source": "BBC Science",
-      "published": "2026-11-29T12:31:23+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T06:28:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.969
+    },
+    {
+      "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards North Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday amid renewed",
+      "source": "The Guardian",
+      "published": "2026-11-30T06:14:53+00:00",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "importance": 1.966
+    },
+    {
+      "title": "Scientist, 100, protects rare plant 70 years on",
+      "summary": "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale.",
+      "source": "BBC Science",
+      "published": "2026-11-30T06:09:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.965
+    },
+    {
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "source": "BBC Business",
+      "published": "2026-11-30T06:07:45+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.965
+    },
+    {
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "source": "BBC World",
+      "published": "2026-11-30T06:03:19+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.964
+    },
+    {
+      "title": "Nature chiefs to 'remove barriers' for jobseekers",
+      "summary": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
+      "source": "BBC Science",
+      "published": "2026-11-30T06:05:48+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.964
+    },
+    {
+      "title": "Funds to help build plan for woodland protection",
+      "summary": "The scheme will \"bring partners and communities together\" in the Surrey Hills National Landscape.",
+      "source": "BBC Science",
+      "published": "2026-11-30T06:03:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cklyl3p336pgo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.964
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "source": "BBC World",
+      "published": "2026-11-30T06:02:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.963
+    },
+    {
+      "title": "Hear the eerily human AI bots cold calling Australians about their super",
+      "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre worker who uses word fillers like “uh” and an",
+      "source": "The Guardian",
+      "published": "2026-11-30T06:00:30+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "importance": 1.963
+    },
+    {
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "source": "BBC World",
+      "published": "2026-11-30T05:46:03+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.96
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ ghost strikes ” in Africa that is",
+      "source": "The Guardian",
+      "published": "2026-11-30T05:00:30+00:00",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "importance": 1.949
+    },
+    {
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehicle sectors. Thieves are targeting the commodity",
+      "source": "The Guardian",
+      "published": "2026-11-30T04:11:36+00:00",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
       "importance": 1.938
     },
     {
-      "title": "The stone that helped Darwin study earthworms",
-      "summary": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "source": "BBC World",
+      "published": "2026-11-30T02:00:50+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "importance": 1.908
+    },
+    {
+      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that",
+      "source": "The Guardian",
+      "published": "2026-11-30T01:47:56+00:00",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "importance": 1.905
+    },
+    {
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
       "source": "BBC Science",
-      "published": "2026-11-29T11:31:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.924
+      "published": "2026-11-30T01:28:40+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "importance": 1.9
     },
     {
-      "title": "Who will reap the riches of the AI Gilded Age?",
-      "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "source": "BBC Science",
+      "published": "2026-11-30T00:20:52+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.884
+    },
+    {
+      "title": "Triumph of the right in Spain will send shockwaves across Europe",
+      "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era People across Spain turned up in record numbers to vote on Sunday, setting the stage for the far right to enter government for the first",
       "source": "The Guardian",
-      "published": "2026-11-29T11:00:07+00:00",
-      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-      "importance": 1.917
-    },
-    {
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "source": "BBC World",
-      "published": "2026-11-29T10:50:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.915
-    },
-    {
-      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-      "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression.",
-      "source": "The Guardian",
-      "published": "2026-11-29T10:00:06+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-      "importance": 1.903
-    },
-    {
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-      "source": "BBC World",
-      "published": "2026-11-27T16:46:47+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T00:00:22+00:00",
+      "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
       "importance": 1.88
     },
     {
-      "title": "Will new energy fixes cost more in January?",
-      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
       "source": "BBC Business",
-      "published": "2026-11-27T16:05:32+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.871
+      "published": "2026-11-30T00:02:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.88
     },
     {
-      "title": "Independent shops pin hopes on Christmas events",
-      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+      "title": "What's a tax code? And why you should check yours",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
       "source": "BBC Business",
-      "published": "2026-11-29T07:36:49+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T00:01:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.88
+    },
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "source": "BBC World",
+      "published": "2026-11-29T23:53:23+00:00",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.878
+    },
+    {
+      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+      "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+      "source": "The Guardian",
+      "published": "2026-11-29T23:47:35+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "importance": 1.877
+    },
+    {
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "source": "BBC World",
+      "published": "2026-11-29T23:19:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
       "importance": 1.87
-    },
-    {
-      "title": "How to cut the cost of Christmas, from dinners to days out",
-      "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-      "source": "BBC Business",
-      "published": "2026-11-29T07:08:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.863
-    },
-    {
-      "title": "What do people think of Translink's off-peak discount ending?",
-      "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-      "source": "BBC Business",
-      "published": "2026-11-29T06:50:21+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.859
-    },
-    {
-      "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian",
-      "source": "The Guardian",
-      "published": "2026-11-29T06:39:26+00:00",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "importance": 1.857
-    },
-    {
-      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-      "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing",
-      "source": "The Guardian",
-      "published": "2026-11-29T04:00:04+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-      "importance": 1.82
-    },
-    {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "source": "BBC World",
-      "published": "2026-11-29T02:28:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.798
-    },
-    {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "source": "BBC World",
-      "published": "2026-11-29T02:17:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.796
-    },
-    {
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive",
-      "source": "The Guardian",
-      "published": "2026-11-29T01:41:18+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "importance": 1.788
-    },
-    {
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "source": "BBC World",
-      "published": "2026-11-29T00:58:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.778
-    },
-    {
-      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-      "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
-      "source": "BBC World",
-      "published": "2026-11-29T00:01:11+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.764
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region. The increased",
-      "source": "The Guardian",
-      "published": "2026-11-28T21:47:53+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-      "importance": 1.734
-    },
-    {
-      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had",
-      "source": "The Guardian",
-      "published": "2026-11-28T21:40:35+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-      "importance": 1.732
-    },
-    {
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-      "source": "BBC Science",
-      "published": "2026-11-28T21:24:22+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.728
     }
   ]
 }
