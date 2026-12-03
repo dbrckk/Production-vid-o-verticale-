@@ -1,15 +1,127 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T05:53:43.554403+00:00",
+  "generated_at": "2026-12-03T10:21:01.722663+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "source": "BBC Science",
+      "published": "2026-12-03T00:01:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.957
+    },
+    {
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "source": "BBC World",
+      "published": "2026-12-02T00:23:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.628
+    },
+    {
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "source": "BBC Business",
+      "published": "2026-12-03T09:50:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.543
+    },
+    {
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "source": "BBC World",
+      "published": "2026-12-03T09:28:18+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.538
+    },
+    {
+      "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
+      "summary": "David Shoebridge claimed public broadcaster showed ‘clear bias’ in Saturday night coverage Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The ABC’s ombudsman will investigate the broadcaster’s Saturday night coverage of the",
+      "source": "The Guardian",
+      "published": "2026-12-03T07:17:04+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint",
+      "importance": 2.507
+    },
+    {
+      "title": "'I'm on a low income - this economy's like a bin fire'",
+      "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+      "source": "BBC Business",
+      "published": "2026-12-03T06:39:10+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.499
+    },
+    {
+      "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+      "summary": "Former opposition leader John Pesutto nominated to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson",
+      "source": "The Guardian",
+      "published": "2026-12-03T04:58:52+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+      "importance": 2.475
+    },
+    {
+      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state",
+      "source": "The Guardian",
+      "published": "2026-12-03T03:00:38+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "importance": 2.448
+    },
+    {
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "source": "BBC World",
+      "published": "2026-12-02T23:41:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.402
+    },
     {
       "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
       "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address • Don’t get This is India delivered to your inbox? Sign up here Every year, pollution season arrives in Delhi like clockwork",
       "source": "The Guardian",
       "published": "2026-12-01T07:30:16+00:00",
       "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
-      "importance": 2.789
+      "importance": 2.394
+    },
+    {
+      "title": "What footage is real and what's fake from the California floods?",
+      "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
+      "source": "BBC Science",
+      "published": "2026-12-02T23:02:26+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.393
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+      "source": "BBC Technology",
+      "published": "2026-12-02T17:43:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.319
+    },
+    {
+      "title": "Where will Warren Buffett's billions go?",
+      "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "source": "BBC World",
+      "published": "2026-12-02T13:11:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.256
+    },
+    {
+      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "source": "BBC Science",
+      "published": "2026-12-02T11:31:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.233
+    },
+    {
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "source": "BBC World",
+      "published": "2026-12-02T09:37:40+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "importance": 2.207
     },
     {
       "title": "Warren Buffett: Not your average billionaire",
@@ -17,39 +129,15 @@
       "source": "BBC Business",
       "published": "2026-12-02T05:40:18+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.547
+      "importance": 2.152
     },
     {
-      "title": "Judges in UK would need to warn juries against misleading rape myths under new bill",
-      "summary": "Proposed changes come after the judiciary strengthened its guidance in the wake of high-profile Russell Brand trial Judges in the UK will be legally required to warn juries not to be misled by rape myths during sex offence trials under changes planned by the government. The judiciary had already strengthened",
-      "source": "The Guardian",
-      "published": "2026-12-02T05:00:23+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
-      "importance": 2.538
-    },
-    {
-      "title": "Powerful storm pummels southern California with extreme rainfall and flooding– as it happened",
-      "summary": "This live blog is now closed. One person missing and many others rescued as powerful storm hits southern California The Los Angeles Unified Schools district said in a statement on Monday that that its schools would remain open today, but that “out of an abundance of caution, the District will temporarily",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:19:35+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-      "importance": 2.514
-    },
-    {
-      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
-      "source": "BBC Science",
-      "published": "2026-12-02T02:37:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.505
-    },
-    {
-      "title": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
-      "summary": "Billionaire investor gave shareholders his best business advice in his pithy annual letters – here’s a pick of his sharpest tips Warren Buffett, investor and philanthropist, dies aged 96 Warren Buffett, the billionaire investor who died on Tuesday aged 96, entertained and educated shareholders in his",
-      "source": "The Guardian",
-      "published": "2026-12-02T01:31:11+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
-      "importance": 2.489
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "source": "BBC World",
+      "published": "2026-12-02T04:49:26+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.14
     },
     {
       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
@@ -57,23 +145,7 @@
       "source": "BBC Business",
       "published": "2026-12-02T00:09:36+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "importance": 2.47
-    },
-    {
-      "title": "Wave of ‘homelessness tycoons’ making millions from housing crisis in England, report finds",
-      "summary": "Councils spent £768m in a year with intermediary companies renting properties from landlords to house homeless people Soaring demand for temporary accommodation (TA) has spawned a wave of “homelessness tycoons” making millions by acting as middlemen between councils and landlords, a report has found. The",
-      "source": "The Guardian",
-      "published": "2026-12-02T00:01:15+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
-      "importance": 2.468
-    },
-    {
-      "title": "Channel 4 withdraws Huw Edwards documentary",
-      "summary": "Channel pulls programme shortly before broadcast after ‘unprecedented representations’ by child abuse survivors and campaigners Late retreat on Huw Edwards documentary will not spare Channel 4 bosses hard questions Channel 4 was thrown into crisis after a last-minute decision to pull its controversial",
-      "source": "The Guardian",
-      "published": "2026-12-01T22:45:55+00:00",
-      "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
-      "importance": 2.451
+      "importance": 2.075
     },
     {
       "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
@@ -81,327 +153,255 @@
       "source": "BBC Science",
       "published": "2026-12-01T20:00:58+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.413
+      "importance": 2.018
     },
     {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "title": "British charity runner in critical condition after Colombia road incident",
+      "summary": "Mike Humphreys from East Yorkshire was only 150 miles from end of epic challenge when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Riohacha, Colombia. Mike",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:06:02+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+      "importance": 1.997
+    },
+    {
+      "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+      "summary": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat adds to costs Comment: It’s time for Burnham to choose his poison at Thames Water Business live – latest updates Thames Water has admitted that incidents of serious pollution are still rising, as the troubled",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:08:03+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+      "importance": 1.997
+    },
+    {
+      "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
+      "summary": "Germany confirmed damage to the building’s facade and windows in Ukraine’s capital EU foreign policy chief Kaja Kallas told reporters that “Russia is bringing war back to Europe every single day,” as she condemned Moscow’s continuing attacks on Kyiv. “We have the peace negotiations but unfortunately peace is",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:05:02+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+      "importance": 1.996
+    },
+    {
+      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ The flurry of ominous announcements around encryption follows days of media speculation that AI-driven research had uncovered one or more flaws in",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:01:16+00:00",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "importance": 1.995
+    },
+    {
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid AI threat, after notice from US agency A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one",
+      "source": "The Guardian",
+      "published": "2026-12-03T09:59:37+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "importance": 1.995
+    },
+    {
+      "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+      "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, will testify publicly for the first time since he became embroiled in what US intelligence believes to be an international espionage scandal. The chief executive is",
+      "source": "The Guardian",
+      "published": "2026-12-03T10:00:48+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "importance": 1.995
+    },
+    {
+      "title": "PM criticised over ‘Netflix poll tax’ plan, as report claims BBC licence fee cost could fall if streaming services included – UK politics live",
+      "summary": "Report claims Andy Burnham could cut the TV licence fee by £30 but widen the scope of people who pay it Flu cases in England are at a record level for this time of year, NHS England said this morning. In a news release, it said: Figures published today show an average of 3,834 patients were in hospital beds",
+      "source": "The Guardian",
+      "published": "2026-12-03T09:54:40+00:00",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+      "importance": 1.994
+    },
+    {
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "source": "BBC World",
+      "published": "2026-12-03T09:49:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.993
+    },
+    {
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "source": "BBC World",
+      "published": "2026-12-03T09:48:56+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.993
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
       "source": "BBC Technology",
-      "published": "2026-12-01T19:35:47+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.407
+      "published": "2026-12-03T09:38:03+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "importance": 1.99
     },
     {
-      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
-      "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing Benjamin Netanyahu",
-      "source": "The Guardian",
-      "published": "2026-12-01T19:30:34+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
-      "importance": 2.406
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
       "source": "BBC World",
-      "published": "2026-12-01T17:47:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.382
+      "published": "2026-12-03T09:25:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.987
     },
     {
-      "title": "Shoppers and staff rescued from flooded retail park",
-      "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
-      "source": "BBC Science",
-      "published": "2026-12-01T12:08:11+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.303
-    },
-    {
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "source": "BBC Science",
-      "published": "2026-12-01T11:19:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.292
-    },
-    {
-      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
-      "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
-      "source": "BBC Science",
-      "published": "2026-12-01T10:56:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.287
-    },
-    {
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and",
+      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+      "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and",
       "source": "The Guardian",
-      "published": "2026-12-01T03:19:08+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "importance": 2.181
+      "published": "2026-12-03T08:59:58+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+      "importance": 1.981
     },
     {
-      "title": "US issues rare warning over risks of doing business in China",
-      "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-      "source": "BBC Business",
-      "published": "2026-12-01T01:55:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.161
-    },
-    {
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "source": "BBC Business",
-      "published": "2026-11-29T08:54:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.142
-    },
-    {
-      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it",
+      "title": "Paul Smith announces plans to leave his entire estate to charitable foundation",
+      "summary": "Valued at £242m in 2020, designer’s assets include property portfolio and David Hockney and Grayson Perry artworks The British fashion designer Paul Smith has said he will leave his entire estate to his charitable foundation. Valued at £242m in 2020, it includes a property portfolio and an art collection",
       "source": "The Guardian",
-      "published": "2026-11-30T21:23:57+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-      "importance": 2.099
+      "published": "2026-12-03T09:00:47+00:00",
+      "url": "https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation",
+      "importance": 1.981
     },
     {
-      "title": "What Spain's election means for Europe",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "source": "BBC World",
-      "published": "2026-11-30T19:23:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.071
-    },
-    {
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-      "source": "BBC Business",
-      "published": "2026-11-30T16:04:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.025
-    },
-    {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "source": "BBC Business",
-      "published": "2026-11-30T15:11:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.013
-    },
-    {
-      "title": "Club revolt sparked by $5 gate fees ends as Football Queensland agrees to review",
-      "summary": "Rebel clubs say governing body’s changes are ‘positive’ after months of complaints about transparency, fees and centralised control Get our breaking news email , free app or daily news podcast Football Queensland has agreed to commission an independent review of the way it operates as part of a deal that has",
-      "source": "The Guardian",
-      "published": "2026-12-02T05:04:30+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
-      "importance": 1.989
-    },
-    {
-      "title": "Ed Balls, broadcaster and former politician – podcast",
-      "summary": "Ed Balls on losing his parliamentary seat, falling in love with Yvette Cooper and being an embarrassing dad This week on Comfort Eating, Siobhán McSweeney is joined by the broadcaster and former politician Ed Balls . Ed brings his ultimate comfort food for Siobhán’s pleasure and is adamant that he uses the",
-      "source": "The Guardian",
-      "published": "2026-12-02T05:00:22+00:00",
-      "url": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/02/ed-balls-broadcaster-and-former-politician-podcast",
-      "importance": 1.988
-    },
-    {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "source": "BBC Technology",
-      "published": "2026-12-02T04:45:43+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.984
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "source": "BBC World",
-      "published": "2026-12-02T04:40:45+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.983
-    },
-    {
-      "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-      "source": "BBC Business",
-      "published": "2026-12-02T04:34:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.982
-    },
-    {
-      "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-      "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of “wilful blindness” to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door",
-      "source": "The Guardian",
-      "published": "2026-12-02T04:13:24+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "published": "2026-12-03T08:42:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "importance": 1.977
     },
     {
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
-      "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede.",
-      "source": "The Guardian",
-      "published": "2026-12-02T04:11:43+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
-      "importance": 1.976
-    },
-    {
-      "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
-      "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers, says the government has heard the message of angry voters in Victoria, but",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:42:01+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "source": "BBC World",
+      "published": "2026-12-03T08:10:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
       "importance": 1.97
     },
     {
-      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-      "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against",
+      "title": "Queensland to limit public service workers’ compensation claims for psychological injury under new laws",
+      "summary": "Bill passed by parliament on Thursday also gives minister powers to halt industrial action by public sector workers Get our daily political email , free app or daily news podcast Queensland will limit public sector workers’ ability to get compensation for psychological injury, and hand the state’s industrial",
       "source": "The Guardian",
-      "published": "2026-11-30T12:03:53+00:00",
-      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-      "importance": 1.969
+      "published": "2026-12-03T07:50:22+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
+      "importance": 1.965
     },
     {
-      "title": "Lanlan Yang admits drunken Sydney crash of $1.5m Rolls Royce that injured Kyle Sandilands’ driver",
-      "summary": "Police withdraw remaining charges after high-profile defendant pleads guilty to dangerous driving occasioning grievous bodily harm A high-profile Sydney woman has admitted she was drunk when she crashed her $1.5m Rolls-Royce into a car driven by FM radio host Kyle Sandilands’ chauffeur, leaving him seriously",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:19:07+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
-      "importance": 1.964
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "source": "BBC World",
+      "published": "2026-12-03T07:16:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.957
     },
     {
-      "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
-      "summary": "Paramedics urge people to stay indoors as summer brings brutally hot weather across the nation The first days of summer in Australia are bringing the season’s first heatwave, with all mainland states forecast to have maximum temperatures above 40C (100F) and millions expected to swelter. The east coast of",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:04:48+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
-      "importance": 1.961
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "source": "BBC World",
+      "published": "2026-12-03T07:15:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.957
     },
     {
-      "title": "The hospital bombed in a ceasefire – podcast",
-      "summary": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza It was the early hours of 12 November, and Goher Rahbour couldn’t sleep. A surgeon from the UK, Goher was volunteering at Nasser hospital in",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:00:18+00:00",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-      "importance": 1.96
-    },
-    {
-      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
-      "summary": "This live blog is now closed. US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking News US email As Chuck Schumer and Chris Van Hollen vie for the top position in the Senate, ahead of Democrats taking the majority in the new year, here’s a reminder of how the process",
-      "source": "The Guardian",
-      "published": "2026-12-02T03:02:43+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "importance": 1.96
-    },
-    {
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
       "source": "BBC Business",
-      "published": "2026-11-30T10:13:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.943
+      "published": "2026-12-03T07:12:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.956
     },
     {
-      "title": "England's waste mountains are growing. Why are they so hard to stop?",
-      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "title": "The risks of selling your gold in 'Wild West' market",
+      "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+      "source": "BBC Business",
+      "published": "2026-12-03T06:24:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.945
+    },
+    {
+      "title": "Farmers face 'acute implications' unless new regulations approved",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
       "source": "BBC Science",
-      "published": "2026-12-02T01:19:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.937
+      "published": "2026-12-03T06:19:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.944
     },
     {
-      "title": "One person missing and many others rescued as powerful storm hits southern California",
-      "summary": "Firefighters rescue several people trapped by rising waters as torrential downpour sparks flash floods across LA region An older man was missing and feared dead, and multiple people were rescued from flood waters, as a massive rainstorm pounded the Los Angeles region with torrential downpours that turned",
+      "title": "Major tree and hedgerow planting drive to begin",
+      "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
+      "source": "BBC Science",
+      "published": "2026-12-03T06:05:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.941
+    },
+    {
+      "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
+      "summary": "A far cry from prisons plagued by drones and drugs, jails like Storstrøm are inspiring initiatives such as ‘Scandi wings’ At first glance, the two-bedroom flat looks like any mid-range Airbnb. There is Ikea furniture in the living room and a framed print saying “peaceful mind, grateful heart” above the sofa",
       "source": "The Guardian",
-      "published": "2026-12-02T01:21:48+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-      "importance": 1.937
+      "published": "2026-12-03T06:00:43+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
+      "importance": 1.94
     },
     {
-      "title": "Could hackers take control of your car?",
-      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "source": "BBC Technology",
-      "published": "2026-12-02T00:49:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.93
-    },
-    {
-      "title": "Dezi Freeman hid in NSW caves and was helped by multiple people during time on the run, court hears",
-      "summary": "Eight people from three states face charges related to perverting the course of justice and supporting the slain killer Get our breaking news email , free app or daily news podcast Dezi Freeman hid in the Wombeyan caves, about 250km south-west of Sydney, for several months after murdering two police",
+      "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
+      "summary": "Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Get our breaking news email , free app or daily news podcast Grace Tame says “victim-survivors everywhere” have been vindicated after a former Murdoch media",
       "source": "The Guardian",
-      "published": "2026-12-01T23:50:22+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/02/group-facing-court-dezi-freeman-alleged-support-ntwnfb",
+      "published": "2026-12-03T05:37:16+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
+      "importance": 1.934
+    },
+    {
+      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+      "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+      "source": "BBC World",
+      "published": "2026-12-03T05:11:47+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.928
+    },
+    {
+      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal",
+      "source": "The Guardian",
+      "published": "2026-12-03T05:00:42+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "importance": 1.926
+    },
+    {
+      "title": "AI boom in Europe could create as much annual pollution as Belgium",
+      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a year Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could",
+      "source": "The Guardian",
+      "published": "2026-12-03T05:00:44+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+      "importance": 1.926
+    },
+    {
+      "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
+      "summary": "Animal welfare activists want to ban the sale of live fish to the public, a festive staple in much of central Europe It is a longstanding tradition that for many Czechs goes hand in hand with the festive season: buying a live carp from a street stall and keeping it in the bathtub at home, to be killed and",
+      "source": "The Guardian",
+      "published": "2026-12-03T05:00:41+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/03/czech-christmas-carp-tradition-risk-politicians-consider-banning-sale-of-live-fish-to-public",
+      "importance": 1.926
+    },
+    {
+      "title": "Woman accused of helping Dezi Freeman says she answers to the name Empress and asks magistrate to pass on regards to Trump",
+      "summary": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care Get our breaking news email , free app or daily news podcast A woman who allegedly helped police killer and accused pedophile Dezi Freeman during the seven",
+      "source": "The Guardian",
+      "published": "2026-12-03T04:46:29+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
+      "importance": 1.923
+    },
+    {
+      "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
+      "summary": "Actor who got his big break on The John Larroquette Show played memorable characters across television and films including The Terminal and I, Robot Chi McBride, the US actor best known for his 30-year career in television including in Pushing Daisies, Hawaii Five-0 and Boston Public, has died aged 65. The",
+      "source": "The Guardian",
+      "published": "2026-12-03T04:50:17+00:00",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
+      "importance": 1.923
+    },
+    {
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "source": "BBC World",
+      "published": "2026-12-03T04:17:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
       "importance": 1.916
-    },
-    {
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "source": "BBC World",
-      "published": "2026-12-01T22:32:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.898
-    },
-    {
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-      "source": "BBC Business",
-      "published": "2026-12-01T22:23:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.896
-    },
-    {
-      "title": "Christopher Nolan, Sandra Bullock and more pay tribute to Michael Caine: ‘He was a god in my house’",
-      "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British",
-      "source": "The Guardian",
-      "published": "2026-12-01T21:38:42+00:00",
-      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
-      "importance": 1.885
-    },
-    {
-      "title": "Tech Life",
-      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-      "source": "BBC Technology",
-      "published": "2026-12-01T20:30:00+00:00",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
-      "importance": 1.87
-    },
-    {
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
-      "source": "BBC World",
-      "published": "2026-12-01T19:24:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.854
-    },
-    {
-      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are",
-      "source": "The Guardian",
-      "published": "2026-12-01T17:43:22+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "importance": 1.831
-    },
-    {
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-      "source": "BBC World",
-      "published": "2026-12-01T17:24:49+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.827
-    },
-    {
-      "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-      "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decorations so unsightly the mayor",
-      "source": "The Guardian",
-      "published": "2026-12-01T17:18:09+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-      "importance": 1.825
-    },
-    {
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "source": "BBC Business",
-      "published": "2026-12-01T16:46:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.818
     }
   ]
 }
