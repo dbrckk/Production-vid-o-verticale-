@@ -1,71 +1,95 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T05:09:17.746854+00:00",
+  "generated_at": "2026-12-08T20:33:35.152875+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people such as John Howard, court hears",
-      "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Alan Jones sponsored a young athlete from “number 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the",
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime",
       "source": "The Guardian",
-      "published": "2026-12-08T04:59:41+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-      "importance": 2.548
+      "published": "2026-12-08T16:52:36+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "importance": 4.149
     },
     {
-      "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
-      "summary": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug use A notorious high-security prison needs another emergency intervention from Whitehall after becoming stuck in a “vicious cycle” of rocketing violence that is forcing experienced staff to",
-      "source": "The Guardian",
-      "published": "2026-12-08T00:01:44+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention",
-      "importance": 2.479
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "source": "BBC World",
+      "published": "2026-12-08T09:21:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "importance": 2.944
     },
     {
-      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-      "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on",
-      "source": "The Guardian",
-      "published": "2026-12-08T00:01:44+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-      "importance": 2.479
+      "title": "Why are data centres such a big deal in Scotland?",
+      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "source": "BBC Science",
+      "published": "2026-12-08T18:33:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.522
     },
     {
-      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including",
+      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+      "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clearing a significant hurdle",
       "source": "The Guardian",
-      "published": "2026-12-07T23:36:26+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-      "importance": 2.473
+      "published": "2026-12-08T17:51:35+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+      "importance": 2.512
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "source": "BBC World",
+      "published": "2026-12-08T17:47:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.511
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "source": "BBC World",
+      "published": "2026-12-08T16:56:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.5
+    },
+    {
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+      "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there",
+      "source": "The Guardian",
+      "published": "2026-12-08T16:27:37+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "importance": 2.493
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "source": "BBC World",
+      "published": "2026-12-08T04:19:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "importance": 2.325
+    },
+    {
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "source": "BBC Business",
+      "published": "2026-12-08T01:30:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.285
     },
     {
       "title": "Nasa publishes first images of the Universe from new space telescope",
       "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "source": "BBC Science",
+      "source": "BBC World",
       "published": "2026-12-07T21:42:06+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.446
-    },
-    {
-      "title": "Why are data centres such a big deal in Scotland?",
-      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-      "source": "BBC Science",
-      "published": "2026-12-07T15:56:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.366
+      "importance": 2.233
     },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "source": "BBC World",
+      "source": "BBC Science",
       "published": "2026-12-07T14:50:45+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.351
-    },
-    {
-      "title": "What this remote location reveals about your energy bills",
-      "summary": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe.",
-      "source": "BBC Business",
-      "published": "2026-12-07T13:11:04+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.328
+      "importance": 2.137
     },
     {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -73,15 +97,15 @@
       "source": "BBC Technology",
       "published": "2026-12-05T20:56:26+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.319
+      "importance": 2.105
     },
     {
       "title": "Warning ticket prices will rise if more budget airlines collapse",
       "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-07T09:09:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "importance": 2.272
+      "importance": 2.058
     },
     {
       "title": "North Korea calls on its citizens to crowdfund warship construction",
@@ -89,319 +113,295 @@
       "source": "The Guardian",
       "published": "2026-12-07T05:58:28+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "importance": 2.228
+      "importance": 2.014
     },
     {
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
-      "source": "BBC World",
-      "published": "2026-12-07T01:20:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.164
-    },
-    {
-      "title": "Gambian president wins third term in tight election",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "source": "BBC World",
-      "published": "2026-12-06T18:53:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.074
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "source": "BBC World",
-      "published": "2026-12-06T18:02:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.062
-    },
-    {
-      "title": "Business secretary warns against laws to slow AI development",
-      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "source": "BBC Business",
-      "published": "2026-12-06T14:43:37+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.016
-    },
-    {
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get",
+      "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
+      "summary": "President’s close aide has claimed diagnoses of leukemia and bone cancer, and said Right to Try Act saved her life Natalie Harp, Donald Trump’s executive assistant , is facing renewed scrutiny following allegations that her past accounts of her medical history and cancer diagnosis are “inconsistent” and",
       "source": "The Guardian",
-      "published": "2026-12-08T05:00:51+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "published": "2026-12-08T20:28:57+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
+      "importance": 1.999
+    },
+    {
+      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out US politics live – latest updates The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:24:44+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
       "importance": 1.998
     },
     {
-      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
-      "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organise is now",
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement",
       "source": "The Guardian",
-      "published": "2026-12-08T05:00:50+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+      "published": "2026-12-08T20:26:10+00:00",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
       "importance": 1.998
     },
     {
-      "title": "More than half of asylum seekers in UK said to have been targeted by far right",
-      "summary": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report finds More than half of asylum seekers have been directly targeted by the far right, with two in five now too afraid to access support services, according to research. It also found that almost a quarter",
+      "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
+      "summary": "Council of State and Territorial Epidemiologists also proposes a definition for what counts as a measles death The national epidemiology organization in the US proposed a definition for what counts as a measles death on Monday while calling upon the US Centers for Disease Control and Prevention (CDC) to",
       "source": "The Guardian",
-      "published": "2026-12-08T05:00:51+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
+      "published": "2026-12-08T20:25:40+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
       "importance": 1.998
     },
     {
-      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-      "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth. “We",
+      "title": "Home of James Taylor destroyed by intense fire in Massachusetts",
+      "summary": "The singer, his family and their dogs are safe after a blaze that left their home a total loss The home of singer-songwriter James Taylor has been destroyed by a fire so intense that firefighters described the property as a total loss. No one was home when the fire broke out at the property in Lenox",
       "source": "The Guardian",
-      "published": "2026-12-08T04:47:01+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-      "importance": 1.995
+      "published": "2026-12-08T20:16:43+00:00",
+      "url": "https://www.theguardian.com/music/2026/dec/08/james-taylor-house-fire-massachusetts",
+      "importance": 1.996
     },
     {
-      "title": "CFMEU ‘made a sport of’ disruptions at Victorian worksites, Big Build inquiry hears",
-      "summary": "Matthew Phelan, a former staffer to Jacinta Allan, tells royal commission the union ‘would try to cause havoc’ if it was ‘annoyed’ with contractors Get our breaking news email , free app or daily news podcast The CFMEU “made a sport of” targeting contractors it had disputes with for disruption campaigns",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology. One of",
       "source": "The Guardian",
-      "published": "2026-12-08T04:32:39+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+      "published": "2026-12-08T20:05:39+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "importance": 1.994
+    },
+    {
+      "title": "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
+      "summary": "As MPs vote by 324 to 112 to start the restoration of the seat of parliament, there are fears that inaction will lead to disaster In 1828, the architect John Soane warned that the Palace of Westminster was a dangerous place to work. “The want of security from fire, the narrow, gloomy and unhealthy passages",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:03:56+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
+      "importance": 1.993
+    },
+    {
+      "title": "Steven Cheung stepping down as Trump’s White House communications director",
+      "summary": "Cheung, who was also communications director for Trump’s 2024 campaign, says he’ll focus on ‘private sector and outside projects’ Steven Cheung, the White House communications director and one of Donald Trump ’s key allies, said today that he is leaving the administration. Cheung, who has been in Trump’s",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:02:49+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+      "importance": 1.993
+    },
+    {
+      "title": "Scathing Casey report into adult social care in England will put families first",
+      "summary": "Urgent and fundamental reform must precede decisions on funding, says diagnosis that takes the point of view of users PM’s plan for care overhaul in England will not fix system, official review to say That adult social care in England is dysfunctional, chaotic and unjust – and requires urgent and monumental",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:00:47+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
       "importance": 1.992
     },
     {
-      "title": "Woolworths online shopping shut down across Australia and New Zealand after second cyber-attack",
-      "summary": "Another potential breach days after the first prompts supermarket chain to temporarily shut down online shopping and Everyday Rewards Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days.",
+      "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+      "summary": "Exclusive: Ministers will need to go further than offering older people free personal care at home, Louise Casey-led review to say Scathing Casey report into adult social care in England will put families first Andy Burnham’s plan to provide some free personal care for older people will not be radical enough",
       "source": "The Guardian",
-      "published": "2026-12-08T04:27:25+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-      "importance": 1.99
+      "published": "2026-12-08T20:00:47+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+      "importance": 1.992
     },
     {
-      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and",
+      "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+      "summary": "Joint enterprise law enables unfair prosecutions by amplifying prejudice, commission says People in England and Wales are being handed lengthy sentences for no or peripheral involvement in serious crimes because of a law that is a “catalyst for injustice”, a parliamentary investigation has found. The",
       "source": "The Guardian",
-      "published": "2026-12-08T04:06:58+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "published": "2026-12-08T20:00:47+00:00",
+      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+      "importance": 1.992
+    },
+    {
+      "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
+      "summary": "Commons votes by majority of 212 to back seven years of preparatory work on crumbling Palace of Westminster Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At",
+      "source": "The Guardian",
+      "published": "2026-12-08T19:56:15+00:00",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "importance": 1.991
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "source": "BBC World",
+      "published": "2026-12-08T19:31:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "importance": 1.986
     },
     {
-      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, even as governor Michele Bullock warned that 2027 is",
-      "source": "The Guardian",
-      "published": "2026-12-08T03:42:16+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "importance": 1.98
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "source": "BBC World",
+      "published": "2026-12-08T19:15:56+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.982
     },
     {
-      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
-      "summary": "This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is",
-      "source": "The Guardian",
-      "published": "2026-12-08T03:03:06+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-      "importance": 1.971
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "source": "BBC World",
+      "published": "2026-12-08T18:58:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.978
     },
     {
-      "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
-      "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre The district attorney for Bexar county in Texas said on Monday his office will launch a separate investigation to ⁠determine whether a US Immigration and Customs Enforcement",
-      "source": "The Guardian",
-      "published": "2026-12-08T03:01:54+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
-      "importance": 1.971
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "source": "BBC World",
+      "published": "2026-12-08T17:18:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "importance": 1.955
     },
     {
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the",
-      "source": "The Guardian",
-      "published": "2026-12-08T02:59:17+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "importance": 1.97
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "source": "BBC Technology",
+      "published": "2026-12-08T17:14:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.954
     },
     {
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "source": "BBC Business",
-      "published": "2026-12-08T02:05:35+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.957
+      "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
+      "summary": "Visitors can explore ruins of Ludus Magnus, where fighters trained before entering nearby Colosseum Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after restoration. Built during the",
+      "source": "The Guardian",
+      "published": "2026-12-08T16:56:29+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+      "importance": 1.95
     },
     {
-      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest",
-      "source": "The Guardian",
-      "published": "2026-12-08T01:19:54+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "source": "BBC World",
+      "published": "2026-12-08T16:42:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "importance": 1.947
     },
     {
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
-      "source": "BBC Technology",
-      "published": "2026-12-08T01:09:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.944
-    },
-    {
-      "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
-      "summary": "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktank Most of those poised to benefit from Andy Burnham’s flagship scheme to help first-time buyers are already able to get on the property ladder, and it could encourage them to spend more on a “pricey”",
+      "title": "German migrant organisations call for protection as far-right premier elected",
+      "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Migrant organisations in Germany have called on federal and state governments to do more to protect minorities as they brace for a new far-right",
       "source": "The Guardian",
-      "published": "2026-12-08T00:01:44+00:00",
-      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation",
-      "importance": 1.929
+      "published": "2026-12-08T16:25:30+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+      "importance": 1.943
     },
     {
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "title": "Huge clouds of river foam 'occurred naturally'",
+      "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+      "source": "BBC Science",
+      "published": "2026-12-08T16:16:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.94
+    },
+    {
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
       "source": "BBC Business",
-      "published": "2026-12-08T00:00:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.928
+      "published": "2026-12-08T15:47:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.934
     },
     {
-      "title": "UK under-16s social media ban could apply to 150 online services",
-      "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the",
       "source": "The Guardian",
-      "published": "2026-12-07T23:34:29+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-      "importance": 1.922
-    },
-    {
-      "title": "New bill requires US military and civilian aircraft to be equipped with traffic detection technology",
-      "summary": "Bipartisan deal comes in response to collision of army helicopter and American Airlines jet in January 2025 that killed 67 people Military and civilian aircraft would be required to be equipped with technology that alerts pilots to nearby air traffic under a bipartisan deal announced by US lawmakers on",
-      "source": "The Guardian",
-      "published": "2026-12-07T23:19:36+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill",
-      "importance": 1.919
-    },
-    {
-      "title": "Two teens charged with murder over killing of chef in New York subway",
-      "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has",
-      "source": "The Guardian",
-      "published": "2026-12-07T23:15:05+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-      "importance": 1.918
+      "published": "2026-12-08T15:45:55+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "importance": 1.933
     },
     {
       "title": "AI told the BBC how to build and detonate a bomb",
       "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
       "source": "BBC Science",
-      "published": "2026-12-07T23:02:57+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.915
+      "published": "2026-12-08T15:35:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.931
     },
     {
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "source": "BBC Technology",
-      "published": "2026-12-07T22:30:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.908
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 reductions being made by Volkswagen as it attempts to compete with Chinese",
+      "source": "The Guardian",
+      "published": "2026-12-08T15:27:35+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "importance": 1.929
     },
     {
-      "title": "UK social media ban for under-16s to start on 26 May",
-      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "source": "BBC Technology",
-      "published": "2026-12-07T22:30:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "importance": 1.908
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
       "source": "BBC World",
-      "published": "2026-12-07T21:16:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T15:16:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "importance": 1.927
+    },
+    {
+      "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
+      "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email , free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyson never had the opportunity",
+      "source": "The Guardian",
+      "published": "2026-12-08T14:07:36+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+      "importance": 1.911
+    },
+    {
+      "title": "'Don't go without', says council in festive food offer",
+      "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
+      "source": "BBC Business",
+      "published": "2026-12-08T13:56:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.908
+    },
+    {
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "source": "BBC Business",
+      "published": "2026-12-08T13:37:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.904
+    },
+    {
+      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospitalisations of 10- to",
+      "source": "The Guardian",
+      "published": "2026-12-08T13:01:39+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+      "importance": 1.895
+    },
+    {
+      "title": "Trump given NBA championship ring",
+      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+      "source": "BBC Business",
+      "published": "2026-12-08T12:59:47+00:00",
+      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.895
+    },
+    {
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house",
+      "source": "The Guardian",
+      "published": "2026-12-08T12:40:52+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
       "importance": 1.891
     },
     {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "source": "BBC Business",
+      "published": "2026-12-08T12:40:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.89
+    },
+    {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
       "source": "BBC World",
-      "published": "2026-12-07T20:59:09+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.887
+      "published": "2026-12-08T12:34:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.889
     },
     {
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "source": "BBC World",
-      "published": "2026-12-07T20:04:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.874
+      "published": "2026-12-08T12:18:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.885
     },
     {
-      "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-      "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”. Malm was detained in",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and",
       "source": "The Guardian",
-      "published": "2026-12-07T19:22:27+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-      "importance": 1.864
-    },
-    {
-      "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-      "summary": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said. Speaking after a visit by Volodymyr Zelenskyy to London",
-      "source": "The Guardian",
-      "published": "2026-12-07T19:16:38+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-      "importance": 1.863
-    },
-    {
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessica Lancini, 44, escaped from",
-      "source": "The Guardian",
-      "published": "2026-12-07T18:30:23+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "importance": 1.852
-    },
-    {
-      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-      "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local authorities have declared more",
-      "source": "The Guardian",
-      "published": "2026-12-07T18:07:21+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "importance": 1.847
-    },
-    {
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-      "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their",
-      "source": "The Guardian",
-      "published": "2026-12-07T17:50:13+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "importance": 1.843
-    },
-    {
-      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
-      "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the beloved 12th-century",
-      "source": "The Guardian",
-      "published": "2026-12-07T17:33:27+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-      "importance": 1.839
-    },
-    {
-      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-      "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip.",
-      "source": "The Guardian",
-      "published": "2026-12-07T17:22:04+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "importance": 1.836
-    },
-    {
-      "title": "Former South African football star found murdered in Johannesburg",
-      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-      "source": "BBC World",
-      "published": "2026-12-07T17:16:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.835
-    },
-    {
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "source": "BBC World",
-      "published": "2026-12-07T17:08:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.833
-    },
-    {
-      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-      "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government , he admitted he did not know exactly who would be in it. It was an",
-      "source": "The Guardian",
-      "published": "2026-12-07T16:17:37+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-      "importance": 1.821
+      "published": "2026-12-08T12:06:25+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "importance": 1.883
     }
   ]
 }
