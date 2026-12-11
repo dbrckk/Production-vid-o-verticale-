@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T06:18:28.528729+00:00",
+  "generated_at": "2026-12-11T01:39:32.352731+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -9,7 +9,7 @@
       "source": "BBC Science",
       "published": "2026-12-09T06:04:41+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-      "importance": 3.313
+      "importance": 3.045
     },
     {
       "title": "Why this super El Niño is raising new questions about our changing climate",
@@ -17,31 +17,79 @@
       "source": "BBC World",
       "published": "2026-12-10T00:27:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "importance": 3.019
+      "importance": 2.75
     },
     {
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Anthony Albanese has said he will travel to the United States this",
       "source": "The Guardian",
-      "published": "2026-12-09T12:32:30+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "importance": 2.853
+      "published": "2026-12-11T01:24:51+00:00",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "importance": 2.547
     },
     {
-      "title": "Could climate change push up sugar prices?",
-      "summary": "Slough sugar factory warns climate change could drive up prices.",
-      "source": "BBC Business",
-      "published": "2026-12-09T06:25:53+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.768
+      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival",
+      "source": "The Guardian",
+      "published": "2026-12-11T01:28:31+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "importance": 2.547
+    },
+    {
+      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+      "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a lot of",
+      "source": "The Guardian",
+      "published": "2026-12-11T01:15:49+00:00",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "importance": 2.545
+    },
+    {
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks",
+      "source": "The Guardian",
+      "published": "2026-12-10T23:43:53+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+      "importance": 2.523
+    },
+    {
+      "title": "BBC Inside Science",
+      "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "source": "BBC Science",
+      "published": "2026-12-10T21:00:00+00:00",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+      "importance": 2.485
+    },
+    {
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "source": "BBC World",
+      "published": "2026-12-10T13:44:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.385
+    },
+    {
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The",
+      "source": "The Guardian",
+      "published": "2026-12-10T12:00:27+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "importance": 2.36
+    },
+    {
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest",
+      "source": "The Guardian",
+      "published": "2026-12-10T11:00:26+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "importance": 2.347
     },
     {
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "source": "BBC World",
-      "published": "2026-12-10T03:59:52+00:00",
+      "published": "2026-12-10T10:10:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "importance": 2.518
+      "importance": 2.335
     },
     {
       "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
@@ -49,7 +97,7 @@
       "source": "The Guardian",
       "published": "2026-12-10T01:56:53+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-      "importance": 2.489
+      "importance": 2.221
     },
     {
       "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
@@ -57,7 +105,7 @@
       "source": "BBC World",
       "published": "2026-12-10T00:28:17+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.469
+      "importance": 2.2
     },
     {
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
@@ -65,15 +113,7 @@
       "source": "BBC Business",
       "published": "2026-12-10T00:00:10+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "importance": 2.462
-    },
-    {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "source": "BBC World",
-      "published": "2026-12-09T21:41:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.43
+      "importance": 2.194
     },
     {
       "title": "Businesses told to patch systems over vulnerability in Microsoft software",
@@ -81,15 +121,7 @@
       "source": "BBC Technology",
       "published": "2026-12-09T19:05:08+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "importance": 2.394
-    },
-    {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-      "source": "BBC World",
-      "published": "2026-12-09T14:14:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.327
+      "importance": 2.125
     },
     {
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -97,311 +129,279 @@
       "source": "BBC Technology",
       "published": "2026-12-09T13:09:45+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.312
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "source": "BBC Science",
-      "published": "2026-12-09T00:00:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "importance": 2.129
-    },
-    {
-      "title": "Why are data centres such a big deal in Scotland?",
-      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-      "source": "BBC Science",
-      "published": "2026-12-08T18:33:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.053
-    },
-    {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "source": "BBC World",
-      "published": "2026-12-08T17:47:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "importance": 2.043
     },
     {
-      "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
-      "summary": "Woolworths website and apps remain offline due to security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal",
-      "source": "The Guardian",
-      "published": "2026-12-10T05:52:39+00:00",
-      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-      "importance": 1.994
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "source": "BBC Business",
+      "published": "2026-12-11T01:17:07+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.995
     },
     {
-      "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
-      "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Live: Australia cyber-attacks – latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news",
+      "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
+      "summary": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl Ron DeSantis, Florida’s pugnacious Republican governor, crossed a grim milestone on Thursday when he presided over his 50th execution while in office. Willie Crain, 80, was put to death at",
       "source": "The Guardian",
-      "published": "2026-12-10T05:49:13+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "importance": 1.993
-    },
-    {
-      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
-      "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart Get our breaking news email , free app or daily news podcast Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms is straddling the equator",
-      "source": "The Guardian",
-      "published": "2026-12-10T05:19:46+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+      "published": "2026-12-11T00:39:34+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
       "importance": 1.986
     },
     {
-      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-      "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret",
-      "source": "The Guardian",
-      "published": "2026-12-10T05:00:18+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-      "importance": 1.982
-    },
-    {
-      "title": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter",
-      "summary": "Charlotte Head is one of four activists appealing against their sentences for raiding an Israeli arms factory in Bristol The mother of a Palestine Action activist who is appealing against her sentence for involvement in a raid on a Israeli arms factory says it is “the worst thing in the world” to see her",
-      "source": "The Guardian",
-      "published": "2026-12-10T05:00:18+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
-      "importance": 1.982
-    },
-    {
-      "title": "First gas exploration licence in more than a decade approved by NSW government",
-      "summary": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities Get our breaking news email , free app or daily news podcast The New South Wales government has approved the first gas exploration licence in the state in more than a decade",
-      "source": "The Guardian",
-      "published": "2026-12-10T04:52:41+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "source": "BBC World",
+      "published": "2026-12-11T00:11:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "importance": 1.98
     },
     {
-      "title": "Midwives attending homebirths win fight over insurance after government backdown",
-      "summary": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister.",
-      "source": "The Guardian",
-      "published": "2026-12-10T03:23:32+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
-      "importance": 1.96
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "source": "BBC Technology",
+      "published": "2026-12-11T00:02:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.978
     },
     {
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "summary": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. The £570m bill was approved by HM",
+      "source": "The Guardian",
+      "published": "2026-12-11T00:01:41+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "importance": 1.977
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "source": "BBC Business",
+      "published": "2026-12-11T00:00:21+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.977
+    },
+    {
+      "title": "Should you always go to work socials?",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "source": "BBC Business",
+      "published": "2026-12-11T00:01:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.977
+    },
+    {
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major",
+      "source": "The Guardian",
+      "published": "2026-12-10T23:56:09+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "importance": 1.976
+    },
+    {
+      "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+      "summary": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spending into the",
+      "source": "The Guardian",
+      "published": "2026-12-10T23:25:37+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "importance": 1.969
+    },
+    {
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make",
+      "source": "The Guardian",
+      "published": "2026-12-10T23:21:48+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "importance": 1.968
+    },
+    {
+      "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+      "summary": "Federal authorities arrested the elder Markle last month after seizing trove of child sexual abuse material Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty to charges of possessing child sexual abuse images on Thursday in Los Angeles federal court. Markle, whose left leg",
+      "source": "The Guardian",
+      "published": "2026-12-10T23:04:50+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+      "importance": 1.964
+    },
+    {
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. On",
+      "source": "The Guardian",
+      "published": "2026-12-10T22:55:10+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "importance": 1.962
+    },
+    {
+      "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+      "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81. The Vincent singer died of",
+      "source": "The Guardian",
+      "published": "2026-12-10T22:34:31+00:00",
+      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+      "importance": 1.957
+    },
+    {
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
       "source": "BBC World",
-      "published": "2026-12-10T03:04:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.955
+      "published": "2026-12-10T22:16:10+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.953
     },
     {
-      "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – as it happened",
-      "summary": "This live blog is now closed. US attorney general claims New York City needs ‘surge’ of federal officers Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so",
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Thursday",
       "source": "The Guardian",
-      "published": "2026-12-10T03:01:15+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "importance": 1.954
+      "published": "2026-12-10T22:02:47+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "importance": 1.95
     },
     {
-      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-      "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the",
-      "source": "The Guardian",
-      "published": "2026-12-10T02:11:31+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-      "importance": 1.943
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "source": "BBC World",
+      "published": "2026-12-10T21:05:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.937
     },
     {
-      "title": "Labour investigating after ‘cyber incident’ hits party systems",
-      "summary": "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that",
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the",
       "source": "The Guardian",
-      "published": "2026-12-10T01:10:36+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-      "importance": 1.929
+      "published": "2026-12-10T20:24:24+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+      "importance": 1.927
     },
     {
-      "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
-      "summary": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President",
-      "source": "The Guardian",
-      "published": "2026-12-10T01:08:08+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
-      "importance": 1.928
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+      "source": "BBC World",
+      "published": "2026-12-10T20:21:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "importance": 1.926
     },
     {
-      "title": "Row over Biden’s presidential library plans escalate after new pushback",
-      "summary": "After mayor of Wilmington and Joe and Jill Biden Foundation announce plans, library says it wasn’t consulted Joe Biden ’s plans for a presidential library have suffered an embarrassing rebuke after a public library in Delaware denied that it agreed to host the collection. The former US president is seeking",
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that",
       "source": "The Guardian",
-      "published": "2026-12-10T00:49:27+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+      "published": "2026-12-10T20:13:00+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
       "importance": 1.924
     },
     {
-      "title": "US House approves stopgap funding measure to avert government shutdown",
-      "summary": "Senate failed to advance its year-end omnibus bill after four Republicans joined Democrats in opposing the legislation The US House of Representatives on Wednesday approved a stopgap funding measure that will prevent the government from shutting down in two days, though its fate in the Senate remains",
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark",
       "source": "The Guardian",
-      "published": "2026-12-10T00:46:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-      "importance": 1.923
+      "published": "2026-12-10T20:12:34+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "importance": 1.924
     },
     {
-      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-      "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-      "source": "BBC World",
-      "published": "2026-12-10T00:30:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.92
-    },
-    {
-      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-      "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-      "source": "BBC Science",
-      "published": "2026-12-10T00:31:09+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.92
-    },
-    {
-      "title": "What can Germany's far-right AfD do with its new power in the east?",
-      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "source": "BBC World",
-      "published": "2026-12-10T00:26:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "title": "US ends temporary protected status for eligible Lebanese people",
+      "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne Mullin, the homeland security",
+      "source": "The Guardian",
+      "published": "2026-12-10T19:50:03+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
       "importance": 1.919
     },
     {
-      "title": "House passes bill to limit stock trading by top government officials",
-      "summary": "The bipartisan bill bars officeholders to buy stocks from publicly traded companies, but a broader proposal fell short The House passed a bill to curb stock trading by government officials on Wednesday as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on",
+      "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+      "summary": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award Jonathan Jones’s view: ‘A pretentious verdict that will leave many puzzled and unengaged’ An artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon",
       "source": "The Guardian",
-      "published": "2026-12-10T00:22:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
-      "importance": 1.918
+      "published": "2026-12-10T19:50:00+00:00",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+      "importance": 1.919
     },
     {
-      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-      "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists",
-      "source": "The Guardian",
-      "published": "2026-12-10T00:01:12+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "source": "BBC World",
+      "published": "2026-12-10T19:28:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.914
+    },
+    {
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "source": "BBC World",
+      "published": "2026-12-10T19:23:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
       "importance": 1.913
     },
     {
-      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
-      "summary": "Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said. Prof Adam Scaife, who",
+      "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+      "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists have found that people who",
       "source": "The Guardian",
-      "published": "2026-12-10T00:01:12+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+      "published": "2026-12-10T19:24:11+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
       "importance": 1.913
     },
     {
-      "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
-      "summary": "Report is expected to disclose meetings and events the PM attended while mayor of Greater Manchester Andy Burnham is expected to publish a dossier of his links to Manchester City, including meetings, dinners and free tickets. The prime minister will publish a report on Thursday of meetings and events he",
+      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+      "summary": "Ministers agree to extend temporary skilled worker visa arrangements for prison staff to July 2028 Hundreds of overseas prison officers in England and Wales who believed they would have to leave their jobs at the end of the year have been offered an opportunity to stay by ministers amid concerns over",
       "source": "The Guardian",
-      "published": "2026-12-09T23:41:22+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
-      "importance": 1.908
+      "published": "2026-12-10T19:16:18+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+      "importance": 1.911
     },
     {
-      "title": "Colombia president says his helicopter targeted in drone attack",
-      "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a video posted",
+      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades.",
       "source": "The Guardian",
-      "published": "2026-12-09T23:29:12+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-      "importance": 1.905
+      "published": "2026-12-10T18:59:41+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+      "importance": 1.907
     },
     {
-      "title": "Has Australia's under-16s social media ban worked, one year on?",
-      "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
       "source": "BBC World",
-      "published": "2026-12-09T23:09:13+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.901
+      "published": "2026-12-10T18:01:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.894
     },
     {
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
-      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "source": "BBC World",
-      "published": "2026-12-09T23:05:22+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.9
-    },
-    {
-      "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-      "summary": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade. Patel, whose visit was first reported",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human",
       "source": "The Guardian",
-      "published": "2026-12-09T22:38:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-      "importance": 1.893
+      "published": "2026-12-10T17:42:51+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "importance": 1.89
     },
     {
-      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-      "summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with",
-      "source": "The Guardian",
-      "published": "2026-12-09T22:21:04+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-      "importance": 1.889
-    },
-    {
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "source": "BBC Business",
-      "published": "2026-12-09T21:05:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.872
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
       "source": "BBC World",
-      "published": "2026-12-09T21:02:37+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T17:31:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.887
+    },
+    {
+      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+      "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an",
+      "source": "The Guardian",
+      "published": "2026-12-10T17:22:57+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+      "importance": 1.885
+    },
+    {
+      "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
+      "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite now facing charges of",
+      "source": "The Guardian",
+      "published": "2026-12-10T17:14:40+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
+      "importance": 1.883
+    },
+    {
+      "title": "How much crime is there on the New York City subway?",
+      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+      "source": "BBC World",
+      "published": "2026-12-10T16:46:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.877
+    },
+    {
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+      "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and",
+      "source": "The Guardian",
+      "published": "2026-12-10T16:23:31+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
       "importance": 1.871
-    },
-    {
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "source": "BBC Business",
-      "published": "2026-12-09T20:30:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.864
-    },
-    {
-      "title": "North Koreans told to use app to donate for warships",
-      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "source": "BBC World",
-      "published": "2026-12-08T04:19:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.856
-    },
-    {
-      "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
-      "summary": "Police to take no further action against four of five men detained close to Gloucestershire base in September Four of the five men arrested near RAF Fairford in September have been cleared of criminal wrongdoing by counter-terrorism detectives. Armed police arrested the group near the military base in the",
-      "source": "The Guardian",
-      "published": "2026-12-09T19:36:54+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-      "importance": 1.851
-    },
-    {
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-      "source": "BBC World",
-      "published": "2026-12-09T19:29:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.85
-    },
-    {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "source": "BBC World",
-      "published": "2026-12-09T19:25:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.849
-    },
-    {
-      "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-      "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationship with Israel during a",
-      "source": "The Guardian",
-      "published": "2026-12-09T19:26:48+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-      "importance": 1.849
-    },
-    {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "source": "BBC Technology",
-      "published": "2026-12-09T19:19:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.848
     }
   ]
 }
