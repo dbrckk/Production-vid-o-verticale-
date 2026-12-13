@@ -1,15 +1,63 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T01:37:39.088051+00:00",
+  "generated_at": "2026-12-13T00:14:15.710484+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-      "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
-      "source": "BBC Science",
-      "published": "2026-12-09T06:04:41+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.712
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "summary": "Queensland supermarkets worst hit, with red meat supplies to NSW, Victoria and SA improving Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks that caused widespread disruption to supplies.",
+      "source": "The Guardian",
+      "published": "2026-12-12T23:41:31+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+      "importance": 2.542
+    },
+    {
+      "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+      "summary": "Areas most in need will have access by 2030 under 10-year plan set to be unveiled next week Deprived towns will get dedicated funding for a youth club, a library and green space under Andy Burnham’s 10-year plan to revitalise Britain. The most deprived areas of England have the least access to green space .",
+      "source": "The Guardian",
+      "published": "2026-12-12T22:30:46+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+      "importance": 2.526
+    },
+    {
+      "title": "UK seeks Trump backing for major debt deal for poorer countries",
+      "summary": "Exclusive: Treasury officials visit Washington to discuss proposals Gordon Brown is helping to develop for Britain’s G20 presidency next year Senior Treasury officials travelled to Washington DC this week in an attempt to persuade Donald Trump’s administration to sign up to a major debt deal for poorer",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:00:39+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+      "importance": 2.45
+    },
+    {
+      "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+      "summary": "Exclusive : Meta, Google, TikTok and Microsoft’s LinkedIn were all covered by scheme initially forecast to raise up to $250m annually for Australian journalism Get our breaking news email , free app or daily news podcast Meta will not strike deals with Australian media outlets under the government’s news",
+      "source": "The Guardian",
+      "published": "2026-12-12T14:00:36+00:00",
+      "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
+      "importance": 2.408
+    },
+    {
+      "title": "Mechanics warn social media DIY car repairs can be dangerous",
+      "summary": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
+      "source": "BBC Business",
+      "published": "2026-12-12T07:05:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
+      "importance": 2.312
+    },
+    {
+      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+      "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email , free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Australia resigned to",
+      "source": "The Guardian",
+      "published": "2026-12-12T05:41:26+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+      "importance": 2.292
+    },
+    {
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "source": "BBC World",
+      "published": "2026-12-12T03:26:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.261
     },
     {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
@@ -17,7 +65,7 @@
       "source": "BBC World",
       "published": "2026-12-11T17:03:26+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.431
+      "importance": 2.117
     },
     {
       "title": "Why this super El Niño is raising new questions about our changing climate",
@@ -25,7 +73,7 @@
       "source": "BBC Science",
       "published": "2026-12-10T00:27:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "importance": 2.417
+      "importance": 2.103
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -33,7 +81,7 @@
       "source": "BBC Technology",
       "published": "2026-12-11T13:53:36+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.387
+      "importance": 2.073
     },
     {
       "title": "UK economy stalls in October but overall growth robust",
@@ -41,31 +89,127 @@
       "source": "BBC Business",
       "published": "2026-12-11T10:07:51+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.335
+      "importance": 2.021
     },
     {
-      "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-      "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor announced plans to cut more",
-      "source": "The Guardian",
-      "published": "2026-12-11T08:53:06+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-      "importance": 2.317
-    },
-    {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
       "source": "BBC World",
-      "published": "2026-12-11T06:03:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.278
+      "published": "2026-12-13T00:13:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.0
     },
     {
-      "title": "World leaders welcome Eisenkot’s election – as it happened",
-      "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on",
+      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email , free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney , police say. About 1am on Sunday",
       "source": "The Guardian",
-      "published": "2026-12-11T02:40:37+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "importance": 2.231
+      "published": "2026-12-13T00:04:40+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+      "importance": 1.998
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "source": "BBC World",
+      "published": "2026-12-12T22:59:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.983
+    },
+    {
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect",
+      "source": "The Guardian",
+      "published": "2026-12-12T21:48:48+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "importance": 1.966
+    },
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "source": "BBC World",
+      "published": "2026-12-12T21:08:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.957
+    },
+    {
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart and questioning whether he",
+      "source": "The Guardian",
+      "published": "2026-12-12T20:15:54+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "importance": 1.945
+    },
+    {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "source": "BBC World",
+      "published": "2026-12-12T19:36:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.936
+    },
+    {
+      "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+      "summary": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism JD Vance is expected to call on corporate executives Saturday to ensure workers benefit financially from advances in artificial intelligence ( AI ), warning that widening economic inequality could",
+      "source": "The Guardian",
+      "published": "2026-12-12T19:12:24+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "importance": 1.93
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "source": "BBC World",
+      "published": "2026-12-12T19:03:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.928
+    },
+    {
+      "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+      "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about",
+      "source": "The Guardian",
+      "published": "2026-12-12T19:00:44+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
+      "importance": 1.927
+    },
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "source": "BBC World",
+      "published": "2026-12-12T18:35:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.922
+    },
+    {
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "summary": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite earlier",
+      "source": "The Guardian",
+      "published": "2026-12-12T18:38:29+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "importance": 1.922
+    },
+    {
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "source": "BBC World",
+      "published": "2026-12-12T17:59:21+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.913
+    },
+    {
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+      "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:59:59+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "importance": 1.913
+    },
+    {
+      "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+      "summary": "Defense claimed potential bias of jurors, which could have led to death sentence being overturned A federal court has denied a request by the Boston Marathon bombing ’s surviving perpetrator, Dzhokhar Tsarnaev , to retroactively remove two jurors from his case, accusing them of bias – a move that would have",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:09:59+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+      "importance": 1.902
     },
     {
       "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -73,7 +217,31 @@
       "source": "BBC Business",
       "published": "2026-12-11T01:34:21+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.216
+      "importance": 1.902
+    },
+    {
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing. Andy Burnham joked this week he was practising",
+      "source": "The Guardian",
+      "published": "2026-12-12T17:00:40+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "importance": 1.9
+    },
+    {
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff",
+      "source": "The Guardian",
+      "published": "2026-12-12T16:35:24+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "importance": 1.894
+    },
+    {
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+      "summary": "UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK Atomic Energy Authority",
+      "source": "The Guardian",
+      "published": "2026-12-12T16:29:55+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+      "importance": 1.893
     },
     {
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
@@ -81,15 +249,79 @@
       "source": "BBC World",
       "published": "2026-12-11T00:42:04+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.204
+      "importance": 1.89
     },
     {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "summary": "Police said attack would have been far deadlier if not for the response of guards, who confronted and killed gunman At least 150 men, women and children were inside a Milwaukee mosque that was targeted by a 19-year-old man who shot and killed a person and wounded a second before himself being shot dead.",
+      "source": "The Guardian",
+      "published": "2026-12-12T15:26:45+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+      "importance": 1.878
+    },
+    {
+      "title": "Investigation after hundreds of fish found dead",
+      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "source": "BBC Science",
+      "published": "2026-12-12T15:02:22+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.872
+    },
+    {
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly",
+      "source": "The Guardian",
+      "published": "2026-12-12T15:00:37+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+      "importance": 1.872
+    },
+    {
+      "title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent Catalonia. Puigdemont had been",
+      "source": "The Guardian",
+      "published": "2026-12-12T14:52:36+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+      "importance": 1.87
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "source": "BBC World",
-      "published": "2026-12-10T23:43:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "importance": 2.19
+      "published": "2026-12-12T14:21:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.863
+    },
+    {
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at",
+      "source": "The Guardian",
+      "published": "2026-12-12T14:17:52+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "importance": 1.862
+    },
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "source": "BBC World",
+      "published": "2026-12-12T13:56:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.857
+    },
+    {
+      "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+      "summary": "The 24-year-old was detained under Mental Health Act after CCTV footage showed man trying to abduct child in Streatham A 24-year-old man has been detained under the Mental Health Act on suspicion of attempting to kidnap a three-year-old girl in south London. The Metropolitan police said the man was arrested",
+      "source": "The Guardian",
+      "published": "2026-12-12T13:56:21+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
+      "importance": 1.857
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC World",
+      "published": "2026-12-12T12:44:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.84
     },
     {
       "title": "BBC Inside Science",
@@ -97,311 +329,79 @@
       "source": "BBC Science",
       "published": "2026-12-10T21:00:00+00:00",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-      "importance": 2.152
-    },
-    {
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The",
-      "source": "The Guardian",
-      "published": "2026-12-10T12:00:27+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "importance": 2.027
-    },
-    {
-      "title": "Chileans turn on far-right president who took power after election landslide",
-      "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest",
-      "source": "The Guardian",
-      "published": "2026-12-10T11:00:26+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-      "importance": 2.014
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "source": "BBC Business",
-      "published": "2026-12-10T10:10:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "importance": 2.002
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "source": "BBC World",
-      "published": "2026-12-12T01:25:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.997
-    },
-    {
-      "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
-      "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open the",
-      "source": "The Guardian",
-      "published": "2026-12-12T01:03:36+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
-      "importance": 1.992
-    },
-    {
-      "title": "Tech Now",
-      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
-      "source": "BBC Technology",
-      "published": "2026-12-12T01:00:00+00:00",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-      "importance": 1.991
-    },
-    {
-      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
-      "summary": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark",
-      "source": "The Guardian",
-      "published": "2026-12-12T00:55:20+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "importance": 1.99
-    },
-    {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "source": "BBC Technology",
-      "published": "2026-12-12T00:28:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.984
-    },
-    {
-      "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
-      "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The disclosure",
-      "source": "The Guardian",
-      "published": "2026-12-12T00:01:12+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
-      "importance": 1.978
-    },
-    {
-      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-      "summary": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be",
-      "source": "The Guardian",
-      "published": "2026-12-11T23:37:02+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-      "importance": 1.972
-    },
-    {
-      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-      "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal. The long-awaited disclosure leaves",
-      "source": "The Guardian",
-      "published": "2026-12-11T23:13:16+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-      "importance": 1.967
-    },
-    {
-      "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-      "summary": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wednesday called on",
-      "source": "The Guardian",
-      "published": "2026-12-11T23:12:29+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-      "importance": 1.966
-    },
-    {
-      "title": "Rare bats get £260k home renovation to protect species",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "source": "BBC Science",
-      "published": "2026-12-11T23:01:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.964
-    },
-    {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore",
-      "source": "The Guardian",
-      "published": "2026-12-11T22:48:21+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "importance": 1.961
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "source": "BBC World",
-      "published": "2026-12-11T22:21:56+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.955
-    },
-    {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "source": "BBC World",
-      "published": "2026-12-11T22:08:16+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "importance": 1.952
-    },
-    {
-      "title": "A-level and GCSE exams could feature more multiple choice questions",
-      "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by England’s exams watchdog. Research and analysis by",
-      "source": "The Guardian",
-      "published": "2026-12-11T21:57:41+00:00",
-      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-      "importance": 1.949
-    },
-    {
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "source": "BBC Technology",
-      "published": "2026-12-11T21:49:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.947
+      "importance": 1.838
     },
     {
       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi",
+      "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first",
       "source": "The Guardian",
-      "published": "2026-12-11T21:41:24+00:00",
+      "published": "2026-12-12T11:50:21+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-      "importance": 1.945
+      "importance": 1.828
     },
     {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
       "source": "BBC World",
-      "published": "2026-12-11T20:56:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.935
+      "published": "2026-12-12T11:33:13+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.824
     },
     {
-      "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
-      "summary": "Downing St releases details of 54 events which covered the period when he was mayor of Greater Manchester Full report: Andy Burnham had 54 meetings with Manchester City officials, records show Burnham ordered the GMCA to conduct a “manual trawl” of his interactions with Manchester City in October, which was",
-      "source": "The Guardian",
-      "published": "2026-12-11T20:54:06+00:00",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-      "importance": 1.934
-    },
-    {
-      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "summary": "Hacks, which also hit New Look, may have been by group specialising in data theft with aim of extorting ransom The websites of three of Britain’s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were",
-      "source": "The Guardian",
-      "published": "2026-12-11T20:15:10+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-      "importance": 1.925
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "source": "BBC World",
-      "published": "2026-12-11T18:56:18+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.907
+      "published": "2026-12-12T11:14:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.82
     },
     {
-      "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-      "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crossed the Channel in 1066 to",
-      "source": "The Guardian",
-      "published": "2026-12-11T17:51:37+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-      "importance": 1.892
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+      "source": "BBC Business",
+      "published": "2026-12-12T09:17:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.792
     },
     {
-      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-      "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on",
-      "source": "The Guardian",
-      "published": "2026-12-10T01:56:53+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-      "importance": 1.888
+      "title": "Food bank fears closure could lead to shoplifting",
+      "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+      "source": "BBC Business",
+      "published": "2026-12-12T09:07:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.79
     },
     {
-      "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-      "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive",
-      "source": "The Guardian",
-      "published": "2026-12-11T17:26:22+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-      "importance": 1.886
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "source": "BBC World",
+      "published": "2026-12-12T07:42:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.77
     },
     {
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "title": "Lego owner set to take over UK theme park giant",
+      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "source": "BBC Business",
+      "published": "2026-12-12T07:25:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.767
+    },
+    {
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
       "source": "BBC Science",
-      "published": "2026-12-11T17:06:23+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.882
+      "published": "2026-12-12T07:12:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.764
     },
     {
-      "title": "What to know about the new US ban on popular hemp products",
-      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "source": "BBC World",
-      "published": "2026-12-11T16:54:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.879
-    },
-    {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "source": "BBC World",
-      "published": "2026-12-11T16:43:48+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.876
-    },
-    {
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-      "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally",
-      "source": "The Guardian",
-      "published": "2026-12-11T16:40:42+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "importance": 1.876
-    },
-    {
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "source": "BBC Technology",
-      "published": "2026-12-11T16:21:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.871
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-      "source": "BBC Technology",
-      "published": "2026-12-11T16:02:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.867
-    },
-    {
-      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-      "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukraine’s most senior and",
-      "source": "The Guardian",
-      "published": "2026-12-11T15:48:47+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-      "importance": 1.864
-    },
-    {
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "title": "Recycling centre looking to make Christmas more affordable",
+      "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
       "source": "BBC Business",
-      "published": "2026-12-10T00:00:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.861
-    },
-    {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "source": "BBC World",
-      "published": "2026-12-11T15:11:21+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "importance": 1.855
-    },
-    {
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-      "source": "BBC World",
-      "published": "2026-12-11T14:55:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.851
-    },
-    {
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "source": "BBC Business",
-      "published": "2026-12-11T13:47:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.836
-    },
-    {
-      "title": "NHS contract with Palantir to cost three times original estimate",
-      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-      "source": "BBC Business",
-      "published": "2026-12-11T13:44:53+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.835
+      "published": "2026-12-12T07:05:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.762
     }
   ]
 }
