@@ -1,31 +1,151 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T06:31:18.482329+00:00",
+  "generated_at": "2026-12-15T05:19:02.931139+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and",
-      "source": "The Guardian",
-      "published": "2026-12-14T05:00:27+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "importance": 2.529
+      "title": "New environment minister appointed to tackle climate change challenge",
+      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "source": "BBC Science",
+      "published": "2026-12-14T19:30:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.964
     },
     {
-      "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local authorities. Footage from state",
+      "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
+      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the",
       "source": "The Guardian",
-      "published": "2026-12-14T04:56:11+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "importance": 2.528
+      "published": "2026-12-15T05:03:11+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "importance": 2.546
+    },
+    {
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "source": "BBC World",
+      "published": "2026-12-15T04:15:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "importance": 2.535
+    },
+    {
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "source": "BBC World",
+      "published": "2026-12-15T04:05:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.533
+    },
+    {
+      "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+      "summary": "Agents testified they detained immigrants after vehicle stops based on supervisors’ heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later A supervisor’s heart emoji in an online chat was enough to detain immigrants picked up by federal agents during vehicle stops in the",
+      "source": "The Guardian",
+      "published": "2026-12-15T02:59:13+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
+      "importance": 2.518
+    },
+    {
+      "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+      "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more Warren Buffett ’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the longtime employees at",
+      "source": "The Guardian",
+      "published": "2026-12-15T00:34:43+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+      "importance": 2.484
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "source": "BBC World",
+      "published": "2026-12-14T23:27:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.469
+    },
+    {
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the US and China",
+      "source": "The Guardian",
+      "published": "2026-12-14T22:54:36+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "importance": 2.461
+    },
+    {
+      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Nils Pratley: The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? BP will leave the North Sea oil basin after six decades working in UK waters after striking a",
+      "source": "The Guardian",
+      "published": "2026-12-14T20:52:48+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "importance": 2.433
+    },
+    {
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "source": "BBC World",
+      "published": "2026-12-14T19:37:42+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.415
+    },
+    {
+      "title": "Trade wars, real wars and the economics of the G20",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "source": "BBC Business",
+      "published": "2026-12-14T15:44:55+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.362
+    },
+    {
+      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+      "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known",
+      "source": "The Guardian",
+      "published": "2026-12-14T15:35:35+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "importance": 2.359
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "source": "BBC World",
+      "published": "2026-12-14T15:03:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "importance": 2.352
     },
     {
       "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
       "source": "BBC Business",
-      "published": "2026-12-14T03:42:45+00:00",
+      "published": "2026-12-14T12:31:22+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.511
+      "importance": 2.317
+    },
+    {
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed",
+      "source": "The Guardian",
+      "published": "2026-12-14T12:09:25+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "importance": 2.312
+    },
+    {
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in",
+      "source": "The Guardian",
+      "published": "2026-12-14T09:57:54+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "importance": 2.281
+    },
+    {
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "source": "BBC World",
+      "published": "2026-12-14T09:19:52+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.272
+    },
+    {
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and",
+      "source": "The Guardian",
+      "published": "2026-12-14T05:00:27+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "importance": 2.212
     },
     {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
@@ -33,7 +153,183 @@
       "source": "BBC Science",
       "published": "2026-12-14T01:09:17+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.475
+      "importance": 2.159
+    },
+    {
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "source": "BBC Business",
+      "published": "2026-12-14T00:01:45+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.143
+    },
+    {
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead",
+      "source": "The Guardian",
+      "published": "2026-12-15T05:00:12+00:00",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "importance": 1.996
+    },
+    {
+      "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
+      "summary": "EHRC says party in England and Wales has given sufficient assurances about implications of policy The Equality and Human Rights Commission will not take any action against the Greens in connection with their policy equating Zionism with racism, saying the party had given sufficient assurances about its",
+      "source": "The Guardian",
+      "published": "2026-12-15T05:00:13+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+      "importance": 1.996
+    },
+    {
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "source": "BBC World",
+      "published": "2026-12-15T04:14:31+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.985
+    },
+    {
+      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+      "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and",
+      "source": "The Guardian",
+      "published": "2026-12-15T04:00:10+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+      "importance": 1.982
+    },
+    {
+      "title": "The secrets of the ICE spies disguised as activists - podcast",
+      "summary": "What do newly released court documents reveal about Operation Puppet Master? Helen Pidd speaks to Guardian US correspondent Sam Levin ‘My partner and I came out here after Alex died and we’re just trying to get involved and have our voices heard.’ This is the voice note of Sarah, a woman seeking to join",
+      "source": "The Guardian",
+      "published": "2026-12-15T03:00:09+00:00",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/15/the-secrets-of-the-ice-spies-disguised-as-activists-podcast",
+      "importance": 1.968
+    },
+    {
+      "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+      "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions",
+      "source": "The Guardian",
+      "published": "2026-12-15T02:33:11+00:00",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+      "importance": 1.962
+    },
+    {
+      "title": "First major redesign of euro banknotes revealed",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "source": "BBC World",
+      "published": "2026-12-15T02:21:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.959
+    },
+    {
+      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+      "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in",
+      "source": "The Guardian",
+      "published": "2026-12-15T02:23:52+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+      "importance": 1.959
+    },
+    {
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "source": "BBC World",
+      "published": "2026-12-15T02:18:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.958
+    },
+    {
+      "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+      "summary": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety risk and should be grounded, a",
+      "source": "The Guardian",
+      "published": "2026-12-15T02:05:24+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
+      "importance": 1.955
+    },
+    {
+      "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+      "summary": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has postponed the book tour for his",
+      "source": "The Guardian",
+      "published": "2026-12-15T01:15:09+00:00",
+      "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+      "importance": 1.944
+    },
+    {
+      "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "source": "BBC Business",
+      "published": "2026-12-15T00:55:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.939
+    },
+    {
+      "title": "How India became the world's 'protest capital'",
+      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "source": "BBC World",
+      "published": "2026-12-15T00:31:52+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.934
+    },
+    {
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+      "summary": "This live blog is now closed. For the latest, read our full report: US supreme court won’t hear case on Ten Commandments in public schools Sign up for the Breaking News US email Ivanka Trump , Donald Trump’s eldest daughter, said this morning that she was not interested in becoming the next US ambassador to",
+      "source": "The Guardian",
+      "published": "2026-12-15T00:35:00+00:00",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "importance": 1.934
+    },
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "source": "BBC World",
+      "published": "2026-12-15T00:03:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.927
+    },
+    {
+      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+      "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+      "source": "BBC World",
+      "published": "2026-12-14T23:08:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.914
+    },
+    {
+      "title": "Caesareans under general anaesthetic 60% more likely in deprived areas",
+      "summary": "Study of 180,000 women in Scotland over a decade finds disparity across planned and unplanned caesarean births Women from deprived areas are almost 60% more likely to be given a general anaesthetic for a caesarean birth, and are more likely to have a difficult recovery, research has found. The study, led by",
+      "source": "The Guardian",
+      "published": "2026-12-14T23:01:04+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas",
+      "importance": 1.913
+    },
+    {
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties",
+      "source": "The Guardian",
+      "published": "2026-12-14T22:54:23+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "importance": 1.911
+    },
+    {
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
+      "source": "BBC World",
+      "published": "2026-12-14T22:25:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.904
+    },
+    {
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "source": "BBC World",
+      "published": "2026-12-14T22:17:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.902
+    },
+    {
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "source": "BBC World",
+      "published": "2026-12-14T21:38:18+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "importance": 1.893
     },
     {
       "title": "Palace warning over Andrew bankers' North Korea links",
@@ -41,367 +337,71 @@
       "source": "BBC Business",
       "published": "2026-12-13T06:01:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.21
+      "importance": 1.893
     },
     {
-      "title": "Would you charge guests for a Christmas meal?",
-      "summary": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
-      "source": "BBC Business",
-      "published": "2026-12-14T06:25:50+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.999
-    },
-    {
-      "title": "Christmas easier for families in need thanks to donations, charity says",
-      "summary": "A charity in Lancashire says they have collected more than 10,000 Christmas donations for children.",
-      "source": "BBC Business",
-      "published": "2026-12-14T06:22:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.998
-    },
-    {
-      "title": "Is Meta down? Instagram, Facebook, WhatsApp outage reported by users in US and Australia",
-      "summary": "Thousands report issues accessing Meta social media platforms, according to outage tracker site Down Detector Thousands of users in the US and Australia have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Down Detector. Australian users across social media giant",
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his",
       "source": "The Guardian",
-      "published": "2026-12-14T06:19:29+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "importance": 1.997
+      "published": "2026-12-14T20:12:46+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "importance": 1.874
     },
     {
-      "title": "Bondi anniversary latest updates: Mourners gather to honour the ‘precious lives taken from us’ at Bondi national commemoration service",
-      "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear.",
+      "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+      "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers",
       "source": "The Guardian",
-      "published": "2026-12-14T06:16:22+00:00",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "importance": 1.997
-    },
-    {
-      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
-      "source": "BBC Science",
-      "published": "2026-12-14T05:59:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.993
-    },
-    {
-      "title": "Violent political gangs in Kenya use TikTok to advertise their services",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are increasingly moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research",
-      "source": "The Guardian",
-      "published": "2026-12-14T06:00:27+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "importance": 1.993
-    },
-    {
-      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-      "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even finding underwear, socks and",
-      "source": "The Guardian",
-      "published": "2026-12-14T06:00:26+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-      "importance": 1.993
-    },
-    {
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens",
-      "source": "The Guardian",
-      "published": "2026-12-14T05:10:05+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "importance": 1.981
-    },
-    {
-      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis",
-      "source": "The Guardian",
-      "published": "2026-12-14T05:00:25+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "importance": 1.979
-    },
-    {
-      "title": "UK house prices could fall by 1% in 2027, Rightmove says",
-      "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 UK house prices could drop by 1% in 2027, Rightmove has predicted, after a sharp fall in December as a slowdown in the property market deepens. Average new seller asking prices fell by 2.9%",
-      "source": "The Guardian",
-      "published": "2026-12-14T05:00:27+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
-      "importance": 1.979
-    },
-    {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "source": "BBC Technology",
-      "published": "2026-12-14T04:45:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.975
-    },
-    {
-      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major",
-      "source": "The Guardian",
-      "published": "2026-12-14T04:29:59+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "importance": 1.972
-    },
-    {
-      "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
-      "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email , free app or daily news podcast The traditional owners of world heritage-listed K’gari say the Queensland government did not consult them before",
-      "source": "The Guardian",
-      "published": "2026-12-14T04:27:28+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-      "importance": 1.971
-    },
-    {
-      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-      "source": "BBC World",
-      "published": "2026-12-14T01:45:17+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.934
-    },
-    {
-      "title": "One person killed in shooting at Indiana mall, with suspect still at large",
-      "summary": "Police say 19-year-old man was killed after shooting at College Mall in Bloomington and investigation is ongoing Police responded to reports of a shooting on Sunday afternoon at an Indiana shopping mall as alerts warned people to shelter in place. They later said one person had been killed in the violence.",
-      "source": "The Guardian",
-      "published": "2026-12-14T01:30:34+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
-      "importance": 1.93
-    },
-    {
-      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as",
-      "source": "The Guardian",
-      "published": "2026-12-14T01:24:02+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "importance": 1.929
-    },
-    {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "source": "BBC World",
-      "published": "2026-12-14T01:18:38+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.928
-    },
-    {
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "source": "BBC World",
-      "published": "2026-12-14T01:08:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.925
-    },
-    {
-      "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
-      "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was sworn in on Sunday as the 44th mayor of Los Angeles . A democratic socialist, she joins the",
-      "source": "The Guardian",
-      "published": "2026-12-14T00:40:02+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-      "importance": 1.919
-    },
-    {
-      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "source": "BBC Business",
-      "published": "2026-12-14T00:01:45+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.91
-    },
-    {
-      "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
-      "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formally accept the",
-      "source": "The Guardian",
-      "published": "2026-12-13T23:55:24+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-      "importance": 1.908
-    },
-    {
-      "title": "Should India's bank customers be worried about their money?",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "source": "BBC World",
-      "published": "2026-12-13T23:34:11+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.903
-    },
-    {
-      "title": "Burnham rules out Scottish-style model for English social care system",
-      "summary": "PM says service ‘will be very much an English model’ as Casey report expected to say Scottish system inadequate Andy Burnham has ruled out a Scottish-style model for the English social care system, saying his proposed national care service “will be very much an English model”. Louise Casey’s interim report",
-      "source": "The Guardian",
-      "published": "2026-12-13T22:30:15+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
-      "importance": 1.889
-    },
-    {
-      "title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
-      "summary": "PM says he is committed to principle of a licence fee paid by users, and ‘prepared to be unpopular’, but that rumours of extra levy are false Andy Burnham has said he is committed to the “principle” of a licence fee paid by users and ruled out the possibility of a Netflix “top-up” tax, saying it was a scare",
-      "source": "The Guardian",
-      "published": "2026-12-13T22:00:15+00:00",
-      "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
-      "importance": 1.882
-    },
-    {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "source": "BBC World",
-      "published": "2026-12-13T20:59:41+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T19:46:47+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
       "importance": 1.868
     },
     {
-      "title": "Burnham discussed football regulator with Man City executives at 2023 meeting",
-      "summary": "PM says ‘nobody puts ideas in my head’ as he offers new detail on engagements while mayor of Greater Manchester Andy Burnham discussed the independent football regulator in his meeting with Manchester City executives, he said on Sunday: the first time he has disclosed what took place in the 2023 meeting",
+      "title": "‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time",
+      "summary": "Women both survived being drugged by their husbands being before sexually abused by different men multiple times Gisèle Pelicot and Joanne Young, who were both drugged by their husbands and sexually abused, have met for the first time to discuss their ordeal. Pelicot’s former spouse, Dominique, was jailed",
       "source": "The Guardian",
-      "published": "2026-12-13T21:00:14+00:00",
-      "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
+      "published": "2026-12-14T19:49:12+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
       "importance": 1.868
     },
     {
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
+      "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
       "source": "BBC World",
-      "published": "2026-12-13T20:10:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.856
+      "published": "2026-12-14T19:31:20+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.864
     },
     {
-      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-      "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to confront him about the scale of",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "source": "BBC World",
+      "published": "2026-12-14T18:16:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.847
+    },
+    {
+      "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+      "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into a series of blasts that",
       "source": "The Guardian",
-      "published": "2026-12-13T20:00:12+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-      "importance": 1.854
+      "published": "2026-12-14T18:18:03+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+      "importance": 1.847
     },
     {
-      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+      "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+      "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the",
+      "source": "The Guardian",
+      "published": "2026-12-14T18:13:02+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+      "importance": 1.846
+    },
+    {
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
       "source": "BBC World",
-      "published": "2026-12-13T19:22:18+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T18:07:22+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
       "importance": 1.845
-    },
-    {
-      "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-      "summary": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border Protection (CBP) officer in San Francisco on Friday was Olivia Kim Quinn, 50, a paraeducator at Lowell high school and mother of",
-      "source": "The Guardian",
-      "published": "2026-12-13T19:17:55+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
-      "importance": 1.844
-    },
-    {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "source": "BBC World",
-      "published": "2026-12-13T19:02:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.841
-    },
-    {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "source": "BBC World",
-      "published": "2026-12-13T18:45:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.837
-    },
-    {
-      "title": "Up, up and away: house floats over California in recreation of Pixar film",
-      "summary": "Riverside county stunt, aimed at nabbing two world records, lasted for eight hours thanks to 609 helium-filled balloons A real-life recreation of the beloved Pixar film Up sent a house soaring above southern California on Friday morning, with 609 helium-filled balloons carrying the structure into the sky",
-      "source": "The Guardian",
-      "published": "2026-12-13T18:41:30+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california",
-      "importance": 1.836
-    },
-    {
-      "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-      "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le",
-      "source": "The Guardian",
-      "published": "2026-12-13T18:21:36+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-      "importance": 1.831
-    },
-    {
-      "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
-      "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a pathway to meeting the Nato target of 3.5% of gross domestic product by 2035. The chancellor",
-      "source": "The Guardian",
-      "published": "2026-12-13T18:00:10+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-      "importance": 1.826
-    },
-    {
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "summary": "Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured more than 1,700 others. The ruins of the Prva Iskra defence",
-      "source": "The Guardian",
-      "published": "2026-12-13T17:15:15+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "importance": 1.816
-    },
-    {
-      "title": "TV actor Lee Majors dies aged 87",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "source": "BBC World",
-      "published": "2026-12-13T16:43:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.808
-    },
-    {
-      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof",
-      "source": "The Guardian",
-      "published": "2026-12-13T15:59:39+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "importance": 1.798
-    },
-    {
-      "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-      "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked",
-      "source": "The Guardian",
-      "published": "2026-12-13T15:54:54+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-      "importance": 1.797
-    },
-    {
-      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "source": "BBC Science",
-      "published": "2026-12-13T13:57:23+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.77
-    },
-    {
-      "title": "Rare species of spider found in Wales for the first time",
-      "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
-      "source": "BBC Science",
-      "published": "2026-12-13T12:50:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.754
-    },
-    {
-      "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-      "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid and may be disturbing Graphic images of Afghans killed by SAS soldiers 15 years ago are to be forensically examined for the first",
-      "source": "The Guardian",
-      "published": "2026-12-13T12:47:24+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
-      "importance": 1.754
-    },
-    {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "source": "BBC World",
-      "published": "2026-12-13T11:33:40+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.737
-    },
-    {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "source": "BBC World",
-      "published": "2026-12-13T10:38:08+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.724
-    },
-    {
-      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-      "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
-      "source": "BBC Business",
-      "published": "2026-12-13T07:13:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.676
     }
   ]
 }
