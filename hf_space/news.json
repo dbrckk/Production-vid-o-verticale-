@@ -1,23 +1,47 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T18:59:25.021544+00:00",
+  "generated_at": "2026-12-17T06:05:43.921938+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
-      "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The National Association of Home ‌Builders/Wells Fargo",
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one",
       "source": "The Guardian",
-      "published": "2026-12-16T17:28:12+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-      "importance": 3.079
+      "published": "2026-12-17T05:00:05+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "importance": 4.185
     },
     {
-      "title": "Chipotle to ditch Teflon grills and cookware after social media backlash",
-      "summary": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns Chipotle has announced it will ditch its Teflon grills and cookware as it faces social media outrage over the company’s use of toxic chemicals to prepare meat for its Mexican fare. On Sunday",
+      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "summary": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of imminent bomb attacks in emails that cited the recent attempt to carry out a mass shooting at a mosque in the US city of Milwaukee.",
       "source": "The Guardian",
-      "published": "2026-12-16T17:17:05+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
-      "importance": 2.526
+      "published": "2026-12-17T05:00:06+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+      "importance": 2.535
+    },
+    {
+      "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+      "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email , free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent investigation after it was discovered the wrong body",
+      "source": "The Guardian",
+      "published": "2026-12-17T04:35:14+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+      "importance": 2.529
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "source": "BBC Technology",
+      "published": "2026-12-17T03:28:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.513
+    },
+    {
+      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "source": "BBC Science",
+      "published": "2026-12-17T00:51:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.477
     },
     {
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -25,7 +49,7 @@
       "source": "The Guardian",
       "published": "2026-12-16T16:31:39+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "importance": 2.516
+      "importance": 2.362
     },
     {
       "title": "Galaxy discovery casts light on how stars form",
@@ -33,7 +57,7 @@
       "source": "BBC Science",
       "published": "2026-12-16T16:10:04+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "importance": 2.511
+      "importance": 2.357
     },
     {
       "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
@@ -41,7 +65,7 @@
       "source": "BBC Business",
       "published": "2026-12-16T12:01:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.453
+      "importance": 2.299
     },
     {
       "title": "New environment minister appointed to tackle climate change challenge",
@@ -49,15 +73,7 @@
       "source": "BBC Science",
       "published": "2026-12-14T19:30:30+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.441
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "source": "BBC World",
-      "published": "2026-12-16T10:02:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "importance": 2.426
+      "importance": 2.286
     },
     {
       "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
@@ -65,7 +81,7 @@
       "source": "BBC Business",
       "published": "2026-12-16T03:00:46+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.328
+      "importance": 2.174
     },
     {
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -73,7 +89,7 @@
       "source": "BBC World",
       "published": "2026-12-16T00:25:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.292
+      "importance": 2.138
     },
     {
       "title": "Billionaire Warren Buffett leaves millions for longtime employees",
@@ -81,7 +97,79 @@
       "source": "BBC Business",
       "published": "2026-12-15T15:06:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.163
+      "importance": 2.008
+    },
+    {
+      "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
+      "summary": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries Tony Blair was advised to tell Irish republicans he had “turned a blind eye” to IRA activities for the good of the Northern Ireland peace process, newly released documents suggest. A speaking",
+      "source": "The Guardian",
+      "published": "2026-12-17T06:01:05+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+      "importance": 1.999
+    },
+    {
+      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+      "summary": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans Permission has been granted for “mini-fracking” of gas on the site of a potential bitcoin mining datacentre in a Yorkshire village, despite public opposition and the UK government banning",
+      "source": "The Guardian",
+      "published": "2026-12-17T06:00:06+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+      "importance": 1.999
+    },
+    {
+      "title": "Treasury committee demands powers to veto appointment of FCA chair",
+      "summary": "Exclusive: Meg Hillier, chair of the cross-party group of MPs, cited need for backstop against political appointments by ‘mad, bad or dangerous governments’ The influential Treasury committee is demanding veto powers over the appointment of the UK’s financial watchdog chair, as it attempts to prevent Donald",
+      "source": "The Guardian",
+      "published": "2026-12-17T06:00:05+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
+      "importance": 1.999
+    },
+    {
+      "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+      "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s",
+      "source": "The Guardian",
+      "published": "2026-12-17T05:51:47+00:00",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "importance": 1.997
+    },
+    {
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the",
+      "source": "The Guardian",
+      "published": "2026-12-17T05:43:29+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "importance": 1.995
+    },
+    {
+      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+      "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks",
+      "source": "The Guardian",
+      "published": "2026-12-17T05:32:49+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "importance": 1.992
+    },
+    {
+      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+      "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass a $1.15tn defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of",
+      "source": "The Guardian",
+      "published": "2026-12-17T05:24:42+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+      "importance": 1.991
+    },
+    {
+      "title": "Australian net migration figures fall to lowest point in four years",
+      "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email , free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting the Albanese government on track to deliver a",
+      "source": "The Guardian",
+      "published": "2026-12-17T05:18:05+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+      "importance": 1.989
+    },
+    {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "source": "BBC World",
+      "published": "2026-12-17T05:07:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.986
     },
     {
       "title": "Dangerous AI incident could be weeks away, warns PM",
@@ -89,319 +177,231 @@
       "source": "BBC Technology",
       "published": "2026-12-15T13:21:46+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.139
+      "importance": 1.984
     },
     {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "source": "BBC Business",
-      "published": "2026-12-15T04:05:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.01
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "source": "BBC World",
+      "published": "2026-12-17T04:43:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "importance": 1.981
     },
     {
-      "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
-      "summary": "BBC was cut out of final discussions and corporation is now drawing up projections about impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to force every household to",
+      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "summary": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Trump’s position after he met",
       "source": "The Guardian",
-      "published": "2026-12-16T18:42:04+00:00",
-      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
-      "importance": 1.996
+      "published": "2026-12-17T04:40:14+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "importance": 1.98
     },
     {
       "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw",
+      "summary": "This live blog is now closed. Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape",
       "source": "The Guardian",
-      "published": "2026-12-16T18:41:04+00:00",
+      "published": "2026-12-17T02:49:36+00:00",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "importance": 1.996
+      "importance": 1.955
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "source": "BBC Technology",
+      "published": "2026-12-17T02:23:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.948
+    },
+    {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "source": "BBC World",
+      "published": "2026-12-17T02:00:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.943
+    },
+    {
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "source": "BBC World",
+      "published": "2026-12-17T01:51:07+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "importance": 1.941
+    },
+    {
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "source": "BBC World",
+      "published": "2026-12-17T01:42:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.939
+    },
+    {
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "source": "BBC World",
+      "published": "2026-12-17T01:28:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.936
     },
     {
       "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "source": "BBC Technology",
-      "published": "2026-12-16T18:25:15+00:00",
+      "published": "2026-12-17T01:19:32+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.992
+      "importance": 1.934
     },
     {
-      "title": "New BBC licence fee plan for every household set out by Nandy",
-      "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-      "source": "BBC Business",
-      "published": "2026-12-16T18:20:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.991
-    },
-    {
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
       "source": "BBC World",
-      "published": "2026-12-16T18:10:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.989
+      "published": "2026-12-17T00:59:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.929
     },
     {
-      "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-      "summary": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of non-consensually kissing and groping a parliament member of staff. Conor McGinn, 42, was accused of grabbing the woman’s breasts, bottom and crotch area above her clothes",
-      "source": "The Guardian",
-      "published": "2026-12-16T18:13:28+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-      "importance": 1.989
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
       "source": "BBC World",
-      "published": "2026-12-16T18:08:21+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "importance": 1.988
-    },
-    {
-      "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
-      "summary": "Staff members are alleged to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company’s revenues as a fraud investigation was launched and two staff arrested.",
-      "source": "The Guardian",
-      "published": "2026-12-16T17:57:08+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-      "importance": 1.986
-    },
-    {
-      "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-      "summary": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’ A self-styled “lone wolf” terrorist who plotted to behead a soldier in Windsor and wrote about his wish to behead members of the royal family has been jailed for 20 years. Ilyas Akhtar, 22",
-      "source": "The Guardian",
-      "published": "2026-12-16T17:51:17+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-      "importance": 1.984
-    },
-    {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "source": "BBC World",
-      "published": "2026-12-16T17:46:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.983
-    },
-    {
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "source": "BBC World",
-      "published": "2026-12-16T17:45:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.983
-    },
-    {
-      "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-      "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said customers’ names, email addresses and phone numbers",
-      "source": "The Guardian",
-      "published": "2026-12-16T17:37:19+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-      "importance": 1.981
-    },
-    {
-      "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
-      "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils. The 54-year-old teacher taped the mouths of five",
-      "source": "The Guardian",
-      "published": "2026-12-16T17:25:18+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
-      "importance": 1.978
-    },
-    {
-      "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out",
-      "source": "The Guardian",
-      "published": "2026-12-16T16:58:54+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "importance": 1.972
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC World",
-      "published": "2026-12-16T16:54:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.971
-    },
-    {
-      "title": "Two arrested in fraud investigation at Evri",
-      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-      "source": "BBC Business",
-      "published": "2026-12-16T16:53:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.971
-    },
-    {
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-      "source": "BBC Science",
-      "published": "2026-12-16T16:45:38+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.969
-    },
-    {
-      "title": "Bread products recalled in 12 US states over aluminum contamination fears",
-      "summary": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own Flowers Foods, one of the biggest producers of packaged baked goods in the US, has issued a voluntary recall of several bread products across 12 states sold under eight popular brands",
-      "source": "The Guardian",
-      "published": "2026-12-16T16:37:58+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
-      "importance": 1.967
-    },
-    {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "source": "BBC World",
-      "published": "2026-12-16T16:02:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.959
-    },
-    {
-      "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
-      "summary": "Court says it will take up justice department petition that president enjoyed immunity for 2019 comments The United States supreme court agreed on Wednesday to review an $83m verdict against Donald Trump after a jury concluded he defamed the writer E Jean Carroll . The court announced that it would take up",
-      "source": "The Guardian",
-      "published": "2026-12-16T16:03:46+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
-      "importance": 1.959
-    },
-    {
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-      "source": "BBC World",
-      "published": "2026-12-16T15:46:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.955
-    },
-    {
-      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-      "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor",
-      "source": "The Guardian",
-      "published": "2026-12-16T15:43:40+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "importance": 1.955
-    },
-    {
-      "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
-      "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie. For days, I had rung a",
-      "source": "The Guardian",
-      "published": "2026-12-16T15:25:41+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-      "importance": 1.951
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "source": "BBC Technology",
-      "published": "2026-12-16T14:30:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.938
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "source": "BBC World",
-      "published": "2026-12-16T14:22:58+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.936
-    },
-    {
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "source": "BBC World",
-      "published": "2026-12-16T14:21:56+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.936
-    },
-    {
-      "title": "Travelodge criticised for ending bookings for rough sleepers",
-      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-      "source": "BBC Business",
-      "published": "2026-12-16T14:12:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.933
-    },
-    {
-      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-      "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests",
-      "source": "The Guardian",
-      "published": "2026-12-16T14:00:41+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-      "importance": 1.931
-    },
-    {
-      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-      "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new",
-      "source": "The Guardian",
-      "published": "2026-12-16T14:00:40+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-      "importance": 1.931
-    },
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement",
-      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-      "source": "BBC Technology",
-      "published": "2026-12-16T13:31:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.924
-    },
-    {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "source": "BBC World",
-      "published": "2026-12-16T13:27:46+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:30:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
       "importance": 1.923
     },
     {
-      "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-      "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipality Coastal motel in the",
-      "source": "The Guardian",
-      "published": "2026-12-16T13:25:17+00:00",
-      "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-      "importance": 1.923
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "source": "BBC Technology",
+      "published": "2026-12-17T00:18:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.92
     },
     {
-      "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
-      "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
       "source": "BBC Business",
-      "published": "2026-12-16T12:59:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:10:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.918
+    },
+    {
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "source": "BBC Business",
+      "published": "2026-12-17T00:07:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "importance": 1.917
     },
     {
-      "title": "Why cyber hacking is helping revive technology many thought obsolete",
-      "summary": "A family business is helping Kodak's return to the international microfilm market.",
-      "source": "BBC Business",
-      "published": "2026-12-16T12:39:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly",
+      "source": "The Guardian",
+      "published": "2026-12-17T00:01:58+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "importance": 1.916
+    },
+    {
+      "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+      "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urging. Currently, people who have had their",
+      "source": "The Guardian",
+      "published": "2026-12-17T00:01:58+00:00",
+      "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+      "importance": 1.916
+    },
+    {
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an",
+      "source": "The Guardian",
+      "published": "2026-12-17T00:01:58+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "importance": 1.916
+    },
+    {
+      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+      "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” and that the",
+      "source": "The Guardian",
+      "published": "2026-12-16T23:44:59+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
       "importance": 1.912
     },
     {
-      "title": "What is happening to UK prices?",
-      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "source": "BBC Business",
-      "published": "2026-12-16T12:28:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.909
-    },
-    {
-      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
-      "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi",
+      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+      "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, the National Park Service announced on",
       "source": "The Guardian",
-      "published": "2026-12-16T12:14:12+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+      "published": "2026-12-16T23:20:51+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
       "importance": 1.906
     },
     {
-      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-      "summary": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanistan had reached its height. Members of an SAS squadron descended on a compound in Musa Qala, Helmand province, under the cover of",
+      "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+      "summary": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulings The US supreme court agreed on Wednesday to weigh the legality of ⁠a New Jersey law ⁠limiting how much ammunition a ​gun’s magazine can hold, giving the justices another chance to address the",
       "source": "The Guardian",
-      "published": "2026-12-16T12:00:39+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+      "published": "2026-12-16T23:07:00+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
       "importance": 1.903
     },
     {
-      "title": "Is Christmas more expensive this year?",
-      "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
       "source": "BBC Business",
-      "published": "2026-12-16T11:50:47+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.901
+      "published": "2026-12-16T22:31:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.895
+    },
+    {
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "source": "BBC World",
+      "published": "2026-12-16T22:15:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.891
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC World",
+      "published": "2026-12-16T21:50:42+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.885
+    },
+    {
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "source": "BBC World",
+      "published": "2026-12-16T21:30:21+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.881
+    },
+    {
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "source": "BBC Business",
+      "published": "2026-12-16T21:27:42+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.88
+    },
+    {
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "source": "BBC World",
+      "published": "2026-12-16T21:19:43+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.878
+    },
+    {
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "source": "BBC Technology",
+      "published": "2026-12-16T21:15:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.877
+    },
+    {
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On",
+      "source": "The Guardian",
+      "published": "2026-12-16T20:48:09+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "importance": 1.871
     }
   ]
 }
