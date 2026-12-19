@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T05:26:23.685927+00:00",
+  "generated_at": "2026-12-19T14:18:42.717896+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -9,7 +9,7 @@
       "source": "BBC Science",
       "published": "2026-12-17T16:38:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.589
+      "importance": 2.466
     },
     {
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
@@ -17,7 +17,7 @@
       "source": "BBC World",
       "published": "2026-12-19T03:10:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "importance": 2.519
+      "importance": 2.395
     },
     {
       "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
@@ -25,7 +25,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T00:16:00+00:00",
       "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "importance": 2.478
+      "importance": 2.355
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -33,7 +33,7 @@
       "source": "BBC World",
       "published": "2026-12-18T23:54:54+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.473
+      "importance": 2.35
     },
     {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -41,7 +41,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T20:06:26+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "importance": 2.42
+      "importance": 2.297
     },
     {
       "title": "Miliband warns US against renewing hostilities against Iran",
@@ -49,15 +49,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T17:17:44+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "importance": 2.381
-    },
-    {
-      "title": "Woman struggles to raise cash to keep elderly warm",
-      "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
-      "source": "BBC Business",
-      "published": "2026-12-18T13:17:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.326
+      "importance": 2.258
     },
     {
       "title": "Eight people die as floods hit Tanzania's main city",
@@ -65,7 +57,7 @@
       "source": "BBC Science",
       "published": "2026-12-18T12:34:50+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.316
+      "importance": 2.193
     },
     {
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -73,15 +65,39 @@
       "source": "The Guardian",
       "published": "2026-12-18T11:17:06+00:00",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "importance": 2.298
+      "importance": 2.175
     },
     {
-      "title": "Heath's restoration to 'cut fire and flood risk'",
-      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-      "source": "BBC Science",
-      "published": "2026-12-18T06:15:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.228
+      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese",
+      "source": "The Guardian",
+      "published": "2026-12-19T14:00:38+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "importance": 1.996
+    },
+    {
+      "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+      "summary": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation",
+      "source": "The Guardian",
+      "published": "2026-12-19T14:00:39+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+      "importance": 1.996
+    },
+    {
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising",
+      "source": "The Guardian",
+      "published": "2026-12-19T14:00:38+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "importance": 1.996
+    },
+    {
+      "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+      "summary": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender has been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden",
+      "source": "The Guardian",
+      "published": "2026-12-19T14:00:39+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "importance": 1.996
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -89,7 +105,47 @@
       "source": "The Guardian",
       "published": "2026-12-17T21:58:47+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "importance": 2.113
+      "importance": 1.99
+    },
+    {
+      "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+      "summary": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production Former contestants on Married at First Sight UK have called for a “full and independent” investigation into welfare on the show after allegations of rape and sexual misconduct. Last month",
+      "source": "The Guardian",
+      "published": "2026-12-19T13:34:33+00:00",
+      "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+      "importance": 1.99
+    },
+    {
+      "title": "Three die in Derry house fire",
+      "summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the incident in the early hours of Saturday , six fire engines and more than 30 firefighters",
+      "source": "The Guardian",
+      "published": "2026-12-19T13:26:56+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+      "importance": 1.988
+    },
+    {
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "source": "BBC World",
+      "published": "2026-12-19T13:01:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "importance": 1.982
+    },
+    {
+      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+      "summary": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was a year of mistrust and panic online – one that was amplified by the",
+      "source": "The Guardian",
+      "published": "2026-12-19T13:00:36+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+      "importance": 1.982
+    },
+    {
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "source": "BBC World",
+      "published": "2026-12-19T12:37:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "importance": 1.977
     },
     {
       "title": "BBC Inside Science",
@@ -97,7 +153,31 @@
       "source": "BBC Science",
       "published": "2026-12-17T21:00:00+00:00",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-      "importance": 2.099
+      "importance": 1.976
+    },
+    {
+      "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+      "summary": "Longtime ambassador urges charity’s board to publish evidence for its strategy amid growing unrest among volunteers The actor Julie Walters has spoken out against the Samaritans’ decision to shut 100 of its local branches, amid growing unrest among volunteers over the suicide prevention charity’s future",
+      "source": "The Guardian",
+      "published": "2026-12-19T12:00:36+00:00",
+      "url": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
+      "importance": 1.968
+    },
+    {
+      "title": "Designs sought for new public art trail",
+      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+      "source": "BBC Science",
+      "published": "2026-12-19T11:22:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.959
+    },
+    {
+      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de",
+      "source": "The Guardian",
+      "published": "2026-12-19T11:00:36+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+      "importance": 1.954
     },
     {
       "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
@@ -105,7 +185,79 @@
       "source": "BBC Business",
       "published": "2026-12-17T17:26:57+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.05
+      "importance": 1.927
+    },
+    {
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "source": "BBC Business",
+      "published": "2026-12-19T09:01:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.927
+    },
+    {
+      "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+      "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the",
+      "source": "The Guardian",
+      "published": "2026-12-19T09:00:32+00:00",
+      "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+      "importance": 1.926
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "source": "BBC World",
+      "published": "2026-12-19T07:27:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.905
+    },
+    {
+      "title": "Is it still affordable to study in Bristol?",
+      "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+      "source": "BBC Business",
+      "published": "2026-12-19T07:20:07+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.903
+    },
+    {
+      "title": "The growing appeal of a handmade Christmas",
+      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+      "source": "BBC Science",
+      "published": "2026-12-19T07:15:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.902
+    },
+    {
+      "title": "Flat owners complain about 'unfair' service charges",
+      "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+      "source": "BBC Business",
+      "published": "2026-12-19T07:12:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.901
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El",
+      "source": "The Guardian",
+      "published": "2026-12-19T06:49:56+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "importance": 1.896
+    },
+    {
+      "title": "What's your total Christmas present spend?",
+      "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+      "source": "BBC Business",
+      "published": "2026-12-19T06:39:30+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.894
+    },
+    {
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children",
+      "source": "The Guardian",
+      "published": "2026-12-19T06:00:29+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+      "importance": 1.885
     },
     {
       "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -113,7 +265,7 @@
       "source": "BBC Business",
       "published": "2026-12-17T14:04:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.003
+      "importance": 1.88
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -121,23 +273,15 @@
       "source": "BBC World",
       "published": "2026-12-19T05:13:33+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.997
+      "importance": 1.874
     },
     {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El",
-      "source": "The Guardian",
-      "published": "2026-12-19T05:08:46+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "importance": 1.996
-    },
-    {
-      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
       "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from",
       "source": "The Guardian",
       "published": "2026-12-19T05:00:28+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "importance": 1.994
+      "importance": 1.871
     },
     {
       "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -145,15 +289,15 @@
       "source": "BBC World",
       "published": "2026-12-19T04:47:47+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.991
+      "importance": 1.868
     },
     {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "source": "BBC World",
       "published": "2026-12-19T03:33:24+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.974
+      "importance": 1.851
     },
     {
       "title": "Why it matters that 2026 will become UK's warmest year on record",
@@ -161,7 +305,7 @@
       "source": "BBC Science",
       "published": "2026-12-17T11:41:37+00:00",
       "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.97
+      "importance": 1.847
     },
     {
       "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
@@ -169,7 +313,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T02:55:44+00:00",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "importance": 1.965
+      "importance": 1.842
     },
     {
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
@@ -177,7 +321,7 @@
       "source": "BBC World",
       "published": "2026-12-19T01:58:10+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.952
+      "importance": 1.829
     },
     {
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -185,7 +329,15 @@
       "source": "The Guardian",
       "published": "2026-12-19T01:17:07+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "importance": 1.942
+      "importance": 1.819
+    },
+    {
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "source": "BBC World",
+      "published": "2026-12-19T01:13:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.818
     },
     {
       "title": "Tech Now",
@@ -193,7 +345,7 @@
       "source": "BBC Technology",
       "published": "2026-12-19T01:00:00+00:00",
       "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "importance": 1.938
+      "importance": 1.815
     },
     {
       "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
@@ -201,7 +353,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T00:42:54+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
-      "importance": 1.934
+      "importance": 1.811
     },
     {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -209,7 +361,7 @@
       "source": "BBC World",
       "published": "2026-12-19T00:33:50+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.932
+      "importance": 1.809
     },
     {
       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
@@ -217,7 +369,7 @@
       "source": "BBC World",
       "published": "2026-12-19T00:28:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.931
+      "importance": 1.808
     },
     {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -225,23 +377,15 @@
       "source": "BBC World",
       "published": "2026-12-19T00:16:22+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.928
+      "importance": 1.805
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "source": "BBC World",
       "published": "2026-12-19T00:12:39+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.927
-    },
-    {
-      "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-      "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga. Mangione, who",
-      "source": "The Guardian",
-      "published": "2026-12-19T00:05:56+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-      "importance": 1.926
+      "importance": 1.804
     },
     {
       "title": "A little boy's thank you letter takes this Indian film to Oscars",
@@ -249,159 +393,15 @@
       "source": "BBC World",
       "published": "2026-12-19T00:01:55+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.925
+      "importance": 1.802
     },
     {
-      "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-      "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two New Mexico immigration detention centers while",
-      "source": "The Guardian",
-      "published": "2026-12-18T23:26:27+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-      "importance": 1.917
-    },
-    {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "source": "BBC World",
       "published": "2026-12-18T23:01:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.911
-    },
-    {
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-      "source": "BBC Business",
-      "published": "2026-12-18T23:01:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.911
-    },
-    {
-      "title": "Scientists discover first new land mammal in the US for 88 years",
-      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado. The",
-      "source": "The Guardian",
-      "published": "2026-12-18T22:38:28+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-      "importance": 1.906
-    },
-    {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "source": "BBC Business",
-      "published": "2026-12-17T06:22:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.896
-    },
-    {
-      "title": "Gas bills to rise by £237 a year from January",
-      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-      "source": "BBC Business",
-      "published": "2026-12-18T21:26:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.889
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "source": "BBC World",
-      "published": "2026-12-18T21:18:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.887
-    },
-    {
-      "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
-      "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and a 21-year-old woman are also in hospital after the",
-      "source": "The Guardian",
-      "published": "2026-12-18T20:55:57+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "importance": 1.882
-    },
-    {
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of",
-      "source": "The Guardian",
-      "published": "2026-12-18T20:48:02+00:00",
-      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-      "importance": 1.88
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "source": "BBC World",
-      "published": "2026-12-18T19:55:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.868
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "source": "BBC World",
-      "published": "2026-12-18T19:57:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.868
-    },
-    {
-      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer",
-      "source": "The Guardian",
-      "published": "2026-12-18T19:16:22+00:00",
-      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-      "importance": 1.859
-    },
-    {
-      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film",
-      "source": "The Guardian",
-      "published": "2026-12-18T19:13:43+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-      "importance": 1.858
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "source": "BBC Technology",
-      "published": "2026-12-17T03:28:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.856
-    },
-    {
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "source": "BBC Technology",
-      "published": "2026-12-18T18:08:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.843
-    },
-    {
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:58:54+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "importance": 1.841
-    },
-    {
-      "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:56:38+00:00",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "importance": 1.84
-    },
-    {
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:51:44+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "importance": 1.839
-    },
-    {
-      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-      "summary": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the",
-      "source": "The Guardian",
-      "published": "2026-12-18T17:47:02+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-      "importance": 1.838
+      "importance": 1.788
     }
   ]
 }
