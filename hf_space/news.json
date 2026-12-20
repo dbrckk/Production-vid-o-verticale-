@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T19:52:45.552627+00:00",
+  "generated_at": "2026-12-20T05:16:07.912941+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -9,15 +9,7 @@
       "source": "BBC Science",
       "published": "2026-12-17T16:38:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.388
-    },
-    {
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut",
-      "source": "The Guardian",
-      "published": "2026-12-19T00:16:00+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "importance": 2.278
+      "importance": 2.258
     },
     {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -25,7 +17,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T20:06:26+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "importance": 2.22
+      "importance": 2.089
     },
     {
       "title": "Miliband warns US against renewing hostilities against Iran",
@@ -33,7 +25,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T17:17:44+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "importance": 2.181
+      "importance": 2.05
     },
     {
       "title": "Eight people die as floods hit Tanzania's main city",
@@ -41,7 +33,23 @@
       "source": "BBC Science",
       "published": "2026-12-18T12:34:50+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.115
+      "importance": 1.985
+    },
+    {
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute",
+      "source": "The Guardian",
+      "published": "2026-12-20T03:19:54+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "importance": 1.973
+    },
+    {
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host",
+      "source": "The Guardian",
+      "published": "2026-12-20T03:07:36+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "importance": 1.97
     },
     {
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -49,7 +57,143 @@
       "source": "The Guardian",
       "published": "2026-12-18T11:17:06+00:00",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "importance": 2.097
+      "importance": 1.967
+    },
+    {
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are",
+      "source": "The Guardian",
+      "published": "2026-12-20T02:27:23+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "importance": 1.961
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC World",
+      "published": "2026-12-20T02:00:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.955
+    },
+    {
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "source": "BBC World",
+      "published": "2026-12-20T01:15:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.944
+    },
+    {
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "source": "BBC World",
+      "published": "2026-12-20T00:49:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.938
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source": "BBC Technology",
+      "published": "2026-12-20T00:40:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.936
+    },
+    {
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian",
+      "source": "The Guardian",
+      "published": "2026-12-20T00:29:45+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "importance": 1.934
+    },
+    {
+      "title": "Discovering birdsong's secret language during my painful year",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "source": "BBC Science",
+      "published": "2026-12-20T00:17:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.931
+    },
+    {
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "published": "2026-12-20T00:05:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.928
+    },
+    {
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But",
+      "source": "The Guardian",
+      "published": "2026-12-19T23:43:01+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "importance": 1.923
+    },
+    {
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country and the",
+      "source": "The Guardian",
+      "published": "2026-12-19T23:16:17+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "importance": 1.917
+    },
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "source": "BBC World",
+      "published": "2026-12-19T23:05:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.914
+    },
+    {
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected",
+      "source": "The Guardian",
+      "published": "2026-12-19T22:46:48+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "importance": 1.91
+    },
+    {
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in",
+      "source": "The Guardian",
+      "published": "2026-12-19T22:47:05+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "importance": 1.91
+    },
+    {
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely",
+      "source": "The Guardian",
+      "published": "2026-12-19T22:38:37+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "importance": 1.908
+    },
+    {
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "source": "BBC World",
+      "published": "2026-12-19T20:38:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.88
+    },
+    {
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime",
+      "source": "The Guardian",
+      "published": "2026-12-19T20:11:49+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "importance": 1.874
+    },
+    {
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before",
+      "source": "The Guardian",
+      "published": "2026-12-19T19:19:10+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "importance": 1.862
     },
     {
       "title": "Wales' longest drought in 20 years comes to an end",
@@ -57,15 +201,7 @@
       "source": "BBC Science",
       "published": "2026-12-19T19:17:14+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.992
-    },
-    {
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before",
-      "source": "The Guardian",
-      "published": "2026-12-19T19:19:10+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "importance": 1.992
+      "importance": 1.861
     },
     {
       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -73,7 +209,7 @@
       "source": "BBC World",
       "published": "2026-12-19T19:12:38+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.991
+      "importance": 1.86
     },
     {
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
@@ -81,23 +217,15 @@
       "source": "BBC World",
       "published": "2026-12-19T19:07:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.989
+      "importance": 1.859
     },
     {
       "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-      "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter following a fairground ride accident that left three people hurt, including a 44-year-old woman with life-threatening injuries. A nine-year-old",
+      "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three people hurt, including a 44-year-old woman with life-threatening injuries. A nine-year-old girl and",
       "source": "The Guardian",
       "published": "2026-12-19T19:06:48+00:00",
       "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "importance": 1.989
-    },
-    {
-      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-      "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even",
-      "source": "The Guardian",
-      "published": "2026-12-19T19:00:45+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "importance": 1.988
+      "importance": 1.859
     },
     {
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -105,15 +233,15 @@
       "source": "The Guardian",
       "published": "2026-12-19T18:33:08+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "importance": 1.982
+      "importance": 1.851
     },
     {
       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have",
       "source": "The Guardian",
       "published": "2026-12-19T18:33:48+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "importance": 1.982
+      "importance": 1.851
     },
     {
       "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
@@ -121,7 +249,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T18:33:53+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-      "importance": 1.982
+      "importance": 1.851
     },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -129,7 +257,7 @@
       "source": "BBC World",
       "published": "2026-12-19T17:22:40+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.965
+      "importance": 1.835
     },
     {
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
@@ -137,7 +265,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T17:00:41+00:00",
       "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "importance": 1.96
+      "importance": 1.83
     },
     {
       "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
@@ -145,7 +273,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T16:50:19+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-      "importance": 1.958
+      "importance": 1.827
     },
     {
       "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
@@ -153,7 +281,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T16:16:45+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-      "importance": 1.95
+      "importance": 1.82
     },
     {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -161,7 +289,7 @@
       "source": "BBC World",
       "published": "2026-12-19T15:59:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.946
+      "importance": 1.816
     },
     {
       "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
@@ -169,7 +297,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T15:55:16+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "importance": 1.945
+      "importance": 1.815
     },
     {
       "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
@@ -177,15 +305,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T15:44:06+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "importance": 1.942
-    },
-    {
-      "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-      "summary": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene, prosecutors said on Friday. Allesha De’One Young, 37",
-      "source": "The Guardian",
-      "published": "2026-12-19T15:30:15+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
-      "importance": 1.939
+      "importance": 1.812
     },
     {
       "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
@@ -193,47 +313,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T15:19:00+00:00",
       "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "importance": 1.937
-    },
-    {
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where",
-      "source": "The Guardian",
-      "published": "2026-12-19T15:00:40+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "importance": 1.932
-    },
-    {
-      "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-      "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “ Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling tabloid newspapers, while spelling out the letters",
-      "source": "The Guardian",
-      "published": "2026-12-19T15:00:39+00:00",
-      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-      "importance": 1.932
-    },
-    {
-      "title": "Three die in Derry house fire",
-      "summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended",
-      "source": "The Guardian",
-      "published": "2026-12-19T14:48:23+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-      "importance": 1.93
-    },
-    {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese",
-      "source": "The Guardian",
-      "published": "2026-12-19T14:00:38+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "importance": 1.918
-    },
-    {
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden",
-      "source": "The Guardian",
-      "published": "2026-12-19T14:00:39+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "importance": 1.918
+      "importance": 1.806
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -241,7 +321,7 @@
       "source": "The Guardian",
       "published": "2026-12-17T21:58:47+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "importance": 1.913
+      "importance": 1.782
     },
     {
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -249,15 +329,7 @@
       "source": "BBC World",
       "published": "2026-12-19T13:01:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "importance": 1.905
-    },
-    {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source": "BBC World",
-      "published": "2026-12-19T12:37:58+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "importance": 1.899
+      "importance": 1.774
     },
     {
       "title": "BBC Inside Science",
@@ -265,7 +337,7 @@
       "source": "BBC Science",
       "published": "2026-12-17T21:00:00+00:00",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-      "importance": 1.899
+      "importance": 1.768
     },
     {
       "title": "Designs sought for new public art trail",
@@ -273,7 +345,7 @@
       "source": "BBC Science",
       "published": "2026-12-19T11:22:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.882
+      "importance": 1.751
     },
     {
       "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
@@ -281,7 +353,7 @@
       "source": "The Guardian",
       "published": "2026-12-19T11:00:36+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-      "importance": 1.877
+      "importance": 1.746
     },
     {
       "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
@@ -289,7 +361,7 @@
       "source": "BBC Business",
       "published": "2026-12-17T17:26:57+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.85
+      "importance": 1.719
     },
     {
       "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -297,7 +369,7 @@
       "source": "BBC Business",
       "published": "2026-12-19T09:01:46+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.849
+      "importance": 1.719
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -305,7 +377,7 @@
       "source": "BBC World",
       "published": "2026-12-19T07:27:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.827
+      "importance": 1.697
     },
     {
       "title": "Is it still affordable to study in Bristol?",
@@ -313,7 +385,7 @@
       "source": "BBC Business",
       "published": "2026-12-19T07:20:07+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.826
+      "importance": 1.695
     },
     {
       "title": "The growing appeal of a handmade Christmas",
@@ -321,7 +393,7 @@
       "source": "BBC Science",
       "published": "2026-12-19T07:15:33+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.825
+      "importance": 1.694
     },
     {
       "title": "Flat owners complain about 'unfair' service charges",
@@ -329,79 +401,7 @@
       "source": "BBC Business",
       "published": "2026-12-19T07:12:39+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.824
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El",
-      "source": "The Guardian",
-      "published": "2026-12-19T06:49:56+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "importance": 1.819
-    },
-    {
-      "title": "What's your total Christmas present spend?",
-      "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-      "source": "BBC Business",
-      "published": "2026-12-19T06:39:30+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.816
-    },
-    {
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children",
-      "source": "The Guardian",
-      "published": "2026-12-19T06:00:29+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "importance": 1.807
-    },
-    {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "source": "BBC Business",
-      "published": "2026-12-17T14:04:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.803
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC World",
-      "published": "2026-12-19T05:13:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.796
-    },
-    {
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from",
-      "source": "The Guardian",
-      "published": "2026-12-19T05:00:28+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "importance": 1.793
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "source": "BBC World",
-      "published": "2026-12-19T04:47:47+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.791
-    },
-    {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "source": "BBC World",
-      "published": "2026-12-19T03:33:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.773
-    },
-    {
-      "title": "Why it matters that 2026 will become UK's warmest year on record",
-      "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-      "source": "BBC Science",
-      "published": "2026-12-17T11:41:37+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.77
+      "importance": 1.694
     }
   ]
 }
