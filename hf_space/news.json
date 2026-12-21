@@ -1,15 +1,47 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T20:09:33.622730+00:00",
+  "generated_at": "2026-12-21T05:52:47.995675+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as heatwave warnings have been issued for multiple states. The",
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical",
       "source": "The Guardian",
-      "published": "2026-12-20T19:53:55+00:00",
+      "published": "2026-12-21T05:01:25+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+      "importance": 3.088
+    },
+    {
+      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+      "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from",
+      "source": "The Guardian",
+      "published": "2026-12-21T05:00:26+00:00",
+      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "importance": 2.538
+    },
+    {
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "source": "BBC World",
+      "published": "2026-12-21T00:28:22+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "importance": 2.475
+    },
+    {
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New",
+      "source": "The Guardian",
+      "published": "2026-12-21T00:09:06+00:00",
       "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "importance": 2.546
+      "importance": 2.47
+    },
+    {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "source": "BBC World",
+      "published": "2026-12-20T21:06:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "importance": 2.428
     },
     {
       "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
@@ -17,7 +49,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T19:24:32+00:00",
       "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-      "importance": 2.54
+      "importance": 2.405
     },
     {
       "title": "Trump claims US report on election fraud and foreign interference submitted",
@@ -25,7 +57,183 @@
       "source": "The Guardian",
       "published": "2026-12-20T16:10:12+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-      "importance": 2.495
+      "importance": 2.36
+    },
+    {
+      "title": "Hundreds given free meals at Christmas event",
+      "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+      "source": "BBC Business",
+      "published": "2026-12-21T05:49:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.999
+    },
+    {
+      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.",
+      "source": "The Guardian",
+      "published": "2026-12-21T05:01:25+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "importance": 1.988
+    },
+    {
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "source": "BBC World",
+      "published": "2026-12-21T04:56:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.987
+    },
+    {
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary",
+      "source": "The Guardian",
+      "published": "2026-12-21T04:51:16+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "importance": 1.986
+    },
+    {
+      "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+      "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop Frankie Valli, frontman with vocal pop group the Four",
+      "source": "The Guardian",
+      "published": "2026-12-21T04:31:44+00:00",
+      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+      "importance": 1.981
+    },
+    {
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and",
+      "source": "The Guardian",
+      "published": "2026-12-21T04:07:50+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "importance": 1.976
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "source": "BBC World",
+      "published": "2026-12-21T03:20:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.965
+    },
+    {
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "source": "BBC World",
+      "published": "2026-12-21T02:48:47+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.957
+    },
+    {
+      "title": "Mick Gatto charged with fraud and weapons offences",
+      "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email , free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria police investigation into",
+      "source": "The Guardian",
+      "published": "2026-12-21T02:38:07+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+      "importance": 1.955
+    },
+    {
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "source": "BBC World",
+      "published": "2026-12-21T02:10:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.949
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "source": "BBC World",
+      "published": "2026-12-21T02:09:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.948
+    },
+    {
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army",
+      "source": "The Guardian",
+      "published": "2026-12-21T02:00:16+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "importance": 1.946
+    },
+    {
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "source": "BBC Business",
+      "published": "2026-12-21T00:43:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.928
+    },
+    {
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "source": "BBC World",
+      "published": "2026-12-21T00:27:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.925
+    },
+    {
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker",
+      "source": "The Guardian",
+      "published": "2026-12-21T00:19:42+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "importance": 1.923
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "source": "BBC World",
+      "published": "2026-12-21T00:12:22+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.921
+    },
+    {
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+      "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking into a Christmas pudding was a festive tradition in terminal decline as Britons swapped the stodgy pud for lighter treats. But",
+      "source": "The Guardian",
+      "published": "2026-12-21T00:01:19+00:00",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "importance": 1.919
+    },
+    {
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his",
+      "source": "The Guardian",
+      "published": "2026-12-20T23:31:20+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "importance": 1.912
+    },
+    {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with",
+      "source": "The Guardian",
+      "published": "2026-12-20T23:07:02+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "importance": 1.906
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "source": "BBC World",
+      "published": "2026-12-20T22:19:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.895
+    },
+    {
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald",
+      "source": "The Guardian",
+      "published": "2026-12-20T20:29:16+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+      "importance": 1.87
+    },
+    {
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "source": "BBC World",
+      "published": "2026-12-20T20:05:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.864
     },
     {
       "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
@@ -33,15 +241,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T19:52:11+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-      "importance": 1.996
-    },
-    {
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian",
-      "source": "The Guardian",
-      "published": "2026-12-20T19:07:28+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "importance": 1.986
+      "importance": 1.861
     },
     {
       "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
@@ -49,39 +249,15 @@
       "source": "The Guardian",
       "published": "2026-12-20T19:09:32+00:00",
       "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
-      "importance": 1.986
+      "importance": 1.851
     },
     {
       "title": "Storm to cause 'problems with Christmas travel' in the US",
       "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "source": "BBC Science",
+      "source": "BBC World",
       "published": "2026-12-20T18:20:30+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.975
-    },
-    {
-      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
-      "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The prime minister",
-      "source": "The Guardian",
-      "published": "2026-12-20T18:13:58+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-      "importance": 1.973
-    },
-    {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "source": "BBC World",
-      "published": "2026-12-20T17:57:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.969
-    },
-    {
-      "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
-      "summary": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Kylie Minogue has said she is not expecting another Christmas No 1 hit after recording a charity choral version of her previous seasonal chart-topping hit Xmas. A year after Minogue made it to the",
-      "source": "The Guardian",
-      "published": "2026-12-20T17:27:50+00:00",
-      "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
-      "importance": 1.963
+      "importance": 1.84
     },
     {
       "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
@@ -89,7 +265,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T17:23:26+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-      "importance": 1.962
+      "importance": 1.827
     },
     {
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -97,7 +273,7 @@
       "source": "BBC World",
       "published": "2026-12-20T17:12:28+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.959
+      "importance": 1.824
     },
     {
       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
@@ -105,23 +281,7 @@
       "source": "BBC World",
       "published": "2026-12-20T16:23:27+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.948
-    },
-    {
-      "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-      "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex",
-      "source": "The Guardian",
-      "published": "2026-12-20T15:57:53+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-      "importance": 1.942
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "source": "BBC World",
-      "published": "2026-12-20T15:50:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.94
+      "importance": 1.813
     },
     {
       "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
@@ -129,23 +289,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T15:52:00+00:00",
       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "importance": 1.94
-    },
-    {
-      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
-      "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the outgoing Michigan congresswoman said in a new",
-      "source": "The Guardian",
-      "published": "2026-12-20T15:33:41+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-      "importance": 1.936
-    },
-    {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "source": "BBC World",
-      "published": "2026-12-20T15:29:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.935
+      "importance": 1.805
     },
     {
       "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
@@ -153,7 +297,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T15:28:15+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-      "importance": 1.935
+      "importance": 1.8
     },
     {
       "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
@@ -161,7 +305,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T14:31:02+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "importance": 1.922
+      "importance": 1.787
     },
     {
       "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
@@ -169,31 +313,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T14:09:17+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "importance": 1.917
-    },
-    {
-      "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-      "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on the nose with voters. One year ago, they held an",
-      "source": "The Guardian",
-      "published": "2026-12-20T14:00:10+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-      "importance": 1.914
-    },
-    {
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical",
-      "source": "The Guardian",
-      "published": "2026-12-20T14:00:07+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-      "importance": 1.914
-    },
-    {
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "source": "BBC World",
-      "published": "2026-12-20T13:11:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.903
+      "importance": 1.782
     },
     {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -201,7 +321,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T20:06:26+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "importance": 1.883
+      "importance": 1.748
     },
     {
       "title": "Jordan executes three men over deadly church shooting",
@@ -209,23 +329,15 @@
       "source": "BBC World",
       "published": "2026-12-20T11:32:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.88
-    },
-    {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "source": "BBC World",
-      "published": "2026-12-20T11:14:22+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.876
+      "importance": 1.745
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
       "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "source": "BBC World",
+      "source": "BBC Business",
       "published": "2026-12-20T09:37:08+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.854
+      "importance": 1.719
     },
     {
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
@@ -233,7 +345,7 @@
       "source": "BBC Science",
       "published": "2026-12-20T09:23:15+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.85
+      "importance": 1.715
     },
     {
       "title": "BBQ was used to heat home, fire service says",
@@ -241,7 +353,7 @@
       "source": "BBC Business",
       "published": "2026-12-20T07:40:58+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.827
+      "importance": 1.692
     },
     {
       "title": "Ancient woodland purchase expands nature reserve",
@@ -249,7 +361,7 @@
       "source": "BBC Science",
       "published": "2026-12-20T07:05:49+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.819
+      "importance": 1.684
     },
     {
       "title": "The food banks relieving Christmas anxiety",
@@ -257,7 +369,7 @@
       "source": "BBC Business",
       "published": "2026-12-20T06:47:12+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.814
+      "importance": 1.679
     },
     {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -265,7 +377,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T06:00:59+00:00",
       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "importance": 1.804
+      "importance": 1.669
     },
     {
       "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
@@ -273,15 +385,7 @@
       "source": "The Guardian",
       "published": "2026-12-20T06:00:59+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-      "importance": 1.804
-    },
-    {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "source": "BBC World",
-      "published": "2026-12-20T05:26:43+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.796
+      "importance": 1.669
     },
     {
       "title": "Eight people die as floods hit Tanzania's main city",
@@ -289,23 +393,7 @@
       "source": "BBC Science",
       "published": "2026-12-18T12:34:50+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.778
-    },
-    {
-      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute",
-      "source": "The Guardian",
-      "published": "2026-12-20T03:19:54+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "importance": 1.766
-    },
-    {
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host",
-      "source": "The Guardian",
-      "published": "2026-12-20T03:07:36+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "importance": 1.763
+      "importance": 1.643
     },
     {
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -313,95 +401,7 @@
       "source": "The Guardian",
       "published": "2026-12-18T11:17:06+00:00",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "importance": 1.76
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "source": "BBC World",
-      "published": "2026-12-20T02:00:53+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.748
-    },
-    {
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "source": "BBC World",
-      "published": "2026-12-20T01:15:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.737
-    },
-    {
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "source": "BBC World",
-      "published": "2026-12-20T00:49:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.732
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "source": "BBC Technology",
-      "published": "2026-12-20T00:40:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.729
-    },
-    {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "source": "BBC World",
-      "published": "2026-12-20T00:16:54+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.724
-    },
-    {
-      "title": "Discovering birdsong's secret language during my painful year",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "source": "BBC Science",
-      "published": "2026-12-20T00:17:49+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.724
-    },
-    {
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "source": "BBC World",
-      "published": "2026-12-19T23:05:29+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.707
-    },
-    {
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected",
-      "source": "The Guardian",
-      "published": "2026-12-19T22:46:48+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-      "importance": 1.703
-    },
-    {
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "summary": "Parts of the country were under drought status for a total of 148 days.",
-      "source": "BBC Science",
-      "published": "2026-12-19T19:17:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.655
-    },
-    {
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before",
-      "source": "The Guardian",
-      "published": "2026-12-19T19:19:10+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-      "importance": 1.655
-    },
-    {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "source": "BBC World",
-      "published": "2026-12-19T19:12:38+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.653
+      "importance": 1.625
     }
   ]
 }
