@@ -1,15 +1,39 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T06:14:14.717607+00:00",
+  "generated_at": "2026-12-23T15:51:39.245573+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El",
       "source": "The Guardian",
-      "published": "2026-12-22T15:00:06+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "importance": 2.888
+      "published": "2026-12-23T14:57:51+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "importance": 2.538
+    },
+    {
+      "title": "Different type of mpox on the rise in US, warns CDC",
+      "summary": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the US. A health advisory from the Centers for Disease Control and Prevention (CDC)",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:43:13+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
+      "importance": 2.534
+    },
+    {
+      "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
+      "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their crosshairs as they look at conflict of interest and influence peddling concerns involving some",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:00:32+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+      "importance": 2.51
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "source": "BBC World",
+      "published": "2026-12-23T10:54:54+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.481
     },
     {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
@@ -17,7 +41,7 @@
       "source": "The Guardian",
       "published": "2026-12-23T04:42:33+00:00",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "importance": 2.529
+      "importance": 2.395
     },
     {
       "title": "SpaceX completes first full recovery of Starship rocket",
@@ -25,15 +49,7 @@
       "source": "BBC Science",
       "published": "2026-12-23T01:19:18+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.482
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "source": "BBC World",
-      "published": "2026-12-23T01:08:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.479
+      "importance": 2.348
     },
     {
       "title": "Inside Trump's $25m deal to buy American Red Cross building",
@@ -41,7 +57,7 @@
       "source": "BBC World",
       "published": "2026-12-22T23:17:10+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.453
+      "importance": 2.32
     },
     {
       "title": "Share Energy set to increase electricity prices by 21%",
@@ -49,7 +65,7 @@
       "source": "BBC Business",
       "published": "2026-12-22T21:37:36+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.43
+      "importance": 2.297
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -57,23 +73,7 @@
       "source": "BBC World",
       "published": "2026-12-22T20:13:34+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.411
-    },
-    {
-      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-      "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as",
-      "source": "The Guardian",
-      "published": "2026-12-22T15:19:34+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "importance": 2.343
-    },
-    {
-      "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-      "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become",
-      "source": "The Guardian",
-      "published": "2026-12-22T08:00:03+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-      "importance": 2.241
+      "importance": 2.277
     },
     {
       "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -81,15 +81,31 @@
       "source": "BBC Business",
       "published": "2026-12-22T03:30:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.179
+      "importance": 2.045
     },
     {
       "title": "US passes bill to ban prediction market bets on death and war",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "source": "BBC World",
+      "source": "BBC Technology",
       "published": "2026-12-22T02:55:57+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.171
+      "importance": 2.037
+    },
+    {
+      "title": "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
+      "summary": "Guardian political correspondent Andrew Sparrow is answering your questions Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the",
+      "source": "The Guardian",
+      "published": "2026-12-23T15:42:47+00:00",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "importance": 1.998
+    },
+    {
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination",
+      "source": "The Guardian",
+      "published": "2026-12-23T15:37:13+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "importance": 1.997
     },
     {
       "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -97,311 +113,295 @@
       "source": "BBC Business",
       "published": "2026-12-22T00:01:13+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "importance": 2.13
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "source": "BBC World",
-      "published": "2026-12-21T22:13:31+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.105
-    },
-    {
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "source": "BBC World",
-      "published": "2026-12-21T17:38:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "importance": 2.042
-    },
-    {
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it",
-      "source": "The Guardian",
-      "published": "2026-12-21T16:32:03+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "importance": 2.026
-    },
-    {
-      "title": "Cost of living squeeze hitting foodbank donations",
-      "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
-      "source": "BBC Business",
-      "published": "2026-12-23T06:09:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.999
-    },
-    {
-      "title": "Christmas Eve supermoon set to light up sky",
-      "summary": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
-      "source": "BBC Science",
-      "published": "2026-12-23T06:06:07+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.998
-    },
-    {
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "source": "BBC Science",
-      "published": "2026-12-23T06:00:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
       "importance": 1.997
-    },
-    {
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency",
-      "source": "The Guardian",
-      "published": "2026-12-23T05:12:59+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "importance": 1.986
-    },
-    {
-      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
-      "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than a day",
-      "source": "The Guardian",
-      "published": "2026-12-23T05:14:09+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "importance": 1.986
-    },
-    {
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "source": "BBC World",
-      "published": "2026-12-21T12:31:25+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.971
-    },
-    {
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "source": "BBC World",
-      "published": "2026-12-23T03:54:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.968
-    },
-    {
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "source": "BBC Science",
-      "published": "2026-12-23T03:45:09+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.965
-    },
-    {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "source": "BBC World",
-      "published": "2026-12-23T03:03:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.956
-    },
-    {
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26",
-      "source": "The Guardian",
-      "published": "2026-12-23T02:50:06+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "importance": 1.953
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "source": "BBC World",
-      "published": "2026-12-23T02:16:02+00:00",
+      "published": "2026-12-23T15:26:37+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.994
+    },
+    {
+      "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
+      "summary": "Seven out of 10 top fertility networks backed by private equity as patients see some unnecessary tests, report finds Alease Daniel Barnes was excited when she first learned the fertility clinic where she had worked since 2022 was being acquired by private equity. The physician who had nurtured relationships",
+      "source": "The Guardian",
+      "published": "2026-12-23T15:27:40+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+      "importance": 1.994
+    },
+    {
+      "title": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
+      "summary": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to vote A two-time Republican mayor of a small city in south-western Kansas has been pardoned for voting as a non-citizen after saying he cast election ballots without knowing it was illegal. Joe",
+      "source": "The Guardian",
+      "published": "2026-12-23T15:13:26+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
+      "importance": 1.991
+    },
+    {
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "source": "BBC Business",
+      "published": "2026-12-23T15:14:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.991
+    },
+    {
+      "title": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+      "summary": "Mark Tyrrell, 58, sentenced to 11 years and three months after raping vulnerable woman he met on duty A former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been jailed for raping a vulnerable woman he met through his police work. Mark Tyrrell, 58, was",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:55:15+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman",
+      "importance": 1.987
+    },
+    {
+      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud.",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:53:08+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+      "importance": 1.986
+    },
+    {
+      "title": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
+      "summary": "Communication failings after vulnerable man’s discharge from Oldham hospital meant he was not given insulin A coroner has raised concerns about an NHS trust after a vulnerable 70-year-old diabetic man died at home without the help he needed days after he was discharged. Henryk Ostrowski, who lived alone with",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:42:48+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
+      "importance": 1.984
+    },
+    {
+      "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+      "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:33:16+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+      "importance": 1.982
+    },
+    {
+      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:22:17+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "importance": 1.979
+    },
+    {
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "source": "BBC World",
+      "published": "2026-12-23T14:08:12+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.976
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:07:25+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "importance": 1.976
+    },
+    {
+      "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+      "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email , free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predecessor newstart, for a decade",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:00:38+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+      "importance": 1.974
+    },
+    {
+      "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+      "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is",
+      "source": "The Guardian",
+      "published": "2026-12-23T14:00:37+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
+      "importance": 1.974
+    },
+    {
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "source": "BBC Science",
+      "published": "2026-12-21T22:13:31+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.972
+    },
+    {
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police said the burglary took place in Cobham at about",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:45:47+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "importance": 1.971
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "source": "BBC World",
+      "published": "2026-12-23T13:37:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.969
+    },
+    {
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:35:13+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "importance": 1.968
+    },
+    {
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, which took",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:32:58+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "importance": 1.968
+    },
+    {
+      "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
+      "summary": "Majority of £58m went to billionaire founder Tom Morris, who set up first store in Liverpool in 1976 One of Britain’s richest families has received a near £60m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast majority of the",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:28:20+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "importance": 1.967
+    },
+    {
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "source": "BBC World",
+      "published": "2026-12-23T13:25:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "importance": 1.966
+    },
+    {
+      "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
+      "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near Salzburg, often had to wake",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:01:11+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+      "importance": 1.961
+    },
+    {
+      "title": "MacKenzie Scott gives almost $10m to Gullah Geechee organizations in South Carolina",
+      "summary": "Billionaire and ex-partner of Amazon’s Jeff Bezos gifts millions to support culture, education and food security in area Organizations across the South Carolina Lowcountry, including the Penn Center, a historic Gullah Geechee cultural and educational non-profit, have received a total of nearly $10m from the",
+      "source": "The Guardian",
+      "published": "2026-12-23T13:00:34+00:00",
+      "url": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
+      "importance": 1.96
+    },
+    {
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "source": "BBC Science",
+      "published": "2026-12-23T12:54:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.959
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "source": "BBC World",
+      "published": "2026-12-23T12:36:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.955
+    },
+    {
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities",
+      "source": "The Guardian",
+      "published": "2026-12-23T12:38:02+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "importance": 1.955
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "source": "BBC World",
+      "published": "2026-12-23T12:30:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.953
+    },
+    {
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser",
+      "source": "The Guardian",
+      "published": "2026-12-23T11:55:29+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
       "importance": 1.945
     },
     {
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "summary": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint",
-      "source": "The Guardian",
-      "published": "2026-12-23T02:07:09+00:00",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "importance": 1.943
-    },
-    {
-      "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
-      "summary": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the hands of a pastor linked to the daycare centre he attended as a",
-      "source": "The Guardian",
-      "published": "2026-12-23T02:00:19+00:00",
-      "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
-      "importance": 1.941
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "source": "BBC World",
-      "published": "2026-12-23T01:18:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.932
+      "published": "2026-12-23T11:09:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.935
     },
     {
-      "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-      "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who",
       "source": "The Guardian",
-      "published": "2026-12-23T01:07:54+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-      "importance": 1.929
-    },
-    {
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election",
-      "source": "The Guardian",
-      "published": "2026-12-23T00:57:38+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "importance": 1.927
-    },
-    {
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-      "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which",
-      "source": "The Guardian",
-      "published": "2026-12-23T00:59:26+00:00",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "importance": 1.927
-    },
-    {
-      "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali",
-      "source": "The Guardian",
-      "published": "2026-12-23T00:55:17+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "published": "2026-12-23T10:30:22+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
       "importance": 1.926
     },
     {
-      "title": "Chile charges Anglo American executives over copper mine river spill",
-      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also",
       "source": "The Guardian",
-      "published": "2026-12-23T00:44:34+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "published": "2026-12-23T10:23:24+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "importance": 1.924
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
       "source": "BBC World",
-      "published": "2026-12-23T00:36:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.922
+      "published": "2026-12-23T10:18:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.923
     },
     {
-      "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
-      "summary": "Spate of brazen crimes, including at celebrity and industry homes, within a short time span draw unease A wave of burglaries has swept affluent pockets of Los Angeles during the holiday season, as thieves target high-end valuables. Burglars barged into a Los Feliz home last week, forcing a woman to hole up",
-      "source": "The Guardian",
-      "published": "2026-12-23T00:33:10+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
-      "importance": 1.921
-    },
-    {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "source": "BBC World",
-      "published": "2026-12-23T00:23:56+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.919
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "source": "BBC World",
-      "published": "2026-12-23T00:24:28+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.919
-    },
-    {
-      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
-      "summary": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce the total by half. The",
-      "source": "The Guardian",
-      "published": "2026-12-23T00:14:09+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-      "importance": 1.917
-    },
-    {
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "source": "BBC Science",
-      "published": "2026-12-23T00:10:34+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.916
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "source": "BBC Technology",
-      "published": "2026-12-23T00:01:37+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.914
+      "published": "2026-12-23T09:57:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.918
     },
     {
-      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-      "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The",
-      "source": "The Guardian",
-      "published": "2026-12-22T23:00:15+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "importance": 1.9
-    },
-    {
-      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-      "summary": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investigation, with",
-      "source": "The Guardian",
-      "published": "2026-12-22T22:32:56+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-      "importance": 1.893
-    },
-    {
-      "title": "Tech Life",
-      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "source": "BBC Technology",
-      "published": "2026-12-22T22:30:00+00:00",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "importance": 1.893
-    },
-    {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "source": "BBC World",
-      "published": "2026-12-22T22:17:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.89
-    },
-    {
-      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-      "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go into effect. A three-hour",
-      "source": "The Guardian",
-      "published": "2026-12-22T21:33:45+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "importance": 1.88
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "source": "BBC World",
-      "published": "2026-12-22T20:04:03+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.859
-    },
-    {
-      "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
-      "summary": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales (RCEW)",
-      "source": "The Guardian",
-      "published": "2026-12-22T19:52:54+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-      "importance": 1.856
-    },
-    {
-      "title": "Severe storm to cause major holiday disruption in the US",
-      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
       "source": "BBC Science",
-      "published": "2026-12-22T19:30:55+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.851
+      "published": "2026-12-23T09:18:38+00:00",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.909
     },
     {
-      "title": "UK grid operator says it may need more cash as balancing costs rise",
-      "summary": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on. The National Energy System Operator (Neso) said it was “likely to require further sources of",
+      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to",
       "source": "The Guardian",
-      "published": "2026-12-22T19:32:42+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-      "importance": 1.851
+      "published": "2026-12-23T08:28:44+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+      "importance": 1.897
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "source": "BBC World",
+      "published": "2026-12-23T08:03:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.892
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "source": "BBC World",
+      "published": "2026-12-23T08:04:26+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.892
     }
   ]
 }
