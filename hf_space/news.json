@@ -1,47 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T06:21:40.433611+00:00",
+  "generated_at": "2026-12-24T15:45:26.290242+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister",
-      "source": "The Guardian",
-      "published": "2026-12-24T06:00:54+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "importance": 2.545
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the",
-      "source": "The Guardian",
-      "published": "2026-12-24T05:02:56+00:00",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "importance": 2.532
-    },
-    {
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "summary": "The Wilson government says it will allow more gas exploration but experts say that won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has wasted little time in following",
-      "source": "The Guardian",
-      "published": "2026-12-24T01:07:00+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-      "importance": 2.477
-    },
-    {
-      "title": "Three people killed after warehouse under construction in Texas collapses",
-      "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said. The collapse happened near Laredo, on the border with Mexico, shortly before",
-      "source": "The Guardian",
-      "published": "2026-12-23T23:56:22+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-      "importance": 2.461
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "source": "BBC World",
-      "published": "2026-12-23T23:54:02+00:00",
+      "published": "2026-12-24T12:52:12+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.46
+      "importance": 3.06
+    },
+    {
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The",
+      "source": "The Guardian",
+      "published": "2026-12-24T15:23:55+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "importance": 2.545
     },
     {
       "title": "The doctor taking on India's healthcare giants to save children",
@@ -49,7 +25,7 @@
       "source": "BBC World",
       "published": "2026-12-23T22:54:43+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.447
+      "importance": 2.316
     },
     {
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
@@ -57,15 +33,7 @@
       "source": "The Guardian",
       "published": "2026-12-23T22:46:32+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "importance": 2.445
-    },
-    {
-      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-      "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas. The so-called “king tides” are due to arrive just as a",
-      "source": "The Guardian",
-      "published": "2026-12-23T21:46:48+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-      "importance": 2.431
+      "importance": 2.314
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -73,7 +41,7 @@
       "source": "BBC World",
       "published": "2026-12-23T10:54:54+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.28
+      "importance": 2.149
     },
     {
       "title": "SpaceX completes first full recovery of Starship rocket",
@@ -81,23 +49,343 @@
       "source": "BBC Science",
       "published": "2026-12-23T01:19:18+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.147
+      "importance": 2.016
     },
     {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "title": "Council seeks to reassure people over bank details request",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "source": "BBC Business",
+      "published": "2026-12-24T15:44:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.0
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "source": "BBC World",
-      "published": "2026-12-22T23:17:10+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.118
+      "published": "2026-12-24T15:31:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.997
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "source": "BBC Business",
+      "published": "2026-12-24T15:28:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.996
+    },
+    {
+      "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "summary": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike",
+      "source": "The Guardian",
+      "published": "2026-12-24T15:06:36+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+      "importance": 1.991
+    },
+    {
+      "title": "If the Commonwealth must change to survive, what could it become?",
+      "summary": "Visions for the future of the institution range from a shining example of reparative justice to an opportunity for shared buying power Will the Commonwealth survive? The answers to that question are almost as varied as its membership. But there is broad agreement on one thing: something needs to change. For",
+      "source": "The Guardian",
+      "published": "2026-12-24T15:00:27+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+      "importance": 1.99
+    },
+    {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "source": "BBC World",
+      "published": "2026-12-24T14:53:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.988
+    },
+    {
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "summary": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rain starting overnight on Thursday could cause flooding",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:32:05+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "importance": 1.983
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "source": "BBC World",
+      "published": "2026-12-24T14:22:48+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.981
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "source": "BBC World",
+      "published": "2026-12-24T14:25:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.981
+    },
+    {
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU)",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:06:53+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "importance": 1.977
+    },
+    {
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:00:27+00:00",
+      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "importance": 1.976
+    },
+    {
+      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email , free app or daily news podcast Australia’s biggest property price drop in decades is set to deepen in 2027",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:00:26+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "importance": 1.976
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:01:14+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "importance": 1.976
+    },
+    {
+      "title": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
+      "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog. Here are answers to some of the questions I would have dealt with yesterday if I had had more time. dr8765 asked: As the Labour",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:00:59+00:00",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+      "importance": 1.976
+    },
+    {
+      "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+      "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules designed to ensure developers enhance nature. The chancellor, John Healey, announced in",
+      "source": "The Guardian",
+      "published": "2026-12-24T14:00:26+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+      "importance": 1.976
+    },
+    {
+      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+      "summary": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:52:43+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "importance": 1.974
+    },
+    {
+      "title": "Stunning supermoon lights up Christmas Eve sky",
+      "summary": "Met Office says December’s cold moon, which was at its fullest at 1.28am, was the closest to the Earth of 2026 Those up early – or possibly up late from the night before – were treated to a glowing supermoon in the sky on Christmas Eve . In the early hours, the night sky was lit up by what forecasters said",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:51:01+00:00",
+      "url": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
+      "importance": 1.974
+    },
+    {
+      "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+      "summary": "President hails legislation that aims to shore up federal safety net for farmers and low-income families Donald Trump has signed a five-year farm bill that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:49:53+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+      "importance": 1.973
+    },
+    {
+      "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+      "summary": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals Business live – latest updates Pass the Rizlas for a celebratory Golden Virginia and let’s be done",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:33:50+00:00",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+      "importance": 1.97
+    },
+    {
+      "title": "Giant airship company goes into administration",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "source": "BBC Business",
+      "published": "2026-12-24T13:34:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.97
+    },
+    {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "source": "BBC World",
+      "published": "2026-12-24T13:27:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "importance": 1.968
+    },
+    {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "source": "BBC World",
+      "published": "2026-12-24T13:22:27+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.967
+    },
+    {
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "source": "BBC World",
+      "published": "2026-12-24T13:07:54+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.964
+    },
+    {
+      "title": "They were promised student loan forgiveness. Then nothing happened",
+      "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:00:25+00:00",
+      "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+      "importance": 1.962
+    },
+    {
+      "title": "Trump administration to scrap rules around preventing methane emissions",
+      "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of",
+      "source": "The Guardian",
+      "published": "2026-12-24T13:00:25+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "importance": 1.962
+    },
+    {
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "source": "BBC World",
+      "published": "2026-12-24T12:46:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.958
+    },
+    {
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "source": "BBC World",
+      "published": "2026-12-24T12:35:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.956
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "source": "BBC World",
+      "published": "2026-12-24T12:32:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.955
+    },
+    {
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "source": "BBC World",
+      "published": "2026-12-24T12:22:55+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.953
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "source": "BBC World",
+      "source": "BBC Science",
       "published": "2026-12-22T20:13:34+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.076
+      "importance": 1.945
+    },
+    {
+      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+      "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large",
+      "source": "The Guardian",
+      "published": "2026-12-24T11:45:47+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "importance": 1.945
+    },
+    {
+      "title": "Christmas supermoon shines in festive skies",
+      "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+      "source": "BBC Science",
+      "published": "2026-12-24T11:39:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.943
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "source": "BBC World",
+      "published": "2026-12-24T11:29:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.941
+    },
+    {
+      "title": "Biggest supermoon of 2026 lights up night sky",
+      "summary": "December's full moon, the year's biggest and brightest, peaked in the early hours of Christmas Eve.",
+      "source": "BBC Science",
+      "published": "2026-12-24T11:17:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+      "importance": 1.938
+    },
+    {
+      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+      "source": "BBC Science",
+      "published": "2026-12-24T11:02:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.935
+    },
+    {
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "source": "BBC Business",
+      "published": "2026-12-24T10:01:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.92
+    },
+    {
+      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five people after a boat failed to",
+      "source": "The Guardian",
+      "published": "2026-12-24T08:50:31+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+      "importance": 1.904
+    },
+    {
+      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+      "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan",
+      "source": "The Guardian",
+      "published": "2026-12-24T07:55:50+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "importance": 1.891
+    },
+    {
+      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+      "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+      "source": "BBC Business",
+      "published": "2026-12-24T07:51:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.89
+    },
+    {
+      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+      "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottles of vanilla custard have been marked",
+      "source": "The Guardian",
+      "published": "2026-12-24T06:59:34+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+      "importance": 1.878
+    },
+    {
+      "title": "Almost four out of 10 pints are short measures",
+      "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+      "source": "BBC Business",
+      "published": "2026-12-24T06:25:07+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.87
+    },
+    {
+      "title": "Record numbers juggling two jobs, university says",
+      "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
+      "source": "BBC Business",
+      "published": "2026-12-24T06:22:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.87
     },
     {
       "title": "Beavers return to valley after 500-year absence",
@@ -105,303 +393,15 @@
       "source": "BBC Science",
       "published": "2026-12-24T06:17:34+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.999
-    },
-    {
-      "title": "Foodbank welcomes Christmas vouchers to help families",
-      "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
-      "source": "BBC Business",
-      "published": "2026-12-24T06:13:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.998
-    },
-    {
-      "title": "Charity food market helps families at Christmas",
-      "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
-      "source": "BBC Business",
-      "published": "2026-12-24T06:10:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.997
-    },
-    {
-      "title": "Festive party offers relief to struggling families",
-      "summary": "Ashford families talk about how they are keeping the Christmas magic alive amid rising costs.",
-      "source": "BBC Business",
-      "published": "2026-12-24T06:09:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn002nqve5po?at_medium=RSS&at_campaign=rss",
-      "importance": 1.997
-    },
-    {
-      "title": "Community spirit helps people in need at Christmas",
-      "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
-      "source": "BBC Business",
-      "published": "2026-12-24T05:58:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.995
-    },
-    {
-      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-      "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus",
-      "source": "The Guardian",
-      "published": "2026-12-24T05:32:10+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-      "importance": 1.989
-    },
-    {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "source": "BBC World",
-      "published": "2026-12-24T05:21:40+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "importance": 1.986
-    },
-    {
-      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-      "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but brought",
-      "source": "The Guardian",
-      "published": "2026-12-24T04:56:33+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "importance": 1.98
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "source": "BBC World",
-      "published": "2026-12-24T04:50:47+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.979
-    },
-    {
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles",
-      "source": "The Guardian",
-      "published": "2026-12-24T04:17:18+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "importance": 1.971
-    },
-    {
-      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-      "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers",
-      "source": "The Guardian",
-      "published": "2026-12-24T04:10:09+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-      "importance": 1.97
-    },
-    {
-      "title": "Singapore bus driver shot dead by police after dramatic chase on expressways",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "source": "BBC World",
-      "published": "2026-12-24T04:06:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.969
-    },
-    {
-      "title": "Two Indigenous people die in custody on the same day in Western Australia",
-      "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two",
-      "source": "The Guardian",
-      "published": "2026-12-24T03:43:01+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "importance": 1.963
-    },
-    {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-      "source": "BBC World",
-      "published": "2026-12-24T03:38:18+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.962
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "source": "BBC World",
-      "published": "2026-12-24T03:20:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.958
-    },
-    {
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "source": "BBC Science",
-      "published": "2026-12-24T02:24:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.945
-    },
-    {
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said. Despite facing a death",
-      "source": "The Guardian",
-      "published": "2026-12-24T02:00:38+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "importance": 1.94
-    },
-    {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "source": "BBC World",
-      "published": "2026-12-24T01:46:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.936
-    },
-    {
-      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-      "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been released and is",
-      "source": "The Guardian",
-      "published": "2026-12-24T00:56:48+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-      "importance": 1.925
-    },
-    {
-      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-      "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in a Christmas message, delivered from a homelessness charity in east London. The prime",
-      "source": "The Guardian",
-      "published": "2026-12-24T00:01:46+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-      "importance": 1.912
-    },
-    {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "source": "BBC World",
-      "published": "2026-12-23T23:00:48+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.898
-    },
-    {
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "source": "BBC World",
-      "published": "2026-12-23T23:00:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.898
-    },
-    {
-      "title": "US and China agree to extend trade truce for another six months",
-      "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first",
-      "source": "The Guardian",
-      "published": "2026-12-23T22:48:12+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-      "importance": 1.895
-    },
-    {
-      "title": "Ohio governor calls for sweeping changes to child protection services",
-      "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wednesday after a review found that three counties fielded more than a dozen child welfare complaints",
-      "source": "The Guardian",
-      "published": "2026-12-23T22:23:20+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-      "importance": 1.889
-    },
-    {
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order issued on",
-      "source": "The Guardian",
-      "published": "2026-12-23T20:55:41+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "importance": 1.869
     },
     {
-      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
-      "summary": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a possible investigation by HM Revenue and Customs.",
+      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+      "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult year. In his Christmas",
       "source": "The Guardian",
-      "published": "2026-12-23T20:00:41+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-      "importance": 1.856
-    },
-    {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "source": "BBC World",
-      "published": "2026-12-23T19:55:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.855
-    },
-    {
-      "title": "Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
-      "summary": "Carns, who served with Royal Marines commandos, urges thieves to return military memorabilia from decades in service Thieves have stolen all the military medals and commemorative watches from Al Carns’s 24 years in the armed forces during a burglary at his partner’s house in Dorset, the Labour MP has said.",
-      "source": "The Guardian",
-      "published": "2026-12-23T19:08:16+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
-      "importance": 1.844
-    },
-    {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "source": "BBC Business",
-      "published": "2026-12-22T03:30:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.844
-    },
-    {
-      "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
-      "summary": "Matthew Torbitt given suspended jail term for wrongly claiming parliamentary expenses A former Labour aide has been sentenced after admitting fraud in relation to his parliamentary expenses. Matthew Torbitt, a prominent political commentator who regularly appears on GB News and once described himself as",
-      "source": "The Guardian",
-      "published": "2026-12-23T19:04:54+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
-      "importance": 1.843
-    },
-    {
-      "title": "Six people arrested in Panama over deaths of two American women",
-      "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her friend, Desiree Wells, were",
-      "source": "The Guardian",
-      "published": "2026-12-23T18:40:47+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-      "importance": 1.838
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "source": "BBC Technology",
-      "published": "2026-12-22T02:55:57+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.836
-    },
-    {
-      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-      "summary": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms. More than",
-      "source": "The Guardian",
-      "published": "2026-12-23T18:00:38+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-      "importance": 1.828
-    },
-    {
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas",
-      "source": "The Guardian",
-      "published": "2026-12-23T17:21:09+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "importance": 1.819
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also",
-      "source": "The Guardian",
-      "published": "2026-12-23T17:14:53+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "importance": 1.818
-    },
-    {
-      "title": "Christmas hamper scheme marks 15th anniversary",
-      "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
-      "source": "BBC Business",
-      "published": "2026-12-23T17:15:48+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.818
-    },
-    {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "source": "BBC World",
-      "published": "2026-12-23T16:56:28+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "importance": 1.814
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "source": "BBC World",
-      "published": "2026-12-23T16:54:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.813
+      "published": "2026-12-24T06:17:25+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+      "importance": 1.869
     }
   ]
 }
