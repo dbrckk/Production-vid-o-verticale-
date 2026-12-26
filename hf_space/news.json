@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T14:57:49.570196+00:00",
+  "generated_at": "2026-12-26T20:11:24.824804+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -9,7 +9,15 @@
       "source": "The Guardian",
       "published": "2026-12-26T11:00:21+00:00",
       "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "importance": 3.595
+      "importance": 3.522
+    },
+    {
+      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+      "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in",
+      "source": "The Guardian",
+      "published": "2026-12-26T16:50:08+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+      "importance": 3.053
     },
     {
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -17,15 +25,31 @@
       "source": "BBC Science",
       "published": "2026-12-25T01:21:15+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.578
+      "importance": 2.505
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "source": "BBC World",
-      "published": "2026-12-26T13:50:26+00:00",
+      "published": "2026-12-26T16:48:08+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.534
+      "importance": 2.503
+    },
+    {
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave",
+      "source": "The Guardian",
+      "published": "2026-12-26T15:00:25+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "importance": 2.478
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "source": "BBC World",
+      "published": "2026-12-26T13:05:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.451
     },
     {
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -33,15 +57,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T12:00:22+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "importance": 2.509
-    },
-    {
-      "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
-      "summary": "Gongs also go to Chris Philp for gallantry, Richard Tice for romance and The Donald for peacemaking We are already well into awards season. When celebs fall over one another to honour themselves. Soon we will get the new year honours list. Politicians will collect gongs for being loyal and possibly never",
-      "source": "The Guardian",
-      "published": "2026-12-26T12:00:22+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
-      "importance": 2.509
+      "importance": 2.436
     },
     {
       "title": "China hopes boosting childcare will address looming demographic crisis",
@@ -49,7 +65,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T10:00:18+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "importance": 2.481
+      "importance": 2.409
     },
     {
       "title": "Western public opinion towards AI defined by distrust, survey finds",
@@ -57,7 +73,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T08:08:11+00:00",
       "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-      "importance": 2.455
+      "importance": 2.383
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -65,7 +81,7 @@
       "source": "BBC Science",
       "published": "2026-12-24T12:52:12+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.404
+      "importance": 2.332
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -73,7 +89,7 @@
       "source": "BBC World",
       "published": "2026-12-25T14:01:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "importance": 2.204
+      "importance": 2.131
     },
     {
       "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
@@ -81,7 +97,119 @@
       "source": "The Guardian",
       "published": "2026-12-25T05:00:43+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-      "importance": 2.078
+      "importance": 2.006
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC World",
+      "published": "2026-12-26T19:03:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.984
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "source": "BBC World",
+      "published": "2026-12-26T18:27:47+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.976
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "source": "BBC World",
+      "published": "2026-12-26T18:18:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.974
+    },
+    {
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "source": "BBC Business",
+      "published": "2026-12-26T18:08:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.971
+    },
+    {
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Jeffrey Epstein , with California congressman Robert Garcia",
+      "source": "The Guardian",
+      "published": "2026-12-26T17:24:42+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "importance": 1.961
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC World",
+      "published": "2026-12-26T17:10:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.958
+    },
+    {
+      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+      "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than",
+      "source": "The Guardian",
+      "published": "2026-12-26T16:44:55+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+      "importance": 1.952
+    },
+    {
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "source": "BBC Business",
+      "published": "2026-12-26T16:45:35+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.952
+    },
+    {
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the",
+      "source": "The Guardian",
+      "published": "2026-12-26T16:23:08+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "importance": 1.947
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "source": "BBC World",
+      "published": "2026-12-26T16:14:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "importance": 1.945
+    },
+    {
+      "title": "King Charles wins Christmas Day TV ratings battle",
+      "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Christmas address was the most",
+      "source": "The Guardian",
+      "published": "2026-12-26T15:41:59+00:00",
+      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+      "importance": 1.938
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "source": "BBC World",
+      "published": "2026-12-26T15:19:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.933
+    },
+    {
+      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had",
+      "source": "The Guardian",
+      "published": "2026-12-26T15:15:50+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "importance": 1.932
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "source": "BBC World",
+      "published": "2026-12-26T15:12:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "importance": 1.931
     },
     {
       "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -89,23 +217,15 @@
       "source": "BBC World",
       "published": "2026-12-24T23:14:26+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.998
+      "importance": 1.926
     },
     {
       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce",
+      "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had",
       "source": "The Guardian",
       "published": "2026-12-26T14:39:23+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "importance": 1.996
-    },
-    {
-      "title": "King Charles wins Christmas Day TV ratings battle",
-      "summary": "Christmas address was most watched programme, beating Michael McIntyre and Emma Willis to the top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Christmas address was the most",
-      "source": "The Guardian",
-      "published": "2026-12-26T14:39:09+00:00",
-      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-      "importance": 1.996
+      "importance": 1.923
     },
     {
       "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
@@ -113,7 +233,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T14:03:37+00:00",
       "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-      "importance": 1.987
+      "importance": 1.915
     },
     {
       "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
@@ -121,15 +241,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T13:45:26+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-      "importance": 1.983
-    },
-    {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "source": "BBC Business",
-      "published": "2026-12-26T13:45:48+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.983
+      "importance": 1.911
     },
     {
       "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
@@ -137,15 +249,7 @@
       "source": "BBC Science",
       "published": "2026-12-24T21:34:42+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "importance": 1.975
-    },
-    {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "source": "BBC World",
-      "published": "2026-12-26T13:05:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.974
+      "importance": 1.903
     },
     {
       "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
@@ -153,7 +257,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T13:00:24+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
-      "importance": 1.973
+      "importance": 1.9
     },
     {
       "title": "If AI is so good, why is no one using it? | Eduardo Porter",
@@ -161,7 +265,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T13:00:23+00:00",
       "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "importance": 1.973
+      "importance": 1.9
     },
     {
       "title": "BBC Inside Science",
@@ -169,7 +273,7 @@
       "source": "BBC Science",
       "published": "2026-12-24T21:00:00+00:00",
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-      "importance": 1.967
+      "importance": 1.895
     },
     {
       "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -177,7 +281,7 @@
       "source": "BBC World",
       "published": "2026-12-24T20:54:43+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.966
+      "importance": 1.893
     },
     {
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
@@ -185,15 +289,7 @@
       "source": "BBC World",
       "published": "2026-12-26T12:10:29+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.961
-    },
-    {
-      "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-      "summary": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Pickles on a burger: classic. In a deli sandwich: essential. But as a soft drink flavour? Surely not. Yet pickle-flavoured drinks are in demand this Christmas as adults opt for “grown-up” soft",
-      "source": "The Guardian",
-      "published": "2026-12-26T12:00:20+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-      "importance": 1.959
+      "importance": 1.889
     },
     {
       "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
@@ -201,15 +297,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T12:00:21+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-      "importance": 1.959
-    },
-    {
-      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had",
-      "source": "The Guardian",
-      "published": "2026-12-26T11:41:53+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-      "importance": 1.955
+      "importance": 1.886
     },
     {
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -217,7 +305,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T11:00:21+00:00",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "importance": 1.945
+      "importance": 1.872
     },
     {
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -225,7 +313,7 @@
       "source": "BBC Business",
       "published": "2026-12-24T19:16:27+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.943
+      "importance": 1.871
     },
     {
       "title": "Couple told to move caravan parked outside their flood-wrecked home",
@@ -233,7 +321,7 @@
       "source": "BBC Science",
       "published": "2026-12-24T18:33:42+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.933
+      "importance": 1.861
     },
     {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -241,15 +329,7 @@
       "source": "BBC Business",
       "published": "2026-12-26T09:50:53+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.929
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "source": "BBC World",
-      "published": "2026-12-26T08:34:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.911
+      "importance": 1.856
     },
     {
       "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
@@ -257,7 +337,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T08:08:26+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-      "importance": 1.905
+      "importance": 1.833
     },
     {
       "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
@@ -265,7 +345,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T08:00:17+00:00",
       "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "importance": 1.903
+      "importance": 1.831
     },
     {
       "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
@@ -273,7 +353,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T07:27:33+00:00",
       "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "importance": 1.896
+      "importance": 1.823
     },
     {
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -281,7 +361,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T07:15:27+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "importance": 1.893
+      "importance": 1.82
     },
     {
       "title": "Are influencers changing the way we see car boot sales?",
@@ -289,7 +369,7 @@
       "source": "BBC Business",
       "published": "2026-12-26T07:11:56+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.892
+      "importance": 1.82
     },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -297,7 +377,7 @@
       "source": "BBC World",
       "published": "2026-12-26T07:05:51+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.891
+      "importance": 1.818
     },
     {
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -305,7 +385,7 @@
       "source": "The Guardian",
       "published": "2026-12-24T15:23:55+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "importance": 1.889
+      "importance": 1.817
     },
     {
       "title": "At least 14 die in retirement home fire in Brazil",
@@ -313,7 +393,7 @@
       "source": "The Guardian",
       "published": "2026-12-26T05:27:33+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "importance": 1.868
+      "importance": 1.795
     },
     {
       "title": "Japan's defence minister admits failures over soldier's death",
@@ -321,87 +401,7 @@
       "source": "BBC World",
       "published": "2026-12-26T05:10:00+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.864
-    },
-    {
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low",
-      "source": "The Guardian",
-      "published": "2026-12-26T04:12:09+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "importance": 1.851
-    },
-    {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "source": "BBC World",
-      "published": "2026-12-26T03:50:18+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.845
-    },
-    {
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "source": "BBC World",
-      "published": "2026-12-26T02:46:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.831
-    },
-    {
-      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s",
-      "source": "The Guardian",
-      "published": "2026-12-26T02:14:08+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "importance": 1.823
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "source": "BBC Technology",
-      "published": "2026-12-26T00:15:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.796
-    },
-    {
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-      "source": "BBC World",
-      "published": "2026-12-26T00:02:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.793
-    },
-    {
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While",
-      "source": "The Guardian",
-      "published": "2026-12-25T22:54:57+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "importance": 1.777
-    },
-    {
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the",
-      "source": "The Guardian",
-      "published": "2026-12-25T21:54:32+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "importance": 1.763
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "source": "BBC World",
-      "published": "2026-12-25T21:15:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "importance": 1.754
-    },
-    {
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "source": "BBC World",
-      "published": "2026-12-25T21:01:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.751
+      "importance": 1.791
     }
   ]
 }
