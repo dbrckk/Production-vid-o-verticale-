@@ -1,15 +1,71 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T19:12:50.598229+00:00",
+  "generated_at": "2026-12-29T07:22:25.477758+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country is",
+      "source": "The Guardian",
+      "published": "2026-12-29T06:00:42+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "importance": 2.531
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "source": "BBC World",
+      "published": "2026-12-29T05:11:42+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "importance": 2.52
+    },
+    {
+      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said.",
+      "source": "The Guardian",
+      "published": "2026-12-29T05:00:42+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
+      "importance": 2.517
+    },
+    {
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war",
+      "source": "The Guardian",
+      "published": "2026-12-29T03:55:55+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "importance": 2.502
+    },
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "source": "BBC World",
+      "published": "2026-12-29T01:41:10+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.471
+    },
     {
       "title": "Rise in rare bird sightings part of climate change",
       "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
       "source": "BBC Science",
       "published": "2026-12-27T07:08:19+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.599
+      "importance": 2.43
+    },
+    {
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the two",
+      "source": "The Guardian",
+      "published": "2026-12-28T22:24:45+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "importance": 2.426
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "source": "BBC World",
+      "published": "2026-12-28T20:03:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "importance": 2.393
     },
     {
       "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
@@ -17,7 +73,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T09:56:40+00:00",
       "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "importance": 2.421
+      "importance": 2.252
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -25,7 +81,7 @@
       "source": "BBC World",
       "published": "2026-12-28T03:10:33+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "importance": 2.327
+      "importance": 2.158
     },
     {
       "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
@@ -33,7 +89,7 @@
       "source": "The Guardian",
       "published": "2026-12-27T22:33:48+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-      "importance": 2.263
+      "importance": 2.094
     },
     {
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -41,7 +97,111 @@
       "source": "BBC Science",
       "published": "2026-12-27T21:44:10+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.252
+      "importance": 2.083
+    },
+    {
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "source": "BBC Business",
+      "published": "2026-12-29T07:10:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.997
+    },
+    {
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "source": "BBC Science",
+      "published": "2026-12-29T07:06:39+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.996
+    },
+    {
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "source": "BBC Science",
+      "published": "2026-12-29T06:58:34+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.994
+    },
+    {
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once more, the",
+      "source": "The Guardian",
+      "published": "2026-12-29T06:40:41+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "importance": 1.99
+    },
+    {
+      "title": "Cost of living increases raise debt concerns",
+      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "source": "BBC Business",
+      "published": "2026-12-29T06:28:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.988
+    },
+    {
+      "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
+      "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On average, there were 275 hospital",
+      "source": "The Guardian",
+      "published": "2026-12-29T06:00:42+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
+      "importance": 1.981
+    },
+    {
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has died following a boating accident on the Murray River, his club has confirmed. Emergency services were called to the river at",
+      "source": "The Guardian",
+      "published": "2026-12-29T05:53:47+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "importance": 1.979
+    },
+    {
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple",
+      "source": "The Guardian",
+      "published": "2026-12-29T05:34:15+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "importance": 1.975
+    },
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "source": "BBC World",
+      "published": "2026-12-29T05:18:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.971
+    },
+    {
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services",
+      "source": "The Guardian",
+      "published": "2026-12-29T05:00:40+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "importance": 1.967
+    },
+    {
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian",
+      "source": "The Guardian",
+      "published": "2026-12-29T04:57:00+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+      "importance": 1.966
+    },
+    {
+      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h",
+      "source": "The Guardian",
+      "published": "2026-12-29T04:09:26+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "importance": 1.955
+    },
+    {
+      "title": "At least three killed as powerful storm batters US east coast",
+      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with",
+      "source": "The Guardian",
+      "published": "2026-12-29T03:38:53+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "importance": 1.948
     },
     {
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -49,7 +209,79 @@
       "source": "The Guardian",
       "published": "2026-12-27T11:27:19+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "importance": 2.109
+      "importance": 1.94
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "source": "BBC World",
+      "published": "2026-12-29T02:49:28+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.937
+    },
+    {
+      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
+      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s",
+      "source": "The Guardian",
+      "published": "2026-12-29T02:40:24+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "importance": 1.935
+    },
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "source": "BBC Technology",
+      "published": "2026-12-29T01:44:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "importance": 1.922
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "source": "BBC World",
+      "published": "2026-12-29T01:01:47+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.912
+    },
+    {
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island’s communist",
+      "source": "The Guardian",
+      "published": "2026-12-29T00:42:34+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "importance": 1.907
+    },
+    {
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said. The shooting was reported at the temple, also known as a gurdwara, in French Camp, an incorporated",
+      "source": "The Guardian",
+      "published": "2026-12-29T00:34:30+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "importance": 1.906
+    },
+    {
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "source": "BBC World",
+      "published": "2026-12-29T00:08:40+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.9
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "source": "BBC World",
+      "published": "2026-12-29T00:02:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.898
+    },
+    {
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans , their families and",
+      "source": "The Guardian",
+      "published": "2026-12-28T22:58:25+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "importance": 1.883
     },
     {
       "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
@@ -57,63 +289,55 @@
       "source": "The Guardian",
       "published": "2026-12-27T07:15:17+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "importance": 2.051
+      "importance": 1.882
     },
     {
-      "title": "London has had biggest exodus of residents among global capitals, says OECD",
-      "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8m people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net",
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New",
       "source": "The Guardian",
-      "published": "2026-12-28T18:57:26+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "importance": 1.996
+      "published": "2026-12-28T21:47:30+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+      "importance": 1.867
+    },
+    {
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after the US",
+      "source": "The Guardian",
+      "published": "2026-12-28T20:02:43+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "importance": 1.843
     },
     {
       "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
       "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”.",
       "source": "The Guardian",
-      "published": "2026-12-28T18:37:22+00:00",
+      "published": "2026-12-28T19:41:14+00:00",
       "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "importance": 1.992
+      "importance": 1.838
     },
     {
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans in Miami’s neighborhood known as Little Havana filled the streets on Monday to celebrate",
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was",
       "source": "The Guardian",
-      "published": "2026-12-28T18:20:10+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "importance": 1.988
+      "published": "2026-12-28T19:39:02+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "importance": 1.837
     },
     {
-      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-      "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba , with the region’s largest",
+      "title": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
+      "summary": "Barrage of storms predicted to bring intense rain and snow across the state, raising the risk of flooding and mudslides California will get drenched again this week as a series of powerful storms are predicted to wallop the state, with intense rain and snow forecasted for days, creating risks of flooding and",
       "source": "The Guardian",
-      "published": "2026-12-28T18:00:26+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-      "importance": 1.983
+      "published": "2026-12-28T19:25:22+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+      "importance": 1.834
     },
     {
-      "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-      "summary": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lb A baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before Christmas, the zoo announced. Revealing the birth just a few days ago, the zoo said the male calf was born on 21",
-      "source": "The Guardian",
-      "published": "2026-12-28T17:52:45+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
-      "importance": 1.981
-    },
-    {
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "summary": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is owned by",
-      "source": "The Guardian",
-      "published": "2026-12-28T17:46:51+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-      "importance": 1.98
-    },
-    {
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist",
-      "source": "The Guardian",
-      "published": "2026-12-28T17:40:38+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "importance": 1.979
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "source": "BBC World",
+      "published": "2026-12-28T19:00:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.828
     },
     {
       "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
@@ -121,71 +345,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T17:16:46+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "importance": 1.973
-    },
-    {
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:58:45+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "importance": 1.969
-    },
-    {
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:52:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "importance": 1.967
-    },
-    {
-      "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’",
-      "summary": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, says they’re considering leaving Tuscon due to harassment The sister and brother-in-law of TV host Savannah Guthrie have spoken out about their hurt and frustration at being subject to speculation and rumor around the unsolved abduction of Nancy Guthrie, the",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:51:46+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
-      "importance": 1.967
-    },
-    {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "source": "BBC World",
-      "published": "2026-12-28T16:36:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.964
-    },
-    {
-      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Victoria’s",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:16:31+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "importance": 1.959
-    },
-    {
-      "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
-      "summary": "Several inches of rain, strong winds and flooding forecast across wide swath from North Carolina to Maine A powerful, intensifying storm brought heavy snow, drenching rain and strong winds to the eastern seaboard on Monday, disrupting travelers returning from a holiday weekend and commuting in the year’s",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:11:20+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-      "importance": 1.958
-    },
-    {
-      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-      "summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limits The children’s commissioner has urged parents to help their children prepare for next year’s social media ban by organising more family activities such as walks and board games. Rachel de Souza said the",
-      "source": "The Guardian",
-      "published": "2026-12-28T16:05:30+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
-      "importance": 1.957
-    },
-    {
-      "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-      "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity. But when Josh Simons announced in May that he would",
-      "source": "The Guardian",
-      "published": "2026-12-28T15:00:23+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-      "importance": 1.942
+      "importance": 1.804
     },
     {
       "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
@@ -193,7 +353,7 @@
       "source": "BBC World",
       "published": "2026-12-28T14:47:15+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.939
+      "importance": 1.77
     },
     {
       "title": "Why has the US launched an attack on Cuba?",
@@ -201,23 +361,7 @@
       "source": "BBC World",
       "published": "2026-12-28T14:19:07+00:00",
       "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.932
-    },
-    {
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "source": "BBC Science",
-      "published": "2026-12-28T14:16:14+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.931
-    },
-    {
-      "title": "First Thing: Trump says US has attacked Cuba",
-      "summary": "President claims strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast • Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has said the ⁠US ​military launched a “precision strike” on Cuba to",
-      "source": "The Guardian",
-      "published": "2026-12-28T14:01:21+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
-      "importance": 1.928
+      "importance": 1.763
     },
     {
       "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
@@ -225,7 +369,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T13:06:30+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "importance": 1.915
+      "importance": 1.746
     },
     {
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -233,7 +377,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T13:00:20+00:00",
       "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-      "importance": 1.914
+      "importance": 1.745
     },
     {
       "title": "Israeli court upholds detention of Palestinian peace activist without trial",
@@ -241,15 +385,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T13:02:52+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "importance": 1.914
-    },
-    {
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes”",
-      "source": "The Guardian",
-      "published": "2026-12-28T12:18:18+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "importance": 1.904
+      "importance": 1.745
     },
     {
       "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
@@ -257,31 +393,7 @@
       "source": "BBC World",
       "published": "2026-12-28T12:07:00+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.901
-    },
-    {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded",
-      "source": "The Guardian",
-      "published": "2026-12-28T12:00:19+00:00",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "importance": 1.9
-    },
-    {
-      "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-      "summary": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top Bing Crosby has topped the US album chart for the first time since January 1958, thanks to the evergreen popularity of festive hits such as White Christmas. Crosby, who died aged 74 in 1977, was last at the",
-      "source": "The Guardian",
-      "published": "2026-12-28T11:15:24+00:00",
-      "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-      "importance": 1.889
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "source": "BBC World",
-      "published": "2026-12-28T10:58:53+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.886
+      "importance": 1.733
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -289,119 +401,7 @@
       "source": "The Guardian",
       "published": "2026-12-28T09:36:50+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-      "importance": 1.867
-    },
-    {
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "source": "BBC World",
-      "published": "2026-12-28T09:35:35+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.866
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "source": "BBC Business",
-      "published": "2026-12-28T09:25:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.864
-    },
-    {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday",
-      "source": "The Guardian",
-      "published": "2026-12-28T09:07:05+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "importance": 1.86
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "source": "BBC World",
-      "published": "2026-12-28T08:29:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.851
-    },
-    {
-      "title": "Japan executes man who stabbed 19 people in a care home",
-      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "source": "BBC World",
-      "published": "2026-12-28T07:15:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "importance": 1.834
-    },
-    {
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been",
-      "source": "The Guardian",
-      "published": "2026-12-28T06:40:12+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "importance": 1.826
-    },
-    {
-      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-      "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from",
-      "source": "The Guardian",
-      "published": "2026-12-28T06:27:01+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-      "importance": 1.823
-    },
-    {
-      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-      "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a",
-      "source": "The Guardian",
-      "published": "2026-12-28T05:00:10+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "importance": 1.803
-    },
-    {
-      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior",
-      "source": "The Guardian",
-      "published": "2026-12-28T05:03:56+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-      "importance": 1.803
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "source": "BBC World",
-      "published": "2026-12-28T03:37:58+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.784
-    },
-    {
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The",
-      "source": "The Guardian",
-      "published": "2026-12-26T10:00:18+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "importance": 1.755
-    },
-    {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "source": "BBC World",
-      "published": "2026-12-28T01:13:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.75
-    },
-    {
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-      "source": "BBC Technology",
-      "published": "2026-12-28T00:20:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.738
-    },
-    {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "source": "BBC World",
-      "published": "2026-12-27T23:05:52+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.721
+      "importance": 1.698
     }
   ]
 }
