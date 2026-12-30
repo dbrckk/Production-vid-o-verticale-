@@ -1,15 +1,47 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T16:16:28.959364+00:00",
+  "generated_at": "2026-12-30T22:14:53.190968+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
-      "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. The more than 4 million households on standard",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "source": "BBC Science",
+      "published": "2026-12-30T21:31:57+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.54
+    },
+    {
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo",
       "source": "The Guardian",
-      "published": "2026-12-30T16:02:53+00:00",
-      "url": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-      "importance": 2.547
+      "published": "2026-12-30T19:58:33+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "importance": 2.518
+    },
+    {
+      "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
+      "summary": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in Scotland could see snow on",
+      "source": "The Guardian",
+      "published": "2026-12-30T19:05:55+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
+      "importance": 2.506
+    },
+    {
+      "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+      "summary": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park forecast A huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California with several more days of",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:51:58+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+      "importance": 2.503
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "source": "BBC World",
+      "published": "2026-12-30T18:49:24+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "importance": 2.502
     },
     {
       "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
@@ -17,7 +49,7 @@
       "source": "BBC World",
       "published": "2026-12-30T07:09:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.423
+      "importance": 2.34
     },
     {
       "title": "'The space mission that's kept me awake at night'",
@@ -25,7 +57,7 @@
       "source": "BBC World",
       "published": "2026-12-30T06:05:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.409
+      "importance": 2.326
     },
     {
       "title": "Flooding and power outages as storms hit US coasts",
@@ -33,23 +65,191 @@
       "source": "BBC Science",
       "published": "2026-12-29T18:15:14+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.244
+      "importance": 2.161
     },
     {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a",
+      "source": "The Guardian",
+      "published": "2026-12-30T21:59:37+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "importance": 1.996
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "source": "BBC World",
-      "published": "2026-12-29T01:41:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.014
+      "published": "2026-12-30T21:03:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.983
+    },
+    {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "source": "BBC World",
+      "published": "2026-12-30T19:59:03+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.969
+    },
+    {
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking at a",
+      "source": "The Guardian",
+      "published": "2026-12-30T19:53:28+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "importance": 1.967
     },
     {
       "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
       "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by",
       "source": "The Guardian",
-      "published": "2026-12-30T16:02:15+00:00",
+      "published": "2026-12-30T19:50:05+00:00",
       "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "importance": 1.997
+      "importance": 1.966
+    },
+    {
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders. The",
+      "source": "The Guardian",
+      "published": "2026-12-30T19:22:49+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "importance": 1.96
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "source": "BBC World",
+      "published": "2026-12-30T19:17:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.959
+    },
+    {
+      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+      "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:30:32+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+      "importance": 1.948
+    },
+    {
+      "title": "Trump designates site of Tulsa race massacre as a national monument",
+      "summary": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:24:29+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "importance": 1.947
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "source": "BBC World",
+      "published": "2026-12-30T18:09:22+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.943
+    },
+    {
+      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:08:23+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "importance": 1.943
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "source": "BBC World",
+      "published": "2026-12-30T18:02:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.941
+    },
+    {
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:02:05+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "importance": 1.941
+    },
+    {
+      "title": "Son charged with murder of mother after body found in south London home",
+      "summary": "Joseph Carew is accused of killing retired legal professional Melanie Carew at her home in Dulwich Village A man has appeared in court charged with the murder of his mother after she was found dead in south London. Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose body was found at her",
+      "source": "The Guardian",
+      "published": "2026-12-30T18:01:00+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+      "importance": 1.941
+    },
+    {
+      "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+      "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”. Temperatures in the St",
+      "source": "The Guardian",
+      "published": "2026-12-30T17:59:14+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+      "importance": 1.941
+    },
+    {
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”. In a leaked",
+      "source": "The Guardian",
+      "published": "2026-12-30T17:57:32+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "importance": 1.94
+    },
+    {
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "source": "BBC World",
+      "published": "2026-12-30T17:50:01+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.939
+    },
+    {
+      "title": "Why does the NHS use private ambulances and how much does it pay for them?",
+      "summary": "Six of England’s 11 ambulance services used independent providers in 2025-26 NHS using private ambulance firms for 999 calls Continue reading...",
+      "source": "The Guardian",
+      "published": "2026-12-30T17:43:03+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
+      "importance": 1.937
+    },
+    {
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "summary": "Local police released footage showing the vehicle inside the damaged store.",
+      "source": "BBC World",
+      "published": "2026-12-30T17:22:24+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.932
+    },
+    {
+      "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+      "summary": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year A judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023, and",
+      "source": "The Guardian",
+      "published": "2026-12-30T17:15:06+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+      "importance": 1.931
+    },
+    {
+      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+      "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in",
+      "source": "The Guardian",
+      "published": "2026-12-30T16:48:18+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+      "importance": 1.924
+    },
+    {
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "source": "BBC World",
+      "published": "2026-12-30T16:27:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.92
+    },
+    {
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "source": "BBC World",
+      "published": "2026-12-30T16:12:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.916
     },
     {
       "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
@@ -57,47 +257,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T16:02:46+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "importance": 1.997
-    },
-    {
-      "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-      "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the focal point of an exhibition highlighting the impact of noise pollution on the world’s",
-      "source": "The Guardian",
-      "published": "2026-12-30T16:00:24+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
-      "importance": 1.996
-    },
-    {
-      "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning",
-      "source": "The Guardian",
-      "published": "2026-12-30T15:41:22+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "importance": 1.992
-    },
-    {
-      "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974",
-      "source": "The Guardian",
-      "published": "2026-12-30T15:42:55+00:00",
-      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "importance": 1.992
-    },
-    {
-      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-      "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist",
-      "source": "The Guardian",
-      "published": "2026-12-30T15:37:27+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-      "importance": 1.991
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "source": "BBC World",
-      "published": "2026-12-30T15:32:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.99
+      "importance": 1.914
     },
     {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -105,31 +265,15 @@
       "source": "BBC World",
       "published": "2026-12-30T15:35:16+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.99
+      "importance": 1.907
     },
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "source": "BBC World",
-      "published": "2026-12-30T15:10:12+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.985
-    },
-    {
-      "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
-      "summary": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life. David Parkes, 61, received a six-month suspended sentence for neglecting the",
-      "source": "The Guardian",
-      "published": "2026-12-30T15:13:39+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
-      "importance": 1.985
-    },
-    {
-      "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
-      "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just the banned group claiming victory. The sale by Elbit",
-      "source": "The Guardian",
-      "published": "2026-12-30T15:00:23+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
-      "importance": 1.982
+      "published": "2026-12-30T15:32:19+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.907
     },
     {
       "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
@@ -137,7 +281,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T14:36:14+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "importance": 1.977
+      "importance": 1.894
     },
     {
       "title": "Butterfly numbers booming in an 'unlikely spot'",
@@ -145,7 +289,7 @@
       "source": "BBC Science",
       "published": "2026-12-30T14:14:11+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.972
+      "importance": 1.889
     },
     {
       "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
@@ -153,7 +297,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T14:12:45+00:00",
       "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "importance": 1.971
+      "importance": 1.888
     },
     {
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
@@ -161,7 +305,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T14:00:25+00:00",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-      "importance": 1.969
+      "importance": 1.886
     },
     {
       "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
@@ -169,31 +313,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T14:00:22+00:00",
       "url": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
-      "importance": 1.968
-    },
-    {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "source": "BBC World",
-      "published": "2026-12-30T13:14:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.958
-    },
-    {
-      "title": "First Thing: UN security council members denounce US attack on Cuba",
-      "summary": "US diplomatically isolated as world powers unite in calling attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in Russian military • Don’t already get First Thing in your inbox? Sign up here Good morning. The UN security council held an emergency meeting",
-      "source": "The Guardian",
-      "published": "2026-12-30T13:16:09+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
-      "importance": 1.958
-    },
-    {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "source": "BBC World",
-      "published": "2026-12-30T13:03:45+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.955
+      "importance": 1.886
     },
     {
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -201,15 +321,7 @@
       "source": "BBC World",
       "published": "2026-12-30T13:02:34+00:00",
       "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.955
-    },
-    {
-      "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
-      "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern over the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between",
-      "source": "The Guardian",
-      "published": "2026-12-30T13:02:45+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
-      "importance": 1.955
+      "importance": 1.872
     },
     {
       "title": "New Dune film to be released in China despite cancellation of premiere",
@@ -217,7 +329,7 @@
       "source": "BBC World",
       "published": "2026-12-30T12:51:21+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.953
+      "importance": 1.87
     },
     {
       "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
@@ -225,15 +337,15 @@
       "source": "The Guardian",
       "published": "2026-12-30T12:53:11+00:00",
       "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-      "importance": 1.953
+      "importance": 1.87
     },
     {
       "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
       "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "source": "BBC World",
+      "source": "BBC Science",
       "published": "2026-12-30T12:01:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.941
+      "importance": 1.858
     },
     {
       "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
@@ -241,7 +353,7 @@
       "source": "BBC World",
       "published": "2026-12-30T11:56:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.94
+      "importance": 1.857
     },
     {
       "title": "Corsican crime figure shot dead in French Riviera",
@@ -249,7 +361,7 @@
       "source": "BBC World",
       "published": "2026-12-30T11:50:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.938
+      "importance": 1.855
     },
     {
       "title": "What reasons are US leaders giving for Cuba strikes?",
@@ -257,7 +369,7 @@
       "source": "BBC World",
       "published": "2026-12-30T11:43:44+00:00",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.937
+      "importance": 1.854
     },
     {
       "title": "Resident investigated after eight killed in German building collapse",
@@ -265,23 +377,7 @@
       "source": "BBC World",
       "published": "2026-12-30T11:30:30+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.934
-    },
-    {
-      "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
-      "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died A state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the state government is facing calls for federal court",
-      "source": "The Guardian",
-      "published": "2026-12-30T11:00:19+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
-      "importance": 1.927
-    },
-    {
-      "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
-      "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK A new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast. The Home Office said the unit, which will be funded through a",
-      "source": "The Guardian",
-      "published": "2026-12-30T10:58:37+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
-      "importance": 1.926
+      "importance": 1.851
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -289,7 +385,7 @@
       "source": "BBC World",
       "published": "2026-12-30T10:47:35+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.924
+      "importance": 1.841
     },
     {
       "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
@@ -297,7 +393,7 @@
       "source": "BBC World",
       "published": "2026-12-30T10:28:38+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.919
+      "importance": 1.837
     },
     {
       "title": "New woodland on course for half a million trees",
@@ -305,103 +401,7 @@
       "source": "BBC Science",
       "published": "2026-12-30T10:19:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.917
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "source": "BBC World",
-      "published": "2026-12-30T08:25:19+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.891
-    },
-    {
-      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-      "summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president",
-      "source": "The Guardian",
-      "published": "2026-12-30T08:00:13+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-      "importance": 1.885
-    },
-    {
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample",
-      "source": "The Guardian",
-      "published": "2026-12-30T07:41:27+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "importance": 1.881
-    },
-    {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "source": "BBC World",
-      "published": "2026-12-30T07:34:28+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.879
-    },
-    {
-      "title": "How raising cows taught city school kids about their food",
-      "summary": "How four city school teenagers raised calves and took them to the abattoir",
-      "source": "BBC Science",
-      "published": "2026-12-30T07:25:07+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.877
-    },
-    {
-      "title": "Young people have 'important part' in politics",
-      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
-      "source": "BBC Business",
-      "published": "2026-12-30T06:38:21+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.866
-    },
-    {
-      "title": "What is the state of wildlife and nature in the West?",
-      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "source": "BBC Science",
-      "published": "2026-12-30T06:20:43+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.862
-    },
-    {
-      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-      "source": "BBC World",
-      "published": "2026-12-30T06:10:02+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.86
-    },
-    {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify",
-      "source": "The Guardian",
-      "published": "2026-12-30T06:05:02+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "importance": 1.858
-    },
-    {
-      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere",
-      "source": "The Guardian",
-      "published": "2026-12-30T05:40:44+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-      "importance": 1.853
-    },
-    {
-      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-      "source": "BBC World",
-      "published": "2026-12-30T05:02:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.844
-    },
-    {
-      "title": "Lebanon’s video game developers on a quest to remake their country",
-      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart",
-      "source": "The Guardian",
-      "published": "2026-12-30T05:00:11+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-      "importance": 1.843
+      "importance": 1.835
     }
   ]
 }
