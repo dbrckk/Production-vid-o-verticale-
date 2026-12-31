@@ -1,15 +1,79 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T06:46:56.783350+00:00",
+  "generated_at": "2026-12-31T16:30:32.952208+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Liberal leadership crisis in a",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:05:50+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+      "importance": 3.053
+    },
+    {
+      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+      "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year Business live – latest updates How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:46:13+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "importance": 2.54
+    },
+    {
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:45:21+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "importance": 2.54
+    },
+    {
+      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout states including Queensland to introduce daylight saving , in a bid to improve consistency of time zones around",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:05:50+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+      "importance": 2.503
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC World",
+      "published": "2026-12-31T12:33:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "importance": 2.495
+    },
+    {
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "source": "BBC Science",
+      "published": "2026-12-31T12:34:04+00:00",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.495
+    },
+    {
+      "title": "Yellow weather warning for icy surfaces across NI on NYE",
+      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "source": "BBC Science",
+      "published": "2026-12-31T11:20:21+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.478
+    },
+    {
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "source": "BBC Business",
+      "published": "2026-12-31T09:21:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.451
+    },
     {
       "title": "Astronaut wants to inspire more girls into space",
       "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
       "source": "BBC Science",
       "published": "2026-12-31T06:14:43+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.543
+      "importance": 2.407
     },
     {
       "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
@@ -17,7 +81,7 @@
       "source": "The Guardian",
       "published": "2026-12-31T06:00:43+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "importance": 2.539
+      "importance": 2.404
     },
     {
       "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
@@ -25,7 +89,7 @@
       "source": "BBC Science",
       "published": "2026-12-30T21:31:57+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.422
+      "importance": 2.286
     },
     {
       "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
@@ -33,15 +97,7 @@
       "source": "The Guardian",
       "published": "2026-12-30T19:58:33+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "importance": 2.4
-    },
-    {
-      "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
-      "summary": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in Scotland could see snow on",
-      "source": "The Guardian",
-      "published": "2026-12-30T19:05:55+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
-      "importance": 2.388
+      "importance": 2.265
     },
     {
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -49,15 +105,263 @@
       "source": "BBC World",
       "published": "2026-12-30T18:49:24+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "importance": 2.384
+      "importance": 2.249
     },
     {
       "title": "'The space mission that's kept me awake at night'",
       "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "source": "BBC World",
+      "source": "BBC Science",
       "published": "2026-12-30T06:05:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.207
+      "importance": 2.072
+    },
+    {
+      "title": "Wildcats breed in England for first time in a century",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "source": "BBC Science",
+      "published": "2026-12-31T16:24:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.999
+    },
+    {
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:55:50+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "importance": 1.992
+    },
+    {
+      "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
+      "summary": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:51:05+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "importance": 1.991
+    },
+    {
+      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:38:06+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "importance": 1.988
+    },
+    {
+      "title": "Potentially catastrophic New Year’s storm threatens southern California",
+      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with New Year celebrations postponed and evacuation orders covering hundreds of",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:24:22+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "importance": 1.985
+    },
+    {
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "source": "BBC World",
+      "published": "2026-12-31T15:16:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.983
+    },
+    {
+      "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
+      "summary": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid charity, her family have said. Joseph Carew, 43, is",
+      "source": "The Guardian",
+      "published": "2026-12-31T15:02:37+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
+      "importance": 1.98
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "source": "BBC World",
+      "published": "2026-12-31T14:55:56+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.978
+    },
+    {
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:49:08+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "importance": 1.977
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "source": "BBC World",
+      "published": "2026-12-31T14:48:18+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.976
+    },
+    {
+      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century.",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:46:28+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "importance": 1.976
+    },
+    {
+      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:43:00+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "importance": 1.975
+    },
+    {
+      "title": "One million brave the rain for Sydney’s New Year celebrations",
+      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Around one million people have gathered around Sydney Harbour to celebrate the New Year and see",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:36:48+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "importance": 1.974
+    },
+    {
+      "title": "Teenage driver dies after car collides with bus in Dudley",
+      "summary": "Several people injured after Renault Clio driven by 17-year-old boy collides with bus on Sedgley Road A 17-year-old boy has died and eight people are being treated in hospital after the car he was driving collided with a bus and caught fire. The teenager, who was driving a Renault Clio, died at the scene in",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:36:56+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
+      "importance": 1.974
+    },
+    {
+      "title": "China accused of crackdown on unofficial Christian groups in 2026",
+      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.",
+      "source": "The Guardian",
+      "published": "2026-12-31T14:18:30+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "importance": 1.969
+    },
+    {
+      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:41:41+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+      "importance": 1.961
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC World",
+      "published": "2026-12-31T13:29:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.958
+    },
+    {
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:24:24+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "importance": 1.957
+    },
+    {
+      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:05:51+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+      "importance": 1.953
+    },
+    {
+      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+      "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ The former Howard government minister Nick Minchin has cast doubt on whether a hijacked plane hit the Pentagon in the 9/11",
+      "source": "The Guardian",
+      "published": "2026-12-31T13:05:51+00:00",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+      "importance": 1.953
+    },
+    {
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "source": "BBC Business",
+      "published": "2026-12-31T12:06:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "importance": 1.939
+    },
+    {
+      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+      "summary": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking",
+      "source": "The Guardian",
+      "published": "2026-12-31T11:56:18+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+      "importance": 1.937
+    },
+    {
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to",
+      "source": "The Guardian",
+      "published": "2026-12-31T11:43:09+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "importance": 1.933
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "source": "BBC World",
+      "published": "2026-12-31T11:08:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.925
+    },
+    {
+      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not",
+      "source": "The Guardian",
+      "published": "2026-12-31T11:00:49+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+      "importance": 1.924
+    },
+    {
+      "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+      "summary": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC A federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several of Donald Trump’s pet projects, including the overhaul of the East",
+      "source": "The Guardian",
+      "published": "2026-12-31T11:00:48+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+      "importance": 1.924
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "source": "BBC World",
+      "published": "2026-12-31T10:52:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.922
+    },
+    {
+      "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+      "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former",
+      "source": "The Guardian",
+      "published": "2026-12-31T10:47:07+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+      "importance": 1.921
+    },
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "source": "BBC World",
+      "published": "2026-12-31T10:26:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "importance": 1.916
+    },
+    {
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay",
+      "source": "The Guardian",
+      "published": "2026-12-31T10:27:05+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "importance": 1.916
+    },
+    {
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "source": "BBC World",
+      "published": "2026-12-31T10:11:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "importance": 1.912
     },
     {
       "title": "Flooding and power outages as storms hit US coasts",
@@ -65,343 +369,39 @@
       "source": "BBC Science",
       "published": "2026-12-29T18:15:14+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "importance": 2.043
+      "importance": 1.908
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "source": "BBC World",
-      "published": "2026-12-31T06:32:41+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.997
+      "published": "2026-12-31T08:35:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.89
     },
     {
-      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
-      "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been disavowed",
-      "source": "The Guardian",
-      "published": "2026-12-31T06:18:30+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
-      "importance": 1.993
-    },
-    {
-      "title": "What hit the headlines in Sussex this year?",
-      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
-      "source": "BBC Science",
-      "published": "2026-12-31T06:13:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.992
-    },
-    {
-      "title": "Why could more hot weather hurt our fish?",
-      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-      "source": "BBC Science",
-      "published": "2026-12-31T06:10:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.992
-    },
-    {
-      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next",
-      "source": "The Guardian",
-      "published": "2026-12-31T06:00:44+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "importance": 1.989
-    },
-    {
-      "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
-      "summary": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation “They broke out all the windows and the door, and then they started coming inside our house,” Ladislav Jakab said. “I had to leave it the moment it was attacked.” Jakab lived with his wife and",
-      "source": "The Guardian",
-      "published": "2026-12-31T06:00:42+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
-      "importance": 1.989
-    },
-    {
-      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-      "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to",
-      "source": "The Guardian",
-      "published": "2026-12-31T05:37:00+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-      "importance": 1.984
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "source": "BBC Business",
+      "published": "2026-12-31T08:11:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.884
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source": "BBC World",
-      "published": "2026-12-31T05:26:06+00:00",
+      "published": "2026-12-31T07:20:23+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.981
+      "importance": 1.873
     },
     {
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White House official told Reuters.",
+      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials",
       "source": "The Guardian",
-      "published": "2026-12-31T05:15:51+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "importance": 1.979
-    },
-    {
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the",
-      "source": "The Guardian",
-      "published": "2026-12-31T05:00:42+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "importance": 1.975
-    },
-    {
-      "title": "Chinese engines are powering new wave of Russian drones, experts say",
-      "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up",
-      "source": "The Guardian",
-      "published": "2026-12-31T05:00:43+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-      "importance": 1.975
-    },
-    {
-      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-      "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism",
-      "source": "The Guardian",
-      "published": "2026-12-31T05:00:40+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-      "importance": 1.975
-    },
-    {
-      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba",
-      "source": "The Guardian",
-      "published": "2026-12-31T04:49:39+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "importance": 1.973
-    },
-    {
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter",
-      "source": "The Guardian",
-      "published": "2026-12-31T03:56:28+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-      "importance": 1.961
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on Cuba. The New York Times",
-      "source": "The Guardian",
-      "published": "2026-12-31T02:29:02+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-      "importance": 1.94
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "source": "BBC World",
-      "published": "2026-12-31T02:19:56+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.938
-    },
-    {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "source": "BBC World",
-      "published": "2026-12-31T01:52:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.932
-    },
-    {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "source": "BBC World",
-      "published": "2026-12-31T01:16:09+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.923
-    },
-    {
-      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-      "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly",
-      "source": "The Guardian",
-      "published": "2026-12-31T01:09:30+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
-      "importance": 1.922
-    },
-    {
-      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-      "summary": "Ruling paves way for prohibitions on ‘psychologically exploitative features’ to take effect on 1 January A federal judge has rejected a bid by Google, ⁠Meta and ​TikTok to block California from enforcing ⁠a new state law that aims to rein in excessive social media use by children and teens – paving the way",
-      "source": "The Guardian",
-      "published": "2026-12-31T00:57:15+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-      "importance": 1.919
-    },
-    {
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "source": "BBC Science",
-      "published": "2026-12-31T00:10:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.908
-    },
-    {
-      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-      "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade",
-      "source": "The Guardian",
-      "published": "2026-12-31T00:11:28+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-      "importance": 1.908
-    },
-    {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "source": "BBC Business",
-      "published": "2026-12-31T00:07:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.907
-    },
-    {
-      "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-      "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have",
-      "source": "The Guardian",
-      "published": "2026-12-31T00:01:34+00:00",
-      "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-      "importance": 1.906
-    },
-    {
-      "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-      "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have",
-      "source": "The Guardian",
-      "published": "2026-12-30T23:44:12+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-      "importance": 1.902
-    },
-    {
-      "title": "The 'quiet' Indian films that made a mark in 2026",
-      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "source": "BBC World",
-      "published": "2026-12-30T23:17:53+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.896
-    },
-    {
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest",
-      "source": "The Guardian",
-      "published": "2026-12-30T23:18:16+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "importance": 1.896
-    },
-    {
-      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-      "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by an unidentified",
-      "source": "The Guardian",
-      "published": "2026-12-30T22:30:00+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-      "importance": 1.885
-    },
-    {
-      "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-      "summary": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie The Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion changemakers and campaigners",
-      "source": "The Guardian",
-      "published": "2026-12-30T22:30:32+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-      "importance": 1.885
-    },
-    {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-      "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning",
-      "source": "The Guardian",
-      "published": "2026-12-30T22:27:55+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "importance": 1.884
-    },
-    {
-      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
-      "summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route Federal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally crossed the finish line. Donald",
-      "source": "The Guardian",
-      "published": "2026-12-30T22:11:39+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
-      "importance": 1.881
-    },
-    {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "source": "BBC World",
-      "published": "2026-12-30T21:03:27+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.865
-    },
-    {
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "source": "BBC World",
-      "published": "2026-12-30T19:59:03+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.85
-    },
-    {
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by",
-      "source": "The Guardian",
-      "published": "2026-12-30T19:50:05+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "importance": 1.848
-    },
-    {
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "source": "BBC World",
-      "published": "2026-12-30T19:17:46+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.84
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "source": "BBC World",
-      "published": "2026-12-30T18:02:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.823
-    },
-    {
-      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. Luca de",
-      "source": "The Guardian",
-      "published": "2026-12-30T18:02:05+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-      "importance": 1.823
-    },
-    {
-      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”. In a leaked",
-      "source": "The Guardian",
-      "published": "2026-12-30T17:57:32+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-      "importance": 1.822
-    },
-    {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "source": "BBC World",
-      "published": "2026-12-30T17:50:01+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.82
-    },
-    {
-      "title": "Car leaves path of destruction in Colorado craft store crash",
-      "summary": "Local police released footage showing the vehicle inside the damaged store.",
-      "source": "BBC World",
-      "published": "2026-12-30T17:22:24+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.814
-    },
-    {
-      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-      "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military facility in",
-      "source": "The Guardian",
-      "published": "2026-12-30T16:48:18+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-      "importance": 1.806
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "source": "BBC World",
-      "published": "2026-12-30T16:27:31+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.801
+      "published": "2026-12-31T06:57:46+00:00",
+      "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+      "importance": 1.867
     }
   ]
 }
