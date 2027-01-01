@@ -1,39 +1,87 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T16:30:32.952208+00:00",
+  "generated_at": "2027-01-01T07:12:36.764430+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-      "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Liberal leadership crisis in a",
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby",
       "source": "The Guardian",
-      "published": "2026-12-31T13:05:50+00:00",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-      "importance": 3.053
+      "published": "2027-01-01T06:00:11+00:00",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "importance": 3.083
     },
     {
-      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-      "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year Business live – latest updates How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New",
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their",
       "source": "The Guardian",
-      "published": "2026-12-31T15:46:13+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "importance": 2.54
+      "published": "2027-01-01T06:58:16+00:00",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "importance": 2.547
     },
     {
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence",
+      "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+      "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase",
       "source": "The Guardian",
-      "published": "2026-12-31T15:45:21+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "importance": 2.54
+      "published": "2027-01-01T07:00:14+00:00",
+      "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+      "importance": 2.547
     },
     {
-      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout states including Queensland to introduce daylight saving , in a bid to improve consistency of time zones around",
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "source": "BBC Science",
+      "published": "2027-01-01T06:56:01+00:00",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.546
+    },
+    {
+      "title": "Could you be entitled to a £100 energy payment?",
+      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+      "source": "BBC Business",
+      "published": "2027-01-01T06:18:08+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "importance": 2.537
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC World",
+      "published": "2027-01-01T04:10:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.508
+    },
+    {
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "summary": "Here is what you need to know about the payment that millions will receive from January.",
+      "source": "BBC Business",
+      "published": "2027-01-01T01:36:19+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.472
+    },
+    {
+      "title": "Four things to consider as energy prices soar",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "source": "BBC Business",
+      "published": "2027-01-01T01:34:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "importance": 2.472
+    },
+    {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but",
       "source": "The Guardian",
-      "published": "2026-12-31T13:05:50+00:00",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-      "importance": 2.503
+      "published": "2026-12-31T23:20:27+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "importance": 2.441
+    },
+    {
+      "title": "BBC Inside Science",
+      "summary": "What does 2027 have in store for science?",
+      "source": "BBC Science",
+      "published": "2026-12-31T21:00:00+00:00",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+      "importance": 2.408
     },
     {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -41,15 +89,7 @@
       "source": "BBC World",
       "published": "2026-12-31T12:33:17+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "importance": 2.495
-    },
-    {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "source": "BBC Science",
-      "published": "2026-12-31T12:34:04+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.495
+      "importance": 2.291
     },
     {
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
@@ -57,7 +97,7 @@
       "source": "BBC Science",
       "published": "2026-12-31T11:20:21+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.478
+      "importance": 2.274
     },
     {
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -65,7 +105,7 @@
       "source": "BBC Business",
       "published": "2026-12-31T09:21:59+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.451
+      "importance": 2.247
     },
     {
       "title": "Astronaut wants to inspire more girls into space",
@@ -73,7 +113,7 @@
       "source": "BBC Science",
       "published": "2026-12-31T06:14:43+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.407
+      "importance": 2.203
     },
     {
       "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
@@ -81,7 +121,7 @@
       "source": "The Guardian",
       "published": "2026-12-31T06:00:43+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "importance": 2.404
+      "importance": 2.2
     },
     {
       "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
@@ -89,15 +129,7 @@
       "source": "BBC Science",
       "published": "2026-12-30T21:31:57+00:00",
       "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.286
-    },
-    {
-      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone",
-      "source": "The Guardian",
-      "published": "2026-12-30T19:58:33+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "importance": 2.265
+      "importance": 2.082
     },
     {
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -105,7 +137,183 @@
       "source": "BBC World",
       "published": "2026-12-30T18:49:24+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "importance": 2.249
+      "importance": 2.045
+    },
+    {
+      "title": "Why it's getting easier to end your subscriptions",
+      "summary": "Why it's getting easier to end your subscriptions",
+      "source": "BBC Business",
+      "published": "2027-01-01T06:41:47+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.993
+    },
+    {
+      "title": "Meteor shower to light up sky",
+      "summary": "Meteor shower lights up sky",
+      "source": "BBC Science",
+      "published": "2027-01-01T06:39:03+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.992
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption",
+      "source": "The Guardian",
+      "published": "2027-01-01T06:00:13+00:00",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "importance": 1.983
+    },
+    {
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of",
+      "source": "The Guardian",
+      "published": "2027-01-01T05:27:42+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+      "importance": 1.976
+    },
+    {
+      "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+      "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban",
+      "source": "The Guardian",
+      "published": "2027-01-01T05:00:10+00:00",
+      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "importance": 1.969
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient",
+      "source": "The Guardian",
+      "published": "2027-01-01T05:00:10+00:00",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "importance": 1.969
+    },
+    {
+      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $1m in compensation after his",
+      "source": "The Guardian",
+      "published": "2027-01-01T04:55:18+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "importance": 1.968
+    },
+    {
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters",
+      "source": "The Guardian",
+      "published": "2027-01-01T04:49:47+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "importance": 1.967
+    },
+    {
+      "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles",
+      "source": "The Guardian",
+      "published": "2027-01-01T03:16:35+00:00",
+      "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+      "importance": 1.945
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC World",
+      "published": "2027-01-01T02:52:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.94
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC World",
+      "published": "2027-01-01T02:43:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.938
+    },
+    {
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the",
+      "source": "The Guardian",
+      "published": "2027-01-01T02:26:31+00:00",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "importance": 1.934
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "source": "BBC World",
+      "published": "2027-01-01T01:43:18+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.924
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC World",
+      "published": "2027-01-01T01:08:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.916
+    },
+    {
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego . Heavy",
+      "source": "The Guardian",
+      "published": "2027-01-01T01:10:05+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "importance": 1.916
+    },
+    {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the",
+      "source": "The Guardian",
+      "published": "2027-01-01T01:02:27+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "importance": 1.914
+    },
+    {
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "source": "BBC World",
+      "published": "2027-01-01T00:38:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.909
+    },
+    {
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "source": "BBC Business",
+      "published": "2027-01-01T00:15:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.903
+    },
+    {
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday",
+      "source": "The Guardian",
+      "published": "2026-12-31T22:45:18+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "importance": 1.883
+    },
+    {
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after",
+      "source": "The Guardian",
+      "published": "2026-12-31T22:48:10+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "importance": 1.883
+    },
+    {
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "source": "BBC World",
+      "published": "2026-12-31T22:01:34+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.872
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC World",
+      "published": "2026-12-31T21:46:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.869
     },
     {
       "title": "'The space mission that's kept me awake at night'",
@@ -113,295 +321,87 @@
       "source": "BBC Science",
       "published": "2026-12-30T06:05:25+00:00",
       "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "importance": 2.072
-    },
-    {
-      "title": "Wildcats breed in England for first time in a century",
-      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-      "source": "BBC Science",
-      "published": "2026-12-31T16:24:32+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.999
-    },
-    {
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:55:50+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "importance": 1.992
-    },
-    {
-      "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
-      "summary": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:51:05+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-      "importance": 1.991
-    },
-    {
-      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:38:06+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-      "importance": 1.988
-    },
-    {
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with New Year celebrations postponed and evacuation orders covering hundreds of",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:24:22+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "importance": 1.985
-    },
-    {
-      "title": "Why has the US banned Chinese cars?",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "source": "BBC World",
-      "published": "2026-12-31T15:16:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.983
-    },
-    {
-      "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-      "summary": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid charity, her family have said. Joseph Carew, 43, is",
-      "source": "The Guardian",
-      "published": "2026-12-31T15:02:37+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-      "importance": 1.98
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "source": "BBC World",
-      "published": "2026-12-31T14:55:56+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.978
-    },
-    {
-      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:49:08+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-      "importance": 1.977
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "source": "BBC World",
-      "published": "2026-12-31T14:48:18+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.976
-    },
-    {
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-      "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century.",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:46:28+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "importance": 1.976
-    },
-    {
-      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-      "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:43:00+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-      "importance": 1.975
-    },
-    {
-      "title": "One million brave the rain for Sydney’s New Year celebrations",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Around one million people have gathered around Sydney Harbour to celebrate the New Year and see",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:36:48+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "importance": 1.974
-    },
-    {
-      "title": "Teenage driver dies after car collides with bus in Dudley",
-      "summary": "Several people injured after Renault Clio driven by 17-year-old boy collides with bus on Sedgley Road A 17-year-old boy has died and eight people are being treated in hospital after the car he was driving collided with a bus and caught fire. The teenager, who was driving a Renault Clio, died at the scene in",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:36:56+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
-      "importance": 1.974
-    },
-    {
-      "title": "China accused of crackdown on unofficial Christian groups in 2026",
-      "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.",
-      "source": "The Guardian",
-      "published": "2026-12-31T14:18:30+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-      "importance": 1.969
-    },
-    {
-      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-      "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV",
-      "source": "The Guardian",
-      "published": "2026-12-31T13:41:41+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-      "importance": 1.961
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC World",
-      "published": "2026-12-31T13:29:33+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.958
-    },
-    {
-      "title": "Palestinian-American goes on hunger strike in Israeli detention",
-      "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his",
-      "source": "The Guardian",
-      "published": "2026-12-31T13:24:24+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-      "importance": 1.957
-    },
-    {
-      "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-      "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military",
-      "source": "The Guardian",
-      "published": "2026-12-31T13:05:51+00:00",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-      "importance": 1.953
-    },
-    {
-      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-      "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ The former Howard government minister Nick Minchin has cast doubt on whether a hijacked plane hit the Pentagon in the 9/11",
-      "source": "The Guardian",
-      "published": "2026-12-31T13:05:51+00:00",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-      "importance": 1.953
-    },
-    {
-      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-      "source": "BBC Business",
-      "published": "2026-12-31T12:06:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "importance": 1.939
-    },
-    {
-      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-      "summary": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking",
-      "source": "The Guardian",
-      "published": "2026-12-31T11:56:18+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-      "importance": 1.937
-    },
-    {
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-      "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to",
-      "source": "The Guardian",
-      "published": "2026-12-31T11:43:09+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-      "importance": 1.933
-    },
-    {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "source": "BBC World",
-      "published": "2026-12-31T11:08:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.925
-    },
-    {
-      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not",
-      "source": "The Guardian",
-      "published": "2026-12-31T11:00:49+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "importance": 1.924
-    },
-    {
-      "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
-      "summary": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC A federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several of Donald Trump’s pet projects, including the overhaul of the East",
-      "source": "The Guardian",
-      "published": "2026-12-31T11:00:48+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
-      "importance": 1.924
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "source": "BBC World",
-      "published": "2026-12-31T10:52:37+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.922
-    },
-    {
-      "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-      "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former",
-      "source": "The Guardian",
-      "published": "2026-12-31T10:47:07+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-      "importance": 1.921
-    },
-    {
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "source": "BBC World",
-      "published": "2026-12-31T10:26:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "importance": 1.916
-    },
-    {
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay",
-      "source": "The Guardian",
-      "published": "2026-12-31T10:27:05+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "importance": 1.916
-    },
-    {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "source": "BBC World",
-      "published": "2026-12-31T10:11:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "importance": 1.912
-    },
-    {
-      "title": "Flooding and power outages as storms hit US coasts",
-      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-      "source": "BBC Science",
-      "published": "2026-12-29T18:15:14+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.908
+      "importance": 1.868
     },
     {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "source": "BBC World",
-      "published": "2026-12-31T08:35:33+00:00",
+      "published": "2026-12-31T21:12:28+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.89
+      "importance": 1.861
     },
     {
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "source": "BBC Business",
-      "published": "2026-12-31T08:11:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "importance": 1.884
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "source": "BBC World",
-      "published": "2026-12-31T07:20:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "importance": 1.873
+      "published": "2026-12-31T21:09:02+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.86
     },
     {
-      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-      "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "source": "BBC World",
+      "published": "2026-12-31T20:15:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.848
+    },
+    {
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "source": "BBC Science",
+      "published": "2026-12-31T19:11:20+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.833
+    },
+    {
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released",
       "source": "The Guardian",
-      "published": "2026-12-31T06:57:46+00:00",
-      "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-      "importance": 1.867
+      "published": "2026-12-31T18:24:38+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "importance": 1.822
+    },
+    {
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "source": "BBC World",
+      "published": "2026-12-31T17:51:20+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.815
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC Science",
+      "published": "2026-12-31T17:53:40+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "importance": 1.815
+    },
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "source": "BBC World",
+      "published": "2026-12-31T17:09:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "importance": 1.805
+    },
+    {
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.",
+      "source": "The Guardian",
+      "published": "2026-12-31T17:05:15+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "importance": 1.804
+    },
+    {
+      "title": "Wildcats breed in England for first time in a century",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "source": "BBC Science",
+      "published": "2026-12-31T16:30:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "importance": 1.796
     }
   ]
 }
